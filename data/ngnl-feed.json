@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-11-28T16:57:58.264Z",
+ "generatedAt": "2026-11-29T01:24:14.279Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
-   "count": 100,
-   "added": 65
+   "count": 55,
+   "added": 42
   },
   {
    "id": "gnews-ja",
@@ -19,15 +19,15 @@
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 48,
-   "added": 31
+   "count": 23,
+   "added": 14
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 55,
-   "added": 32
+   "added": 34
   },
   {
    "id": "ann",
@@ -110,7 +110,7 @@
    "date": "2026-11-24T02:37:34.000Z",
    "summary": "",
    "source": "PR TIMES",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05aFI0b3hNNmxaYTFYejZnWlNBakNTQmFPQkM4WDVRZGRva28xdkRUQ0l2UGtIQUlTNG53aGRWeWRxdFRKQVJvUDZ1MWF3dXlrUTVjWWJoRWFzcTViQWpXX1RLTHRDS3FqU3c?oc=5",
    "image": null,
    "price": null,
@@ -410,7 +410,7 @@
    "date": "2026-11-06T08:00:00.000Z",
    "summary": "",
    "source": "hobby Watch",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UYTkxTEZvZ2FqeGdTZVhEN2pJTnVPRXNEZ19YZ0t0WG5HX3pxWWRYT1dYNF9ONGFFNF84dWNfX0pvd1puUHh0MW5ha0lfQWtwcXYwRmxneTlic0ViTFNmOW5WU0RnUlk?oc=5",
    "image": null,
    "price": null,
@@ -619,6 +619,18 @@
    "image": null,
    "price": null,
    "kind": "news"
+  },
+  {
+   "id": "b5de73bc88bc2015",
+   "title": "『ノーゲーム・ノーライフ』から、「白」の1/1スケールフィギュアが登場",
+   "date": "2026-11-06T08:00:00.000Z",
+   "summary": "",
+   "source": "インサイド",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzREFRMW9XZlhRV0dyaWhyV0NNR2dPRkhqZHlUY2hBNFNqd3ZyMzdwbWxqcmNxRE1WaGdMcTZURVVvS2tucDVra2dQTXV1WGtwMDNaRFEwUUNRcDg1X1ZreGRLaTd6UGVhcHM0ZFJBOGdOUQ?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
   },
   {
    "id": "f61b81d905b9407b",
@@ -1528,6 +1540,18 @@
    "source": "電撃ホビーウェブ",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4taUl1TkhJWFM1U1U3dXJqUC1lUXo5SUxkWi0ycTBnVmJSV1pjNVhaQUNqMFAtYnFMazlHbTZTcWUtanlaRUZUM1NyWmpqUkZD?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "17bfcde3bdc29def",
+   "title": "アニメ『ノーゲーム・ノーライフ』より白、ステフ、いづな、ジブリールをイメージした香水と『 』の香水セットが登場",
+   "date": "2026-05-08T04:01:34.000Z",
+   "summary": "",
+   "source": "ラノベニュースオンライン",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tekdVSk1DZmw3WXdHZllQY09hbG1BTXNmVmN5ZTVfNy1QLVk3ODM1RTlzTTJ2TjFleFV1OGJpOWhPbmNKRDJ2NjQtVQ?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
