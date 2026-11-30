@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-11-29T22:43:53.855Z",
+ "generatedAt": "2026-11-30T08:40:39.446Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 56,
-   "added": 43
+   "added": 44
   },
   {
    "id": "gnews-ja",
@@ -27,7 +27,7 @@
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 57,
-   "added": 33
+   "added": 32
   },
   {
    "id": "ann",
@@ -793,7 +793,7 @@
    "title": "『ノーゲーム・ノーライフ』バニーガール姿のジブリール1／6スケールフィギュアが2028年1月発売",
    "date": "2026-10-25T07:00:00.000Z",
    "summary": "",
-   "source": "千葉テレビ放送",
+   "source": "千葉テレビ放送株式会社",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jZ0syVmdyNW5HcnJydmsxSVdVYWRFbkRQcnhjeTFpcEN0dXNiRHpkWGNaU2R5OWNuRjl2UHVfeTZRU2J5a1hwWXBYTVhEWG15Nm11OHl1ZE5LRGRBR2tV?oc=5",
    "image": null,
@@ -1924,6 +1924,18 @@
    "source": "PR TIMES",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nd2RnajJfZEdfcWdhcW4xcXYzOEctVHh3alVrdzhrTFFBMElwOW5MZlBmVEZFOTdMRzBYRnJWUTFHckk4bUhtMWcxd2RZSHA5N0FpY25JQWt1NWpZTC1WdUx2cVB5Z2NhaGc?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "b70cb8116ac68fe9",
+   "title": "No Game No Life Is Officially Returning in Spring 2026",
+   "date": "2026-03-25T13:28:11.000Z",
+   "summary": "",
+   "source": "IMDb",
+   "via": "Google News (EN)",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ed3J0VEM3QUxfMHY4MTZwUkY1eDdNT1pRU2JaQm41emhaUU81ZFVJc09RU0JmdTJPUXp2Z1RCaExNZi04STdfS1E0Z2h5RWN6Q2c?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
