@@ -1,33 +1,33 @@
 {
- "generatedAt": "2026-12-01T22:48:52.486Z",
+ "generatedAt": "2026-12-02T21:42:37.644Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 55,
-   "added": 41
+   "added": 40
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
-   "count": 53,
-   "added": 26
+   "count": 56,
+   "added": 30
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
    "count": 49,
-   "added": 35
+   "added": 37
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 34
+   "added": 33
   },
   {
    "id": "ann",
@@ -88,6 +88,18 @@
    "source": "ｄメニューニュース",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS1VieE1nYkxuZ1dXNkNUSndVUWd4QU92MUtTLXkwNUoyUVZURS1la3NZWUtsanBPSmRJem51aVZmdjdUSlBPX0JiZ3BUdHBTZlhERFhoXzROdzJhODdIVVZCZzRDZm1RQmc5enZvQWNrUFpabW9feVFkeXByUTMxVkMwdGVvTnE1X3fSAY8BQVVfeXFMUFdPUm1fUU5GaFNSaFB0WGpuUlV0Ql93TlMyWHJZRnJ5Rl9ocFExSVlld3pJY2FOQkpIWXRXdW53Vm01Mk5KN1h6RkZ2MElKOTJTNEVIdTltc1AtSDF2Y2dfZ2ZGZkpvYTlCc2JTTjlaeGRsU3c3ZV9XSWgwdnNkTHB5STVaRHJKRU02VVBuY0k?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "d7cbedaece28e0e7",
+   "title": "お値段なんと132万円！ 「ノゲノラ」白の等身大フィギュアが登場♪ 華奢なシルエット、脱げかけの靴下…クオリティの高さに震える！",
+   "date": "2026-11-26T23:39:17.000Z",
+   "summary": "",
+   "source": "Excite エキサイト",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9nUkhDOC1tY2gyYnRfWTViaXNvRVYzWU5YdmtUNHFzWFBiU2t2cmxhWkxKTnl6T2JORTFYUHlaWEQwTDliY3FmY0l1U3RpTi1CaU9ZNmF2dDAtSlgwOWZKM29RR1dLUQ?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -203,7 +215,7 @@
   {
    "id": "98ea688ece6973f5",
    "title": "ノゲノラ ポップアップストア in 東京・大阪 11月27日より順次開催!",
-   "date": "2026-11-20T09:23:48.000Z",
+   "date": "2026-11-20T08:00:00.000Z",
    "summary": "",
    "source": "コラボカフェ",
    "via": "Google News: グッズ (JP)",
@@ -705,6 +717,18 @@
    "kind": "merch"
   },
   {
+   "id": "61ec75bcc662d722",
+   "title": "全高72cm、全幅110cmの等身大サイズ！「ノーゲーム・ノーライフ」より「白」が1/1スケールスタチューで登場（HOBBY Watch）",
+   "date": "2026-11-06T08:00:00.000Z",
+   "summary": "",
+   "source": "Yahoo!ニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80SmVVLWkxREJ3bElJRm5RUjZ0TFlVdXpCeHJsNHMtR2l1bmxua2phcGRrVWtacXdFdnhKNUpibzFMcVV5TzRBZTBjRWZkUWVQbDJPRHVnZzRNUW8wWmFOMGIwNUlfTmtMUHFGTnJpd3VxZ2piS2R6cGNSd1pONTA?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "f61b81d905b9407b",
    "title": "全高72cm、全幅110cmの等身大サイズ！「ノーゲーム・ノーライフ」より「白」が1/1スケールスタチューで登場 (HOBBY Watch)",
    "date": "2026-11-06T07:51:00.000Z",
@@ -782,7 +806,7 @@
    "date": "2026-11-04T08:00:00.000Z",
    "summary": "",
    "source": "PR TIMES",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00dm5rU3FjY0xjR1ZNcFZ0QU1HZHJOWmxLVExQOXA3dWlKeUFjeWxvdnN6VEY1a0x5OG9qWjFpb19oeWpKV2VkWFM0ZGhRWXNsa19zTnJ3MjJ3RVhJaEZBM0p0cEhRYmNqNVE?oc=5",
    "image": null,
    "price": null,
@@ -899,7 +923,7 @@
   {
    "id": "00d9cc93435dc4da",
    "title": "『ノーゲーム・ノーライフ』バニーガール姿のジブリールがフィギュア化。余裕ある微笑みやしなやかなボディラインに見惚れる",
-   "date": "2026-10-22T07:00:00.000Z",
+   "date": "2026-10-21T07:00:00.000Z",
    "summary": "",
    "source": "電撃オンライン",
    "via": "Google News: グッズ (JP)",
@@ -2428,18 +2452,6 @@
    "source": "PR TIMES",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1QnNYX2RVNmdTNUtzcGV4LVhxNTdQN0lVQVB6dFVNQnV2X1BkUXkxUFA4ZFAzZU9GaF80dFp2Ty1taFR1SUQ1NHVnZHhRY2V6NjRsV0pGaEp1ck9wNlJwNi1DWndkX3ZHdVE?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "91efb2108f044cad",
-   "title": "GOOD SMILE COMPANY Unveils \"Kuroe Shizuku Cosplay by Marin\" 1/6 Scale Figure with Alluring Original Pose!",
-   "date": "2025-10-28T05:01:15.000Z",
-   "summary": "",
-   "source": "玩具人 TOY PEOPLE",
-   "via": "Google News: merch (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lRWhpUjBxaWh1ZmxNSl8xSUpaWHNWbUQ0MEkxTkNYQ05mQ3R1VExhVGEtZ0dnUDl0ZmV2V0F2N05xUWdBeGZ4ZFJLNnhFakU?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
