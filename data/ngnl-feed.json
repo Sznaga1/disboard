@@ -1,33 +1,33 @@
 {
- "generatedAt": "2026-12-04T01:12:33.732Z",
+ "generatedAt": "2026-12-04T13:55:09.027Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
-   "count": 100,
-   "added": 66
+   "count": 53,
+   "added": 39
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
-   "count": 57,
-   "added": 29
+   "count": 55,
+   "added": 28
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 50,
-   "added": 31
+   "count": 24,
+   "added": 14
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 54,
-   "added": 31
+   "added": 32
   },
   {
    "id": "ann",
@@ -44,6 +44,18 @@
   }
  ],
  "items": [
+  {
+   "id": "0f79d5cd9b1d8399",
+   "title": "高尾「eノーゲーム・ノーライフ119Ver.」が4週で稼働貢献終了",
+   "date": "2026-12-03T22:00:21.000Z",
+   "summary": "",
+   "source": "Howl.Link",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBmY2FiMlcxMWwxVkliRWhjcFBfVER2QWpGeEJsSGthVEtaUkN3ODE3bnpncmJVMEg0QTNn?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
   {
    "id": "eb9290d3362b9579",
    "title": "Nogenora: Shibuya Moddy Pre-sale—Newly Illustrated Cheerleading Outfit Merchandise Now Available to the General Public!",
