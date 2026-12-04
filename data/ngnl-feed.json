@@ -1,33 +1,33 @@
 {
- "generatedAt": "2026-12-02T21:42:37.644Z",
+ "generatedAt": "2026-12-04T01:12:33.732Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
-   "count": 55,
-   "added": 40
+   "count": 100,
+   "added": 66
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
-   "count": 56,
-   "added": 30
+   "count": 57,
+   "added": 29
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 49,
-   "added": 37
+   "count": 50,
+   "added": 31
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
-   "count": 100,
-   "added": 33
+   "count": 54,
+   "added": 31
   },
   {
    "id": "ann",
@@ -44,6 +44,18 @@
   }
  ],
  "items": [
+  {
+   "id": "eb9290d3362b9579",
+   "title": "Nogenora: Shibuya Moddy Pre-sale—Newly Illustrated Cheerleading Outfit Merchandise Now Available to the General Public!",
+   "date": "2026-11-29T08:09:18.000Z",
+   "summary": "",
+   "source": "コラボカフェ",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWVBIczZDZzVoY2djNjAzM28zbGl3WWhYX0hNZmszdWNnRHoyclVCSDM2OVpQaHBnMEFHQUpFRzdLb01pZTJjYW4zRHJ6bGpqbE5XZ1VKMGxMUDYyNDRZRDhPMG01bnM3cHdRalNaZkJ3SFBVWlAwYW5zZzYyT3pleFVaYzYtSHFiNWQ0c2ctYzc0VFMxcFJTNXNkMmhvenZTcVQ3Yy1Vc1dmc1U?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
   {
    "id": "6972be24d4bd3863",
    "title": "ノゲノラ 渋谷モディ先行 チア衣装の描き下ろしグッズ一般発売!",
@@ -189,6 +201,18 @@
    "kind": "news"
   },
   {
+   "id": "567bfd2ccfe96480",
+   "title": "11月おすすめ・甘デジ・パチンコ新台3選！仮面ライダー BLACK ・ノゲノラ・ワンパンマン2",
+   "date": "2026-11-24T08:00:00.000Z",
+   "summary": "",
+   "source": "DMMぱちタウン",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5aU01EbEJFTWZmdzRHWnhqV09zRXVzYVFPRlNBMWx6VUxrTkJjUG95d3dmQmFoNExGdk9sNzlPSUszZUgtaUxmRVZyTlA?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "0c200cfaf41181db",
    "title": "『ノーゲーム・ノーライフ』の描き下ろし 白 F3号キャンバスボード、描き下ろし 白 ミニのぼりの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて | 株式会社arma biancaのプレスリリース",
    "date": "2026-11-24T02:37:34.000Z",
@@ -199,18 +223,6 @@
    "image": null,
    "price": null,
    "kind": "merch"
-  },
-  {
-   "id": "567bfd2ccfe96480",
-   "title": "11月おすすめ・甘デジ・パチンコ新台3選！仮面ライダー BLACK ・ノゲノラ・ワンパンマン2",
-   "date": "2026-11-24T01:00:00.000Z",
-   "summary": "",
-   "source": "DMMぱちタウン",
-   "via": "Google News (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5aU01EbEJFTWZmdzRHWnhqV09zRXVzYVFPRlNBMWx6VUxrTkJjUG95d3dmQmFoNExGdk9sNzlPSUszZUgtaUxmRVZyTlA?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
   },
   {
    "id": "98ea688ece6973f5",
@@ -410,7 +422,7 @@
    "date": "2026-11-07T08:00:00.000Z",
    "summary": "",
    "source": "Yahoo!ニュース",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNc2RLekpyZlcxeHE5ZVgtZVBIc0pZdG0zbi02QzdEOGpxZW9qQms2U3hVSW1lcXA5QlpMdlcyQnFnY0hOeDFHV2lod3RON2xZSTJNUlhGejE1Qi1uMWVWV3lpSFRZT3psUmtBVjJfYmpWd1lzTW95NTJoNW5JN3M?oc=5",
    "image": null,
    "price": null,
@@ -1274,7 +1286,7 @@
    "date": "2026-07-30T03:03:52.000Z",
    "summary": "",
    "source": "Hobby JAPAN Web",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9KZWlWdW9VM2xrLXBHQm1jX3ByeGlpZ0lmQUYzNElkRFZ5RHYzTkZOa21uZGIxQXdNTC16TWNtSVlDSDlLYzZNVw?oc=5",
    "image": null,
    "price": null,
@@ -1586,7 +1598,7 @@
    "date": "2026-05-29T07:00:00.000Z",
    "summary": "",
    "source": "コラボカフェ",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNc3dvb2w1eFVMWk9pLUJfSGFUaHpFM1FaaHVsSlA0M2VhQTJMT29lVkRpRENaUEkwWHdoTTNyRzlWbmpHcTdDNHhjMmRMSXEwczlQUzQzWHQ4RFlhRkRWRnJJcTJsbUlCS24tT3NXM2lLZGpKdTZFUkpJaS1RU0VHSElKa2lVeGNmY21R?oc=5",
    "image": null,
    "price": null,
@@ -1603,6 +1615,18 @@
    "image": null,
    "price": null,
    "kind": "merch"
+  },
+  {
+   "id": "dfe04ab5e33ed8de",
+   "title": "No Game No Life Specials (2014)",
+   "date": "2026-05-19T08:39:44.000Z",
+   "summary": "",
+   "source": "IMDb",
+   "via": "Google News (EN)",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wN0FrTVF5VEF1aWZaZm9DdTIxSUJUTTIxSy1GaTdMWHp5dVNsczFSODI5YUJXNG1oMEpaUGFoZU9MakdhWGR0SjJRMHU5TFJLVE45eUZxQW1OaEhmZEdSRHNlSU81VkpNSTRoMV9kNA?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
   },
   {
    "id": "43cd1eee21cac16f",
@@ -1790,7 +1814,7 @@
    "date": "2026-04-20T07:00:00.000Z",
    "summary": "",
    "source": "コラボカフェ",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQmRxdVJvbVloekNMa0tFQXJCQktIcEJ6NlVGZ1RlMDMtRWd2c3VhTWw0VWt5SlJVTEpJSWV5UDR0eEV2NnBGM3ROYk10VzE2UHJ0Y1VYYkNiTUVzUXNINlhuSHJCUzlLd1oxWkxpbHVyT0VLNGgwS1hEcXplV3lFMXc2U252b3doYTJNTHY1LV9xSVFEUUpPQlJBUHJuSUw1?oc=5",
    "image": null,
    "price": null,
@@ -1862,7 +1886,7 @@
    "date": "2026-04-09T07:00:00.000Z",
    "summary": "",
    "source": "PR TIMES",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vNlp2TzNXcHB3US1xUWFyMVpWcHluS2I0UnJnQW9DbFFLeDBtNUt5MTNXckprUzZYTVhjV3pVejJHUnljcGtMNTcya0lEQzZUTU10V25IZ2lzMXBnNmNkTUxKOGJHTkZRYUE?oc=5",
    "image": null,
    "price": null,
@@ -1994,7 +2018,7 @@
    "date": "2026-03-26T07:00:00.000Z",
    "summary": "",
    "source": "PR TIMES",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nd2RnajJfZEdfcWdhcW4xcXYzOEctVHh3alVrdzhrTFFBMElwOW5MZlBmVEZFOTdMRzBYRnJWUTFHckk4bUhtMWcxd2RZSHA5N0FpY25JQWt1NWpZTC1WdUx2cVB5Z2NhaGc?oc=5",
    "image": null,
    "price": null,
@@ -2150,7 +2174,7 @@
    "date": "2026-02-26T08:00:00.000Z",
    "summary": "",
    "source": "PR TIMES",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PeTJfcFp1cmZVbnJZdHpNT3lJNmtDSjZFbVVTRi1xNjZ3aTIxb3FkTmFGRUo4NFUxeDBXSWtDZUZaaENBQmVuUl9EQVFLZ0ZnMi1mTS0xbi1VQnpoM19WbDF4T29kdlJKNUE?oc=5",
    "image": null,
    "price": null,
@@ -2188,6 +2212,18 @@
    "source": "Anime Corner",
    "via": "Google News (EN)",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQWNxemxHYko0V01haEpnS2VHaWZmMDNKWHIzTTFMdTBuRzVxTFN0MjNPeFlyVk04WjBlYWtPQXFhS1VpTmhnOWFnZDI1RTRuQnVObDhOcHJVcnlmdm5XalIyRXFNLWZQdXQ5ZVBQNDNhZzkxOFQ2UlM0cnJiN0pLVVNJOGdhMGRMN01vSUFTOWhFb25RaHVpTUFDYkpyX05qUUpXYzA0QjQ?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "40d94d4786be1a0b",
+   "title": "Prime Video VP: 'We Want to Become Preferred Destination for Anime Content Globally'",
+   "date": "2026-02-19T08:00:00.000Z",
+   "summary": "",
+   "source": "Anime News Network",
+   "via": "Google News (EN)",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZm5WZFBUMVB2NXBiTm5fblI5NGhxa1dheFJUdzl1NlJvV0FfUzlJZnlGZWpncVhsbjcwRXFnSGZUYWZrWURjang4VmhvcHB6aUdCSHFhMkQ0amx5My16amh5b3FNdE1scnlEQUZFZkhQSFFRTk9zV1BlT05VMEpUNm16VzJ0azRpUVlpTXVEQXNPR004VkNXaW9xZ1BwaG5rWUpkVU5TdDdFbGQ0Q21JVFNOZ3hDYkdKQUZ2aG1iN0NkWEZORTdMUUhyMlMwVm1sY183UQ?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -2335,6 +2371,30 @@
    "image": null,
    "price": null,
    "kind": "merch"
+  },
+  {
+   "id": "cbf35000464bf1ee",
+   "title": "Answerman - Addressing the Amazon AI Dubs Controversy",
+   "date": "2025-12-22T08:00:00.000Z",
+   "summary": "",
+   "source": "Anime News Network",
+   "via": "Google News (EN)",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KMzctRUNGV3JpTC1mY1hDcGdqcjJEeDFkYzBYb2RtMzBjWXZVaWZjQkQyb3dUdUJhNjFBZmNRRWEtMnF5QUZhclN6Z05GYkk0aFVMLWlvczlub1FpR2FCZ0sxWW8wY3FCcjJnZ3NR?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "45122021efe3bf27",
+   "title": "This Week in Anime - The Great Amazon Dub Flub",
+   "date": "2025-12-09T08:00:00.000Z",
+   "summary": "",
+   "source": "Anime News Network",
+   "via": "Google News (EN)",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0wR2dfV2xBSlZGOTR1S0NSNFFmcnF3cjhneUtpTl94M1I4Vmc3NmItckkzVjRqZlNYanY1Zm9nWmlYcWFUU1ZOWjBTc0s3MlAtZFdDYndiWjVzeEI1SGpXRGNRZFdpaFdFTVJrRkt1VTMzTWVrdWZLM3NR?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
   },
   {
    "id": "8e5e5f335afca791",
