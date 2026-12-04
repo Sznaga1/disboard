@@ -1,33 +1,33 @@
 {
- "generatedAt": "2026-12-04T13:55:09.027Z",
+ "generatedAt": "2026-12-04T23:19:59.215Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
-   "count": 53,
-   "added": 39
+   "count": 100,
+   "added": 63
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
-   "count": 55,
-   "added": 28
+   "count": 100,
+   "added": 18
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 24,
-   "added": 14
+   "count": 50,
+   "added": 31
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
-   "count": 54,
-   "added": 32
+   "count": 100,
+   "added": 29
   },
   {
    "id": "ann",
@@ -134,7 +134,7 @@
    "date": "2026-11-26T23:21:17.000Z",
    "summary": "",
    "source": "ニコニコニュース",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HSS1RTS1JMEZtczJ2ek91NFRhY21oMjJCVHBhVllMdXo2Wmx0b2xNaHRYQ2dla015T1dUNzRGXzlERkZ3Uk1hcjJDbVpEWlVRRnFNQmV5UklFbFQxWlBmM3BHMlNXbTZCejB0RzVjTlotc1U?oc=5",
    "image": null,
    "price": null,
@@ -316,6 +316,18 @@
    "source": "Foro3D",
    "via": "Google News (EN)",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSldYYzAwcy1SeWVnRVlwMjl0SUd1RkRUczlSU0FMRlpBd0tRS1NEQVUyRldtd21IZkd6VTBVZ1JaMUxjLW9MTHBveDlxNWR2RHBMdHo3OFZFXzFvcmNSTXlQV1A1LXFCblFyTEg3S05uc21wZ3drRjVETzFia3VvbTBHcWtLNFRHWUQ3N2FwcENfNVlFVGNKejdPUy1ZbkM5VkR3WjN3a1I2RTRRdUlPWEt3?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "08f0bd47e12cf7a4",
+   "title": "『ノーゲーム・ノーライフ』ゆったりとくつろぐ白1／1スケールフィギュアの予約が受付中 販売価格は132万円（税込）",
+   "date": "2026-11-17T08:00:00.000Z",
+   "summary": "",
+   "source": "au Webポータル",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ka3hRenVUNlRudUU5d01UanZYZzNrcU1xanlvM2xEd2otRUt6ZTFVN3BJeXJHZzJDa1pEeTQwVlI5a2Q5RWEtYnBaY0JySlhVbURCMGJYRGVmQzlWQmVDaXVKUkQ4eUhoZWx0ZEF3?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -518,7 +530,7 @@
    "date": "2026-11-06T08:00:00.000Z",
    "summary": "",
    "source": "hobby Watch",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UYTkxTEZvZ2FqeGdTZVhEN2pJTnVPRXNEZ19YZ0t0WG5HX3pxWWRYT1dYNF9ONGFFNF84dWNfX0pvd1puUHh0MW5ha0lfQWtwcXYwRmxneTlic0ViTFNmOW5WU0RnUlk?oc=5",
    "image": null,
    "price": null,
@@ -650,7 +662,7 @@
    "date": "2026-11-06T08:00:00.000Z",
    "summary": "",
    "source": "玩具人 TOY PEOPLE",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yMlptVGxENmttMG9UR2lQM3cxQ2s1eWpnZlFqLTlaQzRXWVB3TU1oaGRJOTVyc0l6dzhtXy1WTjJQVHAxU25HRVFvUnBjamJm?oc=5",
    "image": null,
    "price": null,
@@ -1610,7 +1622,7 @@
    "date": "2026-05-29T07:00:00.000Z",
    "summary": "",
    "source": "コラボカフェ",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNc3dvb2w1eFVMWk9pLUJfSGFUaHpFM1FaaHVsSlA0M2VhQTJMT29lVkRpRENaUEkwWHdoTTNyRzlWbmpHcTdDNHhjMmRMSXEwczlQUzQzWHQ4RFlhRkRWRnJJcTJsbUlCS24tT3NXM2lLZGpKdTZFUkpJaS1RU0VHSElKa2lVeGNmY21R?oc=5",
    "image": null,
    "price": null,
@@ -1826,7 +1838,7 @@
    "date": "2026-04-20T07:00:00.000Z",
    "summary": "",
    "source": "コラボカフェ",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQmRxdVJvbVloekNMa0tFQXJCQktIcEJ6NlVGZ1RlMDMtRWd2c3VhTWw0VWt5SlJVTEpJSWV5UDR0eEV2NnBGM3ROYk10VzE2UHJ0Y1VYYkNiTUVzUXNINlhuSHJCUzlLd1oxWkxpbHVyT0VLNGgwS1hEcXplV3lFMXc2U252b3doYTJNTHY1LV9xSVFEUUpPQlJBUHJuSUw1?oc=5",
    "image": null,
    "price": null,
@@ -1898,7 +1910,7 @@
    "date": "2026-04-09T07:00:00.000Z",
    "summary": "",
    "source": "PR TIMES",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vNlp2TzNXcHB3US1xUWFyMVpWcHluS2I0UnJnQW9DbFFLeDBtNUt5MTNXckprUzZYTVhjV3pVejJHUnljcGtMNTcya0lEQzZUTU10V25IZ2lzMXBnNmNkTUxKOGJHTkZRYUE?oc=5",
    "image": null,
    "price": null,
@@ -2030,7 +2042,7 @@
    "date": "2026-03-26T07:00:00.000Z",
    "summary": "",
    "source": "PR TIMES",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nd2RnajJfZEdfcWdhcW4xcXYzOEctVHh3alVrdzhrTFFBMElwOW5MZlBmVEZFOTdMRzBYRnJWUTFHckk4bUhtMWcxd2RZSHA5N0FpY25JQWt1NWpZTC1WdUx2cVB5Z2NhaGc?oc=5",
    "image": null,
    "price": null,
@@ -2186,7 +2198,7 @@
    "date": "2026-02-26T08:00:00.000Z",
    "summary": "",
    "source": "PR TIMES",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PeTJfcFp1cmZVbnJZdHpNT3lJNmtDSjZFbVVTRi1xNjZ3aTIxb3FkTmFGRUo4NFUxeDBXSWtDZUZaaENBQmVuUl9EQVFLZ0ZnMi1mTS0xbi1VQnpoM19WbDF4T29kdlJKNUE?oc=5",
    "image": null,
    "price": null,
