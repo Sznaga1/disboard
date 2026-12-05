@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T08:00:08.423Z",
+ "generatedAt": "2026-12-05T17:17:56.072Z",
  "sources": [
   {
    "id": "gnews-en",
@@ -13,7 +13,7 @@
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 16
+   "added": 14
   },
   {
    "id": "gnews-merch-en",
@@ -134,7 +134,7 @@
    "date": "2026-11-26T23:21:17.000Z",
    "summary": "",
    "source": "ニコニコニュース",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HSS1RTS1JMEZtczJ2ek91NFRhY21oMjJCVHBhVllMdXo2Wmx0b2xNaHRYQ2dla015T1dUNzRGXzlERkZ3Uk1hcjJDbVpEWlVRRnFNQmV5UklFbFQxWlBmM3BHMlNXbTZCejB0RzVjTlotc1U?oc=5",
    "image": null,
    "price": null,
@@ -1432,6 +1432,18 @@
    "source": "PR TIMES",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xeTJTRlMzelZRYkNvb0tSbVQ2ZWVfNUV2Qm8zeXRxQmpVUWtQazVsVDRSRnFKUGotYXZnankyOGVPcHF5YW1GSzRnNVFqRlc4NTlmWWoybDd2RG5FT09HaDRJYy1yS3JTTlE?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "499505b97f01a9ed",
+   "title": "『ノーゲーム・ノーライフ』より、原作11巻に登場する「ブラックしろ」がフィギュアで登場。あみあみにて予約受付中。",
+   "date": "2026-06-29T07:00:00.000Z",
+   "summary": "",
+   "source": "毎日キレイ",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqejk4N1JvdU44c3lXeS1hV1lfdE5vUktKUEtzVTFVVm5FUFRiZjAyd3YwT3lUSDFVMDF4eFQ3T2JJTTczVVJoaUJVRTM0M1hESGY3NVd2NWlPVnByc1lYV3hfUkpPMTFwR0YtR2xxVUo4Yk1NR1d2M0l3?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
