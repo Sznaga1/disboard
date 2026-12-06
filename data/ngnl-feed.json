@@ -1,33 +1,33 @@
 {
- "generatedAt": "2026-12-06T01:45:49.480Z",
+ "generatedAt": "2026-12-06T13:40:34.225Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 63
+   "added": 65
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 15
+   "added": 13
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 50,
-   "added": 32
+   "count": 49,
+   "added": 30
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 29
+   "added": 27
   },
   {
    "id": "ann",
@@ -1617,18 +1617,6 @@
    "kind": "merch"
   },
   {
-   "id": "ce5c2799deba02fb",
-   "title": "Artist Yuu Kamiya of \"No Game No Life\" Fame Declares: \"I'd Rather Quit Than Draw Pubic Hair!\" After Viral Suggestion to Avoid Bans",
-   "date": "2026-06-09T02:50:47.000Z",
-   "summary": "",
-   "source": "玩具人 TOY PEOPLE",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zRTRNaWgzdG1jcEZSMzU5cmRRMzBpa190QU1fc3hpSzNYLXpEczNzTW9zRFF2bFJQR0pJLWFJc0FWdnJPMFJ3aWZBQ2VRcktB?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
    "id": "f9f2c4d135ded0b2",
    "title": "【スマイルフェス2026】スケールフィギュア編①：『初音ミク』『勝利の女神：NIKKE』『ブルーアーカイブ』など新作アイテムが多数公開！",
    "date": "2026-06-08T07:00:00.000Z",
@@ -1672,6 +1660,18 @@
    "source": "電撃ホビーウェブ",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQZ254YUU2MjE4cTlTcXFXemE1TWFmQndXdlRzUXJLelNLRVRrbWhQeEs1QU5HcWhrMU82SUItaWhhdnR1cXZLdWRRU0FXd0x4Wnc?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "102092842dcf5f47",
+   "title": "Weekly Figure Roundup: 31 May, 2026 to 06 Jun, 2026",
+   "date": "2026-06-06T07:00:00.000Z",
+   "summary": "",
+   "source": "Tokyo Otaku Mode",
+   "via": "Google News: merch (EN)",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUmJROTRubU5rVEkwV0RZNE5ZekZNN3B1V0tYSGNQNk9VVnpTZkFhc2hmUE1rdWprSi1ZSUs5a3NJNExuRGQ5VHJjNEluSXVKRVhRZnpWN1NhRkExcFJQbkxNMnFrUkhBUjBEaWk4d1RCbzREYTE5dy1mclNfNk9wWU1DRTUzQ2VoZU9YbnZjZkxwbElPNXAySmdKWDhmaXFpamc?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -2059,6 +2059,18 @@
    "image": null,
    "price": null,
    "kind": "merch"
+  },
+  {
+   "id": "ce5c2799deba02fb",
+   "title": "Artist Yuu Kamiya of \"No Game No Life\" Fame Declares: \"I'd Rather Quit Than Draw Pubic Hair!\" After Viral Suggestion to Avoid Bans",
+   "date": "2026-03-27T07:00:00.000Z",
+   "summary": "",
+   "source": "玩具人 TOY PEOPLE",
+   "via": "Google News (EN)",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zRTRNaWgzdG1jcEZSMzU5cmRRMzBpa190QU1fc3hpSzNYLXpEczNzTW9zRFF2bFJQR0pJLWFJc0FWdnJPMFJ3aWZBQ2VRcktB?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
   },
   {
    "id": "01678ee91a1c0c1e",
