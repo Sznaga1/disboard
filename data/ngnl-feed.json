@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T17:17:56.072Z",
+ "generatedAt": "2026-12-06T01:45:49.480Z",
  "sources": [
   {
    "id": "gnews-en",
@@ -13,7 +13,7 @@
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 14
+   "added": 15
   },
   {
    "id": "gnews-merch-en",
@@ -105,6 +105,18 @@
    "kind": "merch"
   },
   {
+   "id": "cab00c9b56dc5a32",
+   "title": "お値段なんと132万円！ 「ノゲノラ」白の等身大フィギュアが登場♪ 華奢なシルエット、脱げかけの靴下…クオリティの高さに震える！",
+   "date": "2026-11-27T08:00:00.000Z",
+   "summary": "",
+   "source": "アニメ！アニメ！",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HeWpPWW03V1RtelcwZkVJVmEwNnVwOHZKRHd3b3BoSTRlZmc4MkxPQ3I4UXJHWENMMldPaFhySm5ScHV2Vm1RdDRfRlRLeHpuMVoyUk1oOE1wU25HaVotc2lR?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
    "id": "cada5246ee58266d",
    "title": "お値段なんと132万円！ 「ノゲノラ」白の等身大フィギュアが登場♪ 華奢なシルエット、脱げかけの靴下…クオリティの高さに震える！",
    "date": "2026-11-27T00:23:16.000Z",
@@ -160,18 +172,6 @@
    "source": "Yahoo!ニュース",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTTUctNHhOZ3Q2cDAzSU1fSUtIOWt5a1dnMVY3a2ZPZGpSdU5nN0ZfQjB1OXI2VFJpLTJBcnZScHUxSkI5cmI1VmVJVGZfMlhKQmg3ODZ0VE9GS09DMFNtZXBwNVlmVWE4UEtBQ3BHOFlUSVFvNmx1VzNIM2pQZGc?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "cab00c9b56dc5a32",
-   "title": "お値段なんと132万円！ 「ノゲノラ」白の等身大フィギュアが登場♪ 華奢なシルエット、脱げかけの靴下…クオリティの高さに震える！",
-   "date": "2026-11-26T22:30:03.000Z",
-   "summary": "",
-   "source": "アニメ！アニメ！",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HeWpPWW03V1RtelcwZkVJVmEwNnVwOHZKRHd3b3BoSTRlZmc4MkxPQ3I4UXJHWENMMldPaFhySm5ScHV2Vm1RdDRfRlRLeHpuMVoyUk1oOE1wU25HaVotc2lR?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -239,7 +239,7 @@
   {
    "id": "0c200cfaf41181db",
    "title": "『ノーゲーム・ノーライフ』の描き下ろし 白 F3号キャンバスボード、描き下ろし 白 ミニのぼりの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて | 株式会社arma biancaのプレスリリース",
-   "date": "2026-11-24T02:37:34.000Z",
+   "date": "2026-11-24T08:00:00.000Z",
    "summary": "",
    "source": "PR TIMES",
    "via": "Google News: グッズ (JP)",
@@ -1324,6 +1324,18 @@
    "source": "玩具人 TOY PEOPLE",
    "via": "Google News: merch (EN)",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RYVlXN3NYckNLTnZlb2lJRzd5eklwdmRuY2VBS19wTEZSTWpqbnhQUlNnNDNZblRpUG1lLXdEakdXeWdCbnAwVDdvRGpWUC1n?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "54385f551aea808c",
+   "title": "ノゲノラ ポップアップストア in ボークス秋葉原 8月28日より開催!",
+   "date": "2026-08-21T07:00:00.000Z",
+   "summary": "",
+   "source": "コラボカフェ",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNR0NITTlqaHg4WXM1S2UzbGd6dkk2Yzhsa0NnVmlEOHd0cHBvS3g3WU1LQ3dOdDNLbE1VazFPMHNsU2VsUHlncGFUYkRyMW5jeVJ0NFh0M1dKRUZWM0lNZ1FaQl83RWVDbHVzSllsNDhvek1FWDYzSXN3WlVlbGlpQi1zRzJvOW8?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
