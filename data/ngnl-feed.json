@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-06T13:40:34.225Z",
+ "generatedAt": "2026-12-06T22:49:24.684Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 65
+   "added": 64
   },
   {
    "id": "gnews-ja",
@@ -27,7 +27,7 @@
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 27
+   "added": 22
   },
   {
    "id": "ann",
@@ -44,6 +44,30 @@
   }
  ],
  "items": [
+  {
+   "id": "5cf80e59abb105a1",
+   "title": "アルマビアンカがノーゲーム・ノーライフ ゼロの新作グッズ12種の受注を開始",
+   "date": "2026-12-05T18:53:31.000Z",
+   "summary": "",
+   "source": "Dellows News",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE94MjllQjBEeDEyeDlPMXQ3Zm1ZaTJBay1vMXZ2Y19BNXpPWlhmczlwSnVzSGhZSUlpbm5yS3V5Q1pxdElxSWpZ?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "7b80be1900d8ff46",
+   "title": "二次元コスパ、ノーゲーム・ノーライフ白のMA-1とコーチジャケットを27年1月発売へ",
+   "date": "2026-12-05T11:59:15.000Z",
+   "summary": "",
+   "source": "Dellows News",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1MTWRIQjE5b3JFM1NDcy05ZXdzaE5yS2Rxb21UVFhPMmEtVGdjOXROR040cGFPT3NaSFNxN0ZkMnNFdzM0WDJv?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
   {
    "id": "0f79d5cd9b1d8399",
    "title": "高尾「eノーゲーム・ノーライフ119Ver.」が4週で稼働貢献終了",
@@ -410,7 +434,7 @@
    "date": "2026-11-09T08:00:00.000Z",
    "summary": "",
    "source": "PR TIMES",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rVE8xam9vWlRHV1ZoUEVBdWZPNkZXMjcwY0h2Q0hveUE2ZWhxa0xyT0hPSmN1OW5nbW5wZ3J0SXhnR3VhQWh6TndYSUloODA5eVA4SzI3MUliTW05SGxCQ3Rrb2xEdF85dFE?oc=5",
    "image": null,
    "price": null,
@@ -443,7 +467,7 @@
   {
    "id": "40e521d686094858",
    "title": "お値段132万円の迫力！『ノゲノラ』の“等身大”フィギュア登場、くつろぐ華奢な天才少女白を再現 重量50kg超え",
-   "date": "2026-11-07T12:49:33.000Z",
+   "date": "2026-11-07T08:00:00.000Z",
    "summary": "",
    "source": "オタク総研",
    "via": "Google News: グッズ (JP)",
@@ -837,6 +861,18 @@
    "kind": "news"
   },
   {
+   "id": "1861e95a2438529b",
+   "title": "「白」を高精細なフルカラープリント！『ノーゲーム・ノーライフ』より、「MA-1 ジャケット」と「コーチジャケット」が登場！【株式会社コスパ】",
+   "date": "2026-11-05T08:00:00.000Z",
+   "summary": "",
+   "source": "Infoseek",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xVEJpVll5akRrTm1hSkY4Tl9mdjVXUnJEUlpCQUp0aTA4NnB6MmFBUTl2ZFB4Z3B1aDNyYkRNSTZEY0UxSjhrMjJfZjFReWNQU1d4N3Bjdjl0b3p4aHZraEVGNm1PMnEzaDUwTE9YREIxQQ?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "b8baeefae94823ca",
    "title": "『ノーゲーム・ノーライフ』水着ドレス姿の白のノンスケールフィギュアが2027年6月発売",
    "date": "2026-11-04T23:01:10.000Z",
@@ -1072,6 +1108,18 @@
    "source": "玩具人 TOY PEOPLE",
    "via": "Google News: merch (EN)",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xZ0lKS3RaOU1ONlpCejE1Rl9oZ3g2bjRzSUY2WUl6TGpxTTBjOWRLdGRxWm44NXE4MmQ4WElfZDdYNlctUUdOUFdmZ1FlbzBy?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "80618ed5ef24fc28",
+   "title": "『ノーゲーム・ノーライフ』白が“水着ドレス”姿でフィギュア化！1.2万円で華奢なシルエットや長い髪を再現",
+   "date": "2026-10-01T07:00:00.000Z",
+   "summary": "",
+   "source": "オタク総研",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE51ZndSX0Z4Y3p0SEZaajA2UTZha0xFa3RrYmpiMnRLM29PakVWZXNEUHd4aV9FVFR3eWZuaDFFNzdqQnRWZEFvbzJMMA?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -1456,6 +1504,18 @@
    "source": "毎日キレイ",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqejk4N1JvdU44c3lXeS1hV1lfdE5vUktKUEtzVTFVVm5FUFRiZjAyd3YwT3lUSDFVMDF4eFQ3T2JJTTczVVJoaUJVRTM0M1hESGY3NVd2NWlPVnByc1lYV3hfUkpPMTFwR0YtR2xxVUo4Yk1NR1d2M0l3?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "76acd47fc4b376aa",
+   "title": "『ノーゲーム・ノーライフ』原作版権から「ブラックしろ」がフィギュア化！ダークな雰囲気×クリア素材で魅力再現",
+   "date": "2026-06-29T07:00:00.000Z",
+   "summary": "",
+   "source": "オタク総研",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kY2I4RlRWMGtiVkp5aVBpby1VSzlSb3BCN2F6WUlFRzRwZEVqUW9qSHBpelJHd2NDcjBqSXNIZEhUMFBQY3FzTEVCNA?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -1965,6 +2025,18 @@
    "kind": "news"
   },
   {
+   "id": "da70b5653a8cfdc3",
+   "title": "Official No Game No Life Fragrance Collection Features Shiro and Jibril Perfumes",
+   "date": "2026-04-10T07:00:00.000Z",
+   "summary": "",
+   "source": "Essential Japan",
+   "via": "Google News (EN)",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVUIza29MQjhfZlRwYWZjdkwycl91OVFaWXhPaDBjZlYyVEpiczlBaUJMRGV5V25UVUtVVkZVQnREWEQxMVdrZmI0MnBXQURDX2l1ZUVEMmZWbV9fa19ibjNwcnpueFh5dXZ0WWJ4U2xib2hjLTI5NUhYQVVkLThTRDFLQkx6dm13M2E3OEhKYnZ5bmZ3bTJCN191d29kQ1lHSmNCNWRpY0NTYUpTTnJaWXBxVWI?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "6cb70c7f41d5d523",
    "title": "『ノーゲーム・ノーライフ』の腕時計の受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
    "date": "2026-04-09T07:00:00.000Z",
@@ -2385,6 +2457,18 @@
    "kind": "merch"
   },
   {
+   "id": "3a290ffd484b5e06",
+   "title": "『ノゲノラ』の白が新作フィギュアに！セーラー服風の特別衣装と髪加工でリアリティを演出",
+   "date": "2026-02-02T08:00:00.000Z",
+   "summary": "",
+   "source": "オタク総研",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BWUUxYlRjcHV4R3F4MG1mcGhuY19LZmdnZXcwekV3cWxEWE5IdEpDY09NbkxMN0FBZzdqQWttOENRSUppX1UybUxYcw?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
    "id": "19f2ac298ffe7a64",
    "title": "ノーゲーム・ノーライフ ゼロ：映画・アニメ",
    "date": "2026-01-30T00:33:58.000Z",
@@ -2440,6 +2524,18 @@
    "source": "コラボカフェ",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNODAtMGlqNUpWejZZTDEtRHl2M3lvc3AyaU5tVjB6b3RVak40RDhkMG5IaDhFQmM5Q2IxZXBzaTYxQk5hVGltVldJOWpHcnlxV3d6T29uVlprWXkwcEMycUQweHhBR3prMWFiWHg5QXhTUjRNRjE3Y2p5eEJWZFAxV1VTS19aSVFuWlROTGhiZlhUNjdOTlBLTEpvejd4NWxHWjhNR29yZHRHZ9IBsgFBVV95cUxOeWpkR1F4bjR6ZF94ZWtPemdJU2NTeFV4cWsydHFYUDE2V2dhSWVYSU5WUjdtLXFMVmxnMlpxVmo2eEVDcnVPcExYeGtJc25neWJvd1JXM0k0NVVWeWlLbm1lVDdsY1FLYzhyVFNfM0FuMjNkWmVlVS12S0RZV0JHdEdHUVFTVnZ0Mng1RzVrdjduWmRuUTA0cjRocjZqQnhiZkkxMDFBang3QzNmYkpyTlFn?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "e0d3481c86e2718a",
+   "title": "ノーゲーム・ノーライフ 着物姿のスリーブなどサプライグッズ 4月発売!｜予約は2月15日まで",
+   "date": "2026-01-13T08:00:00.000Z",
+   "summary": "",
+   "source": "コラボカフェ",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNODAtMGlqNUpWejZZTDEtRHl2M3lvc3AyaU5tVjB6b3RVak40RDhkMG5IaDhFQmM5Q2IxZXBzaTYxQk5hVGltVldJOWpHcnlxV3d6T29uVlprWXkwcEMycUQweHhBR3prMWFiWHg5QXhTUjRNRjE3Y2p5eEJWZFAxV1VTS19aSVFuWlROTGhiZlhUNjdOTlBLTEpvejd4NWxHWjhNR29yZHRHZw?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
