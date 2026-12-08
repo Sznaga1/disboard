@@ -104,6 +104,8 @@ Pages.quiz = (ctx) => {
     const audio = new Audio();
     audio.preload = 'auto';
     audio.volume = QuizStore.vol();
+    // bezpiecznik: klip gra tylko w trakcie swojego pytania (nie w odsłonie, nie w tle)
+    audio.addEventListener('playing', () => { if (!ctx.alive() || st.audio !== audio || st.phase !== 'play') audio.pause(); });
     const p = new Promise((resolve, reject) => {
       const to = setTimeout(() => { cleanup(); reject(new Error('timeout')); }, 12000);
       const cleanup = () => { clearTimeout(to); audio.onloadedmetadata = audio.oncanplay = audio.onseeked = audio.onerror = null; };
@@ -127,11 +129,16 @@ Pages.quiz = (ctx) => {
   }
   function playClip() {
     const a = st.audio;
-    if (!a || !st.q) return;
+    if (!a || !st.q || st.phase !== 'play') return;
     a.currentTime = st.q.start;
     a.volume = QuizStore.vol();
     st.playing = true;
-    a.play().catch(() => { st.playing = false; renderMeter(); toast('Przeglądarka zablokowała dźwięk. Kliknij „Odtwórz jeszcze raz”.', { kind: 'warn' }); });
+    a.play().catch((err) => {
+      // AbortError = odtwarzanie przerwane pauzą (odpowiedź w trakcie startu), to nie blokada
+      if (!ctx.alive() || st.audio !== a || st.phase !== 'play' || (err && err.name === 'AbortError')) return;
+      st.playing = false; renderMeter();
+      toast('Przeglądarka zablokowała dźwięk. Kliknij „Odtwórz jeszcze raz”.', { kind: 'warn' });
+    });
     const tick = () => {
       if (!ctx.alive() || !st.playing) return;
       const t = a.currentTime - st.q.start;
@@ -142,14 +149,11 @@ Pages.quiz = (ctx) => {
     st.raf = requestAnimationFrame(tick);
     renderMeter(0);
   }
-  // w odsłonie piosenka gra dalej od miejsca fragmentu
-  function playOn() {
-    const a = st.audio;
-    if (!a) return;
+  // po odpowiedzi i po „Nie wiem” zawsze cisza, także gdy fragment jeszcze trwał
+  function silence() {
     cancelAnimationFrame(st.raf);
     st.playing = false;
-    a.volume = QuizStore.vol();
-    if (a.paused) a.play().catch(() => {});
+    if (st.audio) st.audio.pause();
   }
 
   /* ---------- przebieg gry ---------- */
@@ -224,7 +228,7 @@ Pages.quiz = (ctx) => {
     } else {
       endRun(st.q.key);
     }
-    playOn();
+    silence();
     render();
     warmMedia(st.q.a.id);
   }
@@ -232,7 +236,7 @@ Pages.quiz = (ctx) => {
     if (st.phase !== 'play') return;
     st.answer = null; st.result = { ok: false, gaveUp: true };
     endRun(st.q.key);
-    playOn();
+    silence();
     render();
     warmMedia(st.q.a.id);
   }
