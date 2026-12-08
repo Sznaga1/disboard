@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-08T02:16:31.232Z",
+ "generatedAt": "2026-12-08T15:40:02.784Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 66
+   "added": 67
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 16
+   "added": 11
   },
   {
    "id": "gnews-merch-en",
@@ -27,7 +27,7 @@
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 23
+   "added": 24
   },
   {
    "id": "ann",
@@ -50,7 +50,7 @@
    "date": "2026-12-05T18:53:31.000Z",
    "summary": "",
    "source": "Dellows News",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE94MjllQjBEeDEyeDlPMXQ3Zm1ZaTJBay1vMXZ2Y19BNXpPWlhmczlwSnVzSGhZSUlpbm5yS3V5Q1pxdElxSWpZ?oc=5",
    "image": null,
    "price": null,
@@ -470,7 +470,7 @@
    "date": "2026-11-07T08:00:00.000Z",
    "summary": "",
    "source": "オタク総研",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBektwRUVvalJrc1lPanl1TW40aVZHamhiUnhXS2RLbVVQSnVCRnotT0tRdFJqS2RwQzVveXRYaGJCS3Exa1Zid2tMaw?oc=5",
    "image": null,
    "price": null,
@@ -837,6 +837,18 @@
    "kind": "news"
   },
   {
+   "id": "03cf57fbdb626f82",
+   "title": "『ノーゲーム・ノーライフ』から、「白」の1/1スケールフィギュアが登場",
+   "date": "2026-11-06T08:00:00.000Z",
+   "summary": "",
+   "source": "Mantan Web",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uZlBXNTNhR3ZQejU5UVdKMFJycGNUNVNiTHU2bUFZX0s3OXY1bi0xbFM1czFpSzROczl6SUg2d0Uyd3E5VjVFcHk0d0JwMlI2bHFld0d4VmFLVHJNNWFKeXRrVllDRS0wLTlGajBZUnN3V2h6UVE?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
    "id": "f61b81d905b9407b",
    "title": "全高72cm、全幅110cmの等身大サイズ！「ノーゲーム・ノーライフ」より「白」が1/1スケールスタチューで登場 (HOBBY Watch)",
    "date": "2026-11-06T07:51:00.000Z",
@@ -1142,7 +1154,7 @@
    "date": "2026-10-01T07:00:00.000Z",
    "summary": "",
    "source": "オタク総研",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE51ZndSX0Z4Y3p0SEZaajA2UTZha0xFa3RrYmpiMnRLM29PakVWZXNEUHd4aV9FVFR3eWZuaDFFNzdqQnRWZEFvbzJMMA?oc=5",
    "image": null,
    "price": null,
@@ -1497,6 +1509,18 @@
    "kind": "news"
   },
   {
+   "id": "8e267db65d7ba200",
+   "title": "eノーゲーム・ノーライフV2B が検定通過",
+   "date": "2026-07-10T07:00:00.000Z",
+   "summary": "",
+   "source": "遊技日本",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xbnUycU5wV3NuSzJOVTc2WkZVS01Kb19hejZrb3NYSXJjNjAyR3QzOTd5bzVRdmtMWmhCWEwtdTdYN0ZEVzdfdjczTS1MQkRBNC1McWE1ODdkOGlhblVMSUdBUnN2RGM?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "638525b6e6121035",
    "title": "FWENCLUBから『ピーナッツ』の「“Chill” as Snoopy 2021 野球Ver.」1/1スケールフィギュアが登場！世界限定1,000体で予約開始！",
    "date": "2026-07-06T06:14:25.000Z",
@@ -1550,7 +1574,7 @@
    "date": "2026-06-29T07:00:00.000Z",
    "summary": "",
    "source": "オタク総研",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kY2I4RlRWMGtiVkp5aVBpby1VSzlSb3BCN2F6WUlFRzRwZEVqUW9qSHBpelJHd2NDcjBqSXNIZEhUMFBQY3FzTEVCNA?oc=5",
    "image": null,
    "price": null,
@@ -1876,6 +1900,18 @@
    "source": "PR TIMES",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LYzUyVWNwcUF3WmVyMWJwT0N3SUV1alJMcGFpQzNpS0IyVVRoWHhxeGVFbHJFOEVLcUZhZUtoXzFpcDJJek52eENlS0FqQTgyVDlhYVo3WlpPQ0FzdWFYNG1keHJIbG5vbnc?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "2f4c3d6e988f1a2d",
+   "title": "No Game No Life",
+   "date": "2026-05-14T07:00:00.000Z",
+   "summary": "",
+   "source": "YouTube",
+   "via": "Google News (EN)",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rVFFBZkZNZUxDWXg4MG8xcFozWkZfY0FoVkR4eHk3Y3JSTktkV3JFcllFamhkbWRUVE5ZN2x4S1Nsb3dGV25JV0Nkcjd4MGdf?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -2510,7 +2546,7 @@
    "date": "2026-02-02T08:00:00.000Z",
    "summary": "",
    "source": "オタク総研",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BWUUxYlRjcHV4R3F4MG1mcGhuY19LZmdnZXcwekV3cWxEWE5IdEpDY09NbkxMN0FBZzdqQWttOENRSUppX1UybUxYcw?oc=5",
    "image": null,
    "price": null,
