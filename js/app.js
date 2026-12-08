@@ -237,12 +237,13 @@ const ROUTES = [
   [/^\/ngnl$/, 'ngnl', []],
   [/^\/lulu(?:\/(\w+))?$/, 'lulu', ['tab']],
   [/^\/skaner$/, 'scanner', []],
+  [/^\/quiz$/, 'quiz', []],
   [/^\/statystyki(?:\/(\w+))?$/, 'stats', ['tab']],
   [/^\/osoba\/(\d+)$/, 'person', ['id']],
   [/^\/historia(?:\/(\d+))?$/, 'history', ['id']],
   [/^\/ustawienia$/, 'settings', []],
 ];
-const NAV_OF = { home: 'home', list: 'list', search: 'search', anime: 'search', upcoming: 'upcoming', ngnl: 'ngnl', lulu: 'lulu', scanner: 'scanner', stats: 'stats', person: 'search', history: 'history', settings: 'settings' };
+const NAV_OF = { home: 'home', list: 'list', search: 'search', anime: 'search', upcoming: 'upcoming', ngnl: 'ngnl', lulu: 'lulu', scanner: 'scanner', quiz: 'quiz', stats: 'stats', person: 'search', history: 'history', settings: 'settings' };
 
 let viewToken = 0;
 let viewCleanups = [];

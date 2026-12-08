@@ -173,7 +173,7 @@ async function main() {
     B.close();
 
     console.log('Ekrany');
-    const routes = ['#/', '#/lista', '#/lista/watching', '#/szukaj', '#/anime/100001', '#/premiery', '#/ngnl', '#/lulu', '#/lulu/skiny', '#/lulu/emotki', '#/lulu/ikony', '#/lulu/patche', '#/skaner', '#/statystyki', '#/statystyki/nerd', '#/statystyki/rok', '#/historia', '#/historia/100001', '#/ustawienia'];
+    const routes = ['#/', '#/lista', '#/lista/watching', '#/szukaj', '#/anime/100001', '#/premiery', '#/ngnl', '#/lulu', '#/lulu/skiny', '#/lulu/emotki', '#/lulu/ikony', '#/lulu/patche', '#/skaner', '#/quiz', '#/statystyki', '#/statystyki/nerd', '#/statystyki/rok', '#/historia', '#/historia/100001', '#/ustawienia'];
     for (const r of routes) {
       const before = A.logs.length;
       await A.ev(`(location.hash = ${JSON.stringify(r)}, new Promise((res) => setTimeout(res, 700)))`);

@@ -110,6 +110,20 @@ Zakładka *Skaner kadrów* rozpoznaje anime ze zrzutu ekranu: podaje serię, odc
 - **Historia:** ostatnie 12 skanów zapisuje się w przeglądarce. Ponowne otwarcie wyniku nie zużywa limitu.
 - **Wiarygodność:** poniżej 90% podobieństwa wynik zwykle jest błędny. Najlepiej działają kadry bez napisów, logo i czarnych pasów.
 
+## Quiz openingów
+
+Zakładka *Quiz openingów* (na razie tylko w bocznym menu na komputerze). Słuchasz 10 sekund openingu i wpisujesz anime. Gra nie ma końca: liczy się seria trafień z rzędu, a pierwsza pomyłka kończy podejście.
+
+- **Poziomy** według popularności w AniList: *Łatwy* (300 najpopularniejszych anime, OP1 i OP2), *Średni* (1000, do OP4), *Trudny* (2500, wszystkie OP), *Otaku* (cała baza) i *Moja lista* (anime z Twojej listy poza „Planuję”). Rekord każdego poziomu liczy się osobno.
+- **Odpowiedź:** wpisujesz tytuł (angielski, romaji, japoński albo synonim) i wybierasz anime z podpowiedzi. Liczy się dokładny sezon. Sezon z kilkoma openingami ma na liście znaczek „2 OP”, „3 OP” itd. i trzeba wtedy wybrać numer (klawisze 1–9 albo strzałki). Ten sam opening w innym wpisie, np. w drugiej części sezonu, też się liczy.
+- **Podpowiedzi:** 3 na całe podejście i jedna więcej co 10 trafień z rzędu. Przy jednym pytaniu odsłaniasz kolejno: format, sezon, liczbę openingów i gatunki; czy masz to anime na liście (status i ocena); maskę tytułu („N_ G___ N_ L___”).
+- **Skróty:** Enter wybiera podpowiedź i zatwierdza, Alt+H daje podpowiedź, Alt+R odtwarza fragment jeszcze raz. Pisanie poza polem trafia do pola odpowiedzi.
+- Po odpowiedzi piosenka gra dalej. Widać tytuł piosenki i wykonawcę, możesz obejrzeć opening i dodać anime na listę.
+- Opening, który się nie wczyta, przepada bez utraty serii. Wyjście z zakładki w trakcie podejścia zapisuje serię bez pomyłki.
+- Rekordy, ostatnie podejścia i najczęstsze pomyłki zapisują się na liście (`S.meta.quiz`), więc przechodzą między urządzeniami razem z kontem.
+
+**Baza openingów.** `tools/build-themes.mjs` pobiera openingi z AnimeThemes.moe (przez GraphQL, bo ich REST API bywa wyłączone), a z AniList popularność, okładki, tytuły i gatunki. Wynik zapisuje w `data/themes.json` (ok. 4200 anime, 5300 openingów, bez pozycji 18+). Workflow `.github/workflows/themes.yml` odświeża bazę w każdy poniedziałek. Ręcznie: *Actions → Baza openingów → Run workflow* albo `node tools/build-themes.mjs` (ok. 5 minut). Nagrania gra prosto z serwera AnimeThemes. Testy: `tests/quiz.test.mjs`.
+
 ## Tłumacz wiadomości NGNL
 
 Japońskie nagłówki w centrum NGNL tłumaczą się same na angielski, a oryginał zostaje pod spodem. Przy każdej japońskiej wiadomości jest link „Czytaj artykuł po angielsku” przez Google Tłumacza.

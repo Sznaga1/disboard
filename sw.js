@@ -12,7 +12,7 @@ const SHELL = [
   'js/translate.js', 'js/charts.js', 'js/ui.js',
   'js/pages/common.js', 'js/pages/home.js', 'js/pages/list.js', 'js/pages/search.js', 'js/pages/anime.js',
   'js/pages/upcoming.js', 'js/pages/ngnl.js', 'js/pages/lulu.js', 'js/pages/stats.js', 'js/pages/settings.js', 'js/pages/lightbox.js',
-  'js/nerd.js', 'js/year.js', 'js/person.js', 'js/ngnl-timeline.js', 'js/watch-order.js', 'js/radar.js', 'js/scanner.js',
+  'js/nerd.js', 'js/year.js', 'js/person.js', 'js/ngnl-timeline.js', 'js/watch-order.js', 'js/radar.js', 'js/scanner.js', 'js/quiz-core.js', 'js/quiz.js',
   'js/quickadd.js', 'js/fx.js', 'js/app.js',
   'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png',
 ];
