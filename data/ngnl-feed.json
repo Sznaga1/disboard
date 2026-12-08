@@ -1,32 +1,33 @@
 {
- "generatedAt": "2026-12-07T08:31:51.015Z",
+ "generatedAt": "2026-12-08T02:16:31.232Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "count": 100,
+   "added": 66
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 8
+   "added": 16
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
    "count": 49,
-   "added": 35
+   "added": 31
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 24
+   "added": 23
   },
   {
    "id": "ann",
@@ -176,18 +177,6 @@
    "kind": "merch"
   },
   {
-   "id": "b3f77129e38eb04a",
-   "title": "お値段なんと132万円！ 「ノゲノラ」白の等身大フィギュアが登場♪ 華奢なシルエット、脱げかけの靴下…クオリティの高さに震える！",
-   "date": "2026-11-26T22:41:53.000Z",
-   "summary": "",
-   "source": "au Webポータル",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MdmIyeWtJUmtRQk1EQ3JfajRKeEhNRVJBNGpQNmJLN3VRN0dqQ3JjSENMZFNsT211RWd1bFJsWDNtVG5NbEVYVDBMRDNtdzU3TmdIX0Ryc2VxMGE2cDJvMzd3V0pDNWctR0VSTEt3?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
    "id": "4016da15c6596d2a",
    "title": "お値段なんと132万円！ 「ノゲノラ」白の等身大フィギュアが登場♪ 華奢なシルエット、脱げかけの靴下…クオリティの高さに震える！（アニメ！アニメ！）",
    "date": "2026-11-26T22:30:03.000Z",
@@ -222,6 +211,18 @@
    "image": null,
    "price": null,
    "kind": "news"
+  },
+  {
+   "id": "b3f77129e38eb04a",
+   "title": "お値段なんと132万円！ 「ノゲノラ」白の等身大フィギュアが登場♪ 華奢なシルエット、脱げかけの靴下…クオリティの高さに震える！",
+   "date": "2026-11-26T08:00:00.000Z",
+   "summary": "",
+   "source": "au Webポータル",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MdmIyeWtJUmtRQk1EQ3JfajRKeEhNRVJBNGpQNmJLN3VRN0dqQ3JjSENMZFNsT211RWd1bFJsWDNtVG5NbEVYVDBMRDNtdzU3TmdIX0Ryc2VxMGE2cDJvMzd3V0pDNWctR0VSTEt3?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
   },
   {
    "id": "b06d44ee2e8cc400",
@@ -781,7 +782,7 @@
    "date": "2026-11-06T08:00:00.000Z",
    "summary": "",
    "source": "Infoseek",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDa045Qng3YVhwRDB2WWljeF9meEZQUHBlV3hIakxiMTdUQzFWV3R4SzZPMFV0bV9rZGwxbjkyY3d4X1ZlRG5iMVFsUkxaYjJDOEpWT2pwczNiMUxRSEE0?oc=5",
    "image": null,
    "price": null,
@@ -1304,6 +1305,18 @@
    "kind": "news"
   },
   {
+   "id": "1289c368d726131a",
+   "title": "プライム1スタジオ＞「着せ恋」喜多川海夢の等身大スタチュー 「ノーゲーム・ノーライフ」白も 新商品一挙発表（MANTANWEB）",
+   "date": "2026-09-18T07:00:00.000Z",
+   "summary": "",
+   "source": "Yahoo!ニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hZ1hYbUdCUnZjY2hmdUVabGlaOGxQUGc0X2pKM0JLZHFLVXR1YXpYMlB1ZWp6NjI0Sk9wT2NTaGVpUFRRczFTVzBrWGFteks1VjJSRGFNYy1rSVNrQWxQUHFDdVBrbFdKNzdxUzF6RXd0ekRnWFUxbnFwdGxVbWc?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "f24657d03e404774",
    "title": "ノーゲーム・ノーライフ #1〜12【無料ビデオ9月30日まで】",
    "date": "2026-09-16T07:00:00.000Z",
@@ -1698,6 +1711,18 @@
    "image": null,
    "price": null,
    "kind": "merch"
+  },
+  {
+   "id": "ce5c2799deba02fb",
+   "title": "Artist Yuu Kamiya of \"No Game No Life\" Fame Declares: \"I'd Rather Quit Than Draw Pubic Hair!\" After Viral Suggestion to Avoid Bans",
+   "date": "2026-06-09T02:50:47.000Z",
+   "summary": "",
+   "source": "玩具人 TOY PEOPLE",
+   "via": "Google News (EN)",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zRTRNaWgzdG1jcEZSMzU5cmRRMzBpa190QU1fc3hpSzNYLXpEczNzTW9zRFF2bFJQR0pJLWFJc0FWdnJPMFJ3aWZBQ2VRcktB?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
   },
   {
    "id": "f9f2c4d135ded0b2",
@@ -2161,23 +2186,11 @@
    "date": "2026-03-30T07:00:00.000Z",
    "summary": "",
    "source": "コラボカフェ",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOHBacHBOMGlOM0luQVNPa0FOTmJqZDhZU3FNUTluWUNJbHFVbldadmpEeG1qdHlsMjZWdTZ1MnIwOENjWTNva3ZYZDhKZ1I2d21LcE9ZeDZuNDIyaS1UVDNKLVQtd0g2VnR4Snpvczdka2hTMGdnS2dKV0llVVJMc19YazUtbDdvZ0RwTU1pZ3NlbVNTcnVv?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
-  },
-  {
-   "id": "ce5c2799deba02fb",
-   "title": "Artist Yuu Kamiya of \"No Game No Life\" Fame Declares: \"I'd Rather Quit Than Draw Pubic Hair!\" After Viral Suggestion to Avoid Bans",
-   "date": "2026-03-27T07:00:00.000Z",
-   "summary": "",
-   "source": "玩具人 TOY PEOPLE",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zRTRNaWgzdG1jcEZSMzU5cmRRMzBpa190QU1fc3hpSzNYLXpEczNzTW9zRFF2bFJQR0pJLWFJc0FWdnJPMFJ3aWZBQ2VRcktB?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
   },
   {
    "id": "01678ee91a1c0c1e",
@@ -2449,7 +2462,7 @@
    "date": "2026-02-09T08:00:00.000Z",
    "summary": "",
    "source": "アニメ！アニメ！",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Lc19GdmRkclgzb1NJQmZnLXMtVWZ2ZlQtVU9PQ0xrUkhGN1JVblNsckwyMlRheHhQY2FVQVdiWW1BSFJfVGlKRkNORGNfT2dYaVJvTTlfQ21OQlFpVFdzZjY2cHNzWkdFWk9Eb3U3bw?oc=5",
    "image": null,
    "price": null,
@@ -2595,6 +2608,18 @@
    "source": "コラボカフェ",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaS1sUXZpcDAwUEVXS0lNUVFTQ0N0Y3JlVVVUR0ZqQ0Nyd095YTVQUU5pM1FNanpqNUJDeDNYMnFwdmdaUE9nQUxGM09DLW9TUmtuNS1fOG5BaWRGUkUwTnFkZ2hJSlJGMEt0ZFVodmVXM3kzOEVIZUE3MkpNX2dJRE5udTQzc0RCOEVGWVZrWXRRMl9KeWdlNFhtWdIBowFBVV95cUxOY2x1RTlMZnpUSnZNZ3RKdXMwODZPeV9ZbkVVS20tQm1VNG0yNi1zRS05a1AxU1BzZ2RFS3BOMGJVbE53SVZoSWdRMlo3VWl0djFnemNBeGY3Sm9vVjlqelRkSmptNjRndTNtYldjbzk5QTFDaEphd2VaV0tweVhyX0Q0Z2w0blhZTy1CUjJCdVRBT1BMajE2ZGNXMEF5bGNhYUNB?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "405f5604bb77f659",
+   "title": "ノーゲーム・ノーライフ ライトノベル展2025 白の描き下ろしグッズ 発売!",
+   "date": "2025-12-31T08:00:00.000Z",
+   "summary": "",
+   "source": "コラボカフェ",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaS1sUXZpcDAwUEVXS0lNUVFTQ0N0Y3JlVVVUR0ZqQ0Nyd095YTVQUU5pM1FNanpqNUJDeDNYMnFwdmdaUE9nQUxGM09DLW9TUmtuNS1fOG5BaWRGUkUwTnFkZ2hJSlJGMEt0ZFVodmVXM3kzOEVIZUE3MkpNX2dJRE5udTQzc0RCOEVGWVZrWXRRMl9KeWdlNFhtWQ?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
