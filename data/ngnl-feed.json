@@ -1,33 +1,33 @@
 {
- "generatedAt": "2026-12-09T01:56:00.591Z",
+ "generatedAt": "2026-12-09T18:00:30.576Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 63
+   "added": 66
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 8
+   "added": 17
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
    "count": 49,
-   "added": 30
+   "added": 31
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 20
+   "added": 25
   },
   {
    "id": "ann",
@@ -44,6 +44,30 @@
   }
  ],
  "items": [
+  {
+   "id": "4f1416b885f09cb8",
+   "title": "『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！",
+   "date": "2026-12-09T01:25:59.000Z",
+   "summary": "",
+   "source": "PR TIMES",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5cmJxcmVZWmZvd2pZLXJmVG5TWHlPNHRYaHdHZHZjeUpfNEloR1lTNlJ5OERhOGE0a09uU0o5RDNQR21neTdUdThKOVoyTFlnZHlWMUNyTEFoNlQ1SlRkTXZhdGFLbWkzM3c?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "12f19a887cf803ac",
+   "title": "『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！｜Infoseekニュース",
+   "date": "2026-12-09T01:25:59.000Z",
+   "summary": "",
+   "source": "Infoseek",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OSUwwSkF1TEwwT2lpODhXX0w2MzlBckFQcDNuc3ZZNnk2ZmM5QU1SOFd6ZUhscmJZM1l5ck5rZmZOUGRWVW9vZHh4QVY4LVN5bXg3XzR5U2xrclZORkI5aTludWhvV1FGOU5FcVMtNVYtZw?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
   {
    "id": "5cf80e59abb105a1",
    "title": "アルマビアンカがノーゲーム・ノーライフ ゼロの新作グッズ12種の受注を開始",
@@ -962,7 +986,7 @@
    "date": "2026-10-25T07:00:00.000Z",
    "summary": "",
    "source": "ラノベニュースオンライン",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hbTM0dzh4VnBOUkJ2ZFdiYl9HUzVNTGRDREo5TTN6X203ZVJFekdHdWsyaDdmQkRUNklsZld1LXo3TEZNVk9NaDllSQ?oc=5",
    "image": null,
    "price": null,
@@ -1816,6 +1840,18 @@
    "source": "ライブドアニュース",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3TmZNejkwRDdrZVU4QVhKTmhMVEFGSEY0T3AyaFRTSUdrM0RQcnF6TlVha1BqMDdBdVlNa09ua3JlRlh3QllOcEFUTXcwZ2hnM1ZvYzItamhDdkNpWTNF?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "fcd5a782416ab5ab",
+   "title": "「忍物語」や「ノーゲーム・ノーライフ」などグッスマ新作フィギュアのデコマスが展示【#グッドスマイルフェス】",
+   "date": "2026-06-06T07:00:00.000Z",
+   "summary": "",
+   "source": "hobby Watch",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9na3hnc0RxcnZ3dVlueWJGcnJWcDREaHhnRE1qcGhfOWdTMjR6dExOS2FUQTJrOE90Rno3dHVhaTNWVVVJdS1sdWE3ckdCbElUNDZpOWptaU4zMGdjREZERWhyVGpIQVU?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
