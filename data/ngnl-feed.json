@@ -1,33 +1,33 @@
 {
- "generatedAt": "2026-12-08T15:40:02.784Z",
+ "generatedAt": "2026-12-09T01:56:00.591Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 67
+   "added": 63
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 11
+   "added": 8
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
    "count": 49,
-   "added": 31
+   "added": 30
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 24
+   "added": 20
   },
   {
    "id": "ann",
@@ -50,7 +50,7 @@
    "date": "2026-12-05T18:53:31.000Z",
    "summary": "",
    "source": "Dellows News",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE94MjllQjBEeDEyeDlPMXQ3Zm1ZaTJBay1vMXZ2Y19BNXpPWlhmczlwSnVzSGhZSUlpbm5yS3V5Q1pxdElxSWpZ?oc=5",
    "image": null,
    "price": null,
@@ -93,18 +93,6 @@
    "kind": "merch"
   },
   {
-   "id": "6972be24d4bd3863",
-   "title": "ノゲノラ 渋谷モディ先行 チア衣装の描き下ろしグッズ一般発売!",
-   "date": "2026-11-29T08:08:01.000Z",
-   "summary": "",
-   "source": "コラボカフェ",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdmJSRnpZUVNjQlRIajFWcXpRTVhIY2s4bVdNMUJyNTZaSnZ0OU0wTUdiby1FQmxyTjRvR2NMb1V4R3N5c0NoV0R6andPUE9pNDJ3S0dWLVhjWXFYSm9BYzlyNlVHWlN4RkJPWmpLdkZwdUJXM1c4Mkp4UGNYd1AxUm9pUFVoUWs4XzZuTFZPdUxQM3V4WEdBZTZWYVkxS3VwbWtaTU9aRQ?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
    "id": "f3c121bb15e7a4d7",
    "title": "ノゲノラ 渋谷モディ先行 チア衣装の描き下ろしグッズ一般発売!",
    "date": "2026-11-29T08:00:28.000Z",
@@ -124,6 +112,18 @@
    "source": "コラボカフェ",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTXNEQ0lNTjg1STRPNENBR0JIN2dYS3lOYklRbzZoVWMxOTBDbWxhcWRWeGhlZnFPdkZNNXZ1QjNnWlNmWFNoTEM0WnNtZGlzTjNrX2tOS2hvV1ZKSEZxWTNHSFFTY3gyS21VakprSDE1WXdrMEFkT0JqUm1ZcFNBVmhKbHAzZ01jb3ZmTTBEdzhoUTRWVklKV2dCNWVkYkdVSTd0aEtpT3Y5RnUxSVJVSVctYw?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "6972be24d4bd3863",
+   "title": "ノゲノラ 渋谷モディ先行 チア衣装の描き下ろしグッズ一般発売!",
+   "date": "2026-11-29T08:00:00.000Z",
+   "summary": "",
+   "source": "コラボカフェ",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdmJSRnpZUVNjQlRIajFWcXpRTVhIY2s4bVdNMUJyNTZaSnZ0OU0wTUdiby1FQmxyTjRvR2NMb1V4R3N5c0NoV0R6andPUE9pNDJ3S0dWLVhjWXFYSm9BYzlyNlVHWlN4RkJPWmpLdkZwdUJXM1c4Mkp4UGNYd1AxUm9pUFVoUWs4XzZuTFZPdUxQM3V4WEdBZTZWYVkxS3VwbWtaTU9aRQ?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -470,7 +470,7 @@
    "date": "2026-11-07T08:00:00.000Z",
    "summary": "",
    "source": "オタク総研",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBektwRUVvalJrc1lPanl1TW40aVZHamhiUnhXS2RLbVVQSnVCRnotT0tRdFJqS2RwQzVveXRYaGJCS3Exa1Zid2tMaw?oc=5",
    "image": null,
    "price": null,
@@ -1154,7 +1154,7 @@
    "date": "2026-10-01T07:00:00.000Z",
    "summary": "",
    "source": "オタク総研",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE51ZndSX0Z4Y3p0SEZaajA2UTZha0xFa3RrYmpiMnRLM29PakVWZXNEUHd4aV9FVFR3eWZuaDFFNzdqQnRWZEFvbzJMMA?oc=5",
    "image": null,
    "price": null,
@@ -1574,7 +1574,7 @@
    "date": "2026-06-29T07:00:00.000Z",
    "summary": "",
    "source": "オタク総研",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kY2I4RlRWMGtiVkp5aVBpby1VSzlSb3BCN2F6WUlFRzRwZEVqUW9qSHBpelJHd2NDcjBqSXNIZEhUMFBQY3FzTEVCNA?oc=5",
    "image": null,
    "price": null,
@@ -2546,7 +2546,7 @@
    "date": "2026-02-02T08:00:00.000Z",
    "summary": "",
    "source": "オタク総研",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BWUUxYlRjcHV4R3F4MG1mcGhuY19LZmdnZXcwekV3cWxEWE5IdEpDY09NbkxMN0FBZzdqQWttOENRSUppX1UybUxYcw?oc=5",
    "image": null,
    "price": null,
