@@ -1,26 +1,26 @@
 {
- "generatedAt": "2026-12-09T18:00:30.576Z",
+ "generatedAt": "2026-12-10T08:53:21.774Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 66
+   "added": 67
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 17
+   "added": 18
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
    "count": 49,
-   "added": 31
+   "added": 30
   },
   {
    "id": "gnews-merch-ja",
@@ -160,6 +160,18 @@
    "source": "アニメ！アニメ！",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HeWpPWW03V1RtelcwZkVJVmEwNnVwOHZKRHd3b3BoSTRlZmc4MkxPQ3I4UXJHWENMMldPaFhySm5ScHV2Vm1RdDRfRlRLeHpuMVoyUk1oOE1wU25HaVotc2lR?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "688b544cc07bd077",
+   "title": "お値段なんと132万円！ 「ノゲノラ」白の等身大フィギュアが登場♪ 華奢なシルエット、脱げかけの靴下…クオリティの高さに震える！",
+   "date": "2026-11-27T08:00:00.000Z",
+   "summary": "",
+   "source": "超！アニメディア",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBrRzhLR2FEckdlRV9uVWVpVEljRXpsd0w3ZjhlNnlVbkZicUxpN0ZqYzFYdnVHSE8wcXpGdm5rUmQ0eG9hWGl6b1NVMlNzdlhvM1VIVnYxeUJ3cGllUXc3bVAxQQ?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -472,6 +484,18 @@
    "source": "産経ニュース",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kM1YxNlg2Qk41c0M5Zk8yNjZnM1Vla3ltTW5FUE9IQ0Y0UkJTTkwyTXkwSjlydGcxVFd1anphQjcycnNodVh1YWx1SF95YnlTWXZxRXlFdExONGliVmR1OFduVHo2Y20tV2dpWnR2V0o4U05DWVJrRkJTaw?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "4e729e30918fd554",
+   "title": "『ノーゲーム・ノーライフ ゼロ』の描き下ろし チアver. 等身大タペストリーなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+   "date": "2026-11-09T08:00:00.000Z",
+   "summary": "",
+   "source": "インサイド",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFeXY3bFhTTFFtcmhyREVyUEZCMXBJWnF3YXB4V252cG96RVVIOUpKR1FWc2hBckh6b2NfVk01d2pQNFh1X2ZONGJueDZ3bVVldHVoQk1iU2ZVQktpcUxWRml4STZnTUtNaTdsMEVlaEJBdw?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -1761,18 +1785,6 @@
    "kind": "merch"
   },
   {
-   "id": "ce5c2799deba02fb",
-   "title": "Artist Yuu Kamiya of \"No Game No Life\" Fame Declares: \"I'd Rather Quit Than Draw Pubic Hair!\" After Viral Suggestion to Avoid Bans",
-   "date": "2026-06-09T02:50:47.000Z",
-   "summary": "",
-   "source": "玩具人 TOY PEOPLE",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zRTRNaWgzdG1jcEZSMzU5cmRRMzBpa190QU1fc3hpSzNYLXpEczNzTW9zRFF2bFJQR0pJLWFJc0FWdnJPMFJ3aWZBQ2VRcktB?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
    "id": "f9f2c4d135ded0b2",
    "title": "【スマイルフェス2026】スケールフィギュア編①：『初音ミク』『勝利の女神：NIKKE』『ブルーアーカイブ』など新作アイテムが多数公開！",
    "date": "2026-06-08T07:00:00.000Z",
@@ -2263,6 +2275,18 @@
    "image": null,
    "price": null,
    "kind": "merch"
+  },
+  {
+   "id": "ce5c2799deba02fb",
+   "title": "Artist Yuu Kamiya of \"No Game No Life\" Fame Declares: \"I'd Rather Quit Than Draw Pubic Hair!\" After Viral Suggestion to Avoid Bans",
+   "date": "2026-03-27T07:00:00.000Z",
+   "summary": "",
+   "source": "玩具人 TOY PEOPLE",
+   "via": "Google News (EN)",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zRTRNaWgzdG1jcEZSMzU5cmRRMzBpa190QU1fc3hpSzNYLXpEczNzTW9zRFF2bFJQR0pJLWFJc0FWdnJPMFJ3aWZBQ2VRcktB?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
   },
   {
    "id": "01678ee91a1c0c1e",
