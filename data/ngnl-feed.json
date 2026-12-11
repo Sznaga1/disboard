@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-10T08:53:21.774Z",
+ "generatedAt": "2026-12-11T05:58:13.611Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 67
+   "added": 66
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 18
+   "added": 19
   },
   {
    "id": "gnews-merch-en",
@@ -44,6 +44,42 @@
   }
  ],
  "items": [
+  {
+   "id": "590e6c4a7147854f",
+   "title": "『ノーゲーム・ノーライフ』より、数量限定の「白」デスクセットをはじめ、オールプリントTシャツ、パスケースが登場！コミケ",
+   "date": "2026-12-11T04:51:39.000Z",
+   "summary": "",
+   "source": "ニコニコニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mUV8ybDdZSDNheXhJYVA5ckx3OE02czNvdEhNRHVoX25VNEhYek1tTF9VeEF6VHlyUEk1UkV0SVFWSjdxVGFwWEk3YmNOSEJqVjhsUUNlQjc5UDBQOGMxUjl1eXBKZklHVjFOLW8teW5icmZfYWthUlNrVQ?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "c8e983562b7b5ff2",
+   "title": "『ノーゲーム・ノーライフ』のオンラインくじが絶賛販売中！",
+   "date": "2026-12-11T03:09:31.000Z",
+   "summary": "",
+   "source": "ニコニコニュース",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80YzMtYzRQQW40aC1ISnRJdUtDYWxReXJsS1F5ZFJoclV2Q0xlX0tsNzFxd1BzNlVnMDJZU1hfMVI0dXpRNWZHUndRYlBPUVpfXzJTdktlalBDNXJ5dk44SXFtNjNqNllaSkdxZ1N1LUNhNFU?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "c58d9c9df2d7ad22",
+   "title": "『ノーゲーム・ノーライフ』より、数量限定の「白」デスクセットをはじめ、オールプリントTシャツ、パスケースが登場！コミケ先行販売！【株式会社コスパ】",
+   "date": "2026-12-11T01:00:02.000Z",
+   "summary": "",
+   "source": "PR TIMES",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjUm9TYXhMemlHTnVaVnVHLVRjRVVLYmhSdUM0TGFQWU5Wb0tCOVA0anV4Mm92dzZSYjN0SEhRcG8wb1JkMHdPS1hKZjFkVlNGWmMxMUNLNlJoUVlUTFhhSTZtWEozaDJlSVE?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
   {
    "id": "4f1416b885f09cb8",
    "title": "『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！",
@@ -172,6 +208,18 @@
    "source": "超！アニメディア",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBrRzhLR2FEckdlRV9uVWVpVEljRXpsd0w3ZjhlNnlVbkZicUxpN0ZqYzFYdnVHSE8wcXpGdm5rUmQ0eG9hWGl6b1NVMlNzdlhvM1VIVnYxeUJ3cGllUXc3bVAxQQ?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "3d3a9949bdd6c1a9",
+   "title": "お値段なんと132万円！ 「ノゲノラ」白の等身大フィギュアが登場♪ 華奢なシルエット、脱げかけの靴下…クオリティの高さに震える！ 1枚目の写真・画像",
+   "date": "2026-11-27T08:00:00.000Z",
+   "summary": "",
+   "source": "アニメ！アニメ！",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DRFhxTnhGVmRCY2taYVdTX0dLdGFRVFNfWWN2WjVmTzdLUzVpMHdzMHdIRXhEcVl4c244dVJ2WUNqblVKVUFXVG9ybkU3cE9QMFZPTWNYWUlabVdmVk01TGV3VFlvYUFJZ1g4ZmNXNjc?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -2068,6 +2116,18 @@
    "source": "PR TIMES",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aZTZ5ZlZONlZIZFpnYUpSanFUaC1GOXhwb09telNlTXZCUWxYdXRuLWozTjNOVVdZdklpODhORDdnQUZsWVcxNkc3T25HRG13WHdQcmJ3Rkl5bXN3Z1Z1d0hnMzcwWEx4U3c?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "0aab2de05aade56a",
+   "title": "【『魔王の塔』攻略は後半戦へ！】小説『ノーゲーム・ノーライフ』待望の第13巻は4月24日（金）発売！",
+   "date": "2026-04-24T07:00:00.000Z",
+   "summary": "",
+   "source": "KADOKAWAグループ ポータルサイト",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdjZnSWw3VTBhY29nMzFQUS13ZjYwcGFhZkdzcjZwaWYzbUs5cmhoSlNNbjFKU1dGLXRiNF9PcndiSG5JS0t4aExVMy0yQUZWb0dnbzBkM2ljWWVWSmxDOVdfLTJtU1VvTFBsaTdGUW05bF9wb04tN2N2WExfd0FXdm8ycmY?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
