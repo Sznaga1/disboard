@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-12T01:37:58.962Z",
+ "generatedAt": "2026-12-12T19:48:29.049Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 68
+   "added": 66
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 20
+   "added": 19
   },
   {
    "id": "gnews-merch-en",
@@ -27,7 +27,7 @@
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 28
+   "added": 30
   },
   {
    "id": "ann",
@@ -64,6 +64,18 @@
    "source": "ニコニコニュース",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zOGNrVTg3SHQxNVpienpiTWNlVzRVdHNnampEd0p6MEF0bHZFZGF0ejZqUnhoU2x0SHl4MXlnYVF4dzdnZFUyR1NyanRPLW03RlFEc0FTeGtub0ZLMGo0M1U2bEpaR0dM?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "2e1b405cde0f7603",
+   "title": "【ラノベ名作タイトルをチェック】『ノゲノラ』＝『ノーゲーム・ノーライフ』、『ささピー』＝『佐々木とピーちゃん』、『まお",
+   "date": "2026-12-11T08:18:13.000Z",
+   "summary": "",
+   "source": "ニコニコニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80cUEwQ1NNdERJb3ZOclNuUHF5Y3hQdE45WEQ3VENkSFBRTFNUSzFwN1dpZVhPYkVSWWNPVTRseHVMZW5mc3BEUWFxVVJMOXRSaDdCSA?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -129,6 +141,18 @@
    "kind": "news"
   },
   {
+   "id": "326865ed9bf4f126",
+   "title": "『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！",
+   "date": "2026-12-09T06:00:26.000Z",
+   "summary": "",
+   "source": "ニコニコニュース",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAta3NYWEJiSXVVNmtRa21yaHllNVJ1UDJQQ3RVUnc4ZUxkUjlXekN1YU5fTHFzSk5nZTZIZ2ZRa0JYa0pnVGdJc3E3SEYwLVJTM1ZHVE1jQkl6ZHVKb0t5alNoenYtc3NMOUlUMWFNaTloVzNScmc?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
    "id": "4f1416b885f09cb8",
    "title": "『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！",
    "date": "2026-12-09T01:25:59.000Z",
@@ -148,6 +172,30 @@
    "source": "Infoseek",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OSUwwSkF1TEwwT2lpODhXX0w2MzlBckFQcDNuc3ZZNnk2ZmM5QU1SOFd6ZUhscmJZM1l5ck5rZmZOUGRWVW9vZHh4QVY4LVN5bXg3XzR5U2xrclZORkI5aTludWhvV1FGOU5FcVMtNVYtZw?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "e4b33a99c2e306aa",
+   "title": "『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！",
+   "date": "2026-12-09T01:25:59.000Z",
+   "summary": "",
+   "source": "産経ニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90eW02LWJtaDdPZkRXSTF2Wl9XdWJrZ2RxSmMtQ3JkeW4ta2VhUkJHbTUteldCbHZjc1VBUG9NSzctUkpCRG0xVTZESUxvSU1yNnBWUnR2QnRWLV92WFgyQk5KMGVydklzT0lHcTRvWHlJMGtlNGwyWUxxWQ?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "37fd4a80da45ee49",
+   "title": "『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！",
+   "date": "2026-12-09T01:25:59.000Z",
+   "summary": "",
+   "source": "アニメ！アニメ！",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oRFFwNkI2QkFZN0JyY1hkWlhvX2EwQnFUOXRCSmI4bC15SUItMHBTeU5EbTNFN1B4U1h2Y0VTVWsycHNicjMwWlhLTjFxblZmZVBFd0tkX2E5aWtmcTE4bmNraFBRZ2VUeUE?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -1053,6 +1101,18 @@
    "kind": "news"
   },
   {
+   "id": "68f7eff4ce03d937",
+   "title": "「白」を高精細なフルカラープリント！『ノーゲーム・ノーライフ』より、「MA-1 ジャケット」と「コーチジャケット」が登場！【株式会社コスパ】｜Infoseekニュース",
+   "date": "2026-11-05T08:00:00.000Z",
+   "summary": "",
+   "source": "Infoseek",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xVEJpVll5akRrTm1hSkY4Tl9mdjVXUnJEUlpCQUp0aTA4NnB6MmFBUTl2ZFB4Z3B1aDNyYkRNSTZEY0UxSjhrMjJfZjFReWNQU1d4N3Bjdjl0b3p4aHZraEVGNm1PMnEzaDUwTE9YREIxQQ?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "b8baeefae94823ca",
    "title": "『ノーゲーム・ノーライフ』水着ドレス姿の白のノンスケールフィギュアが2027年6月発売",
    "date": "2026-11-04T23:01:10.000Z",
@@ -1094,7 +1154,7 @@
    "date": "2026-11-04T08:00:00.000Z",
    "summary": "",
    "source": "PR TIMES",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00dm5rU3FjY0xjR1ZNcFZ0QU1HZHJOWmxLVExQOXA3dWlKeUFjeWxvdnN6VEY1a0x5OG9qWjFpb19oeWpKV2VkWFM0ZGhRWXNsa19zTnJ3MjJ3RVhJaEZBM0p0cEhRYmNqNVE?oc=5",
    "image": null,
    "price": null,
@@ -1370,7 +1430,7 @@
    "date": "2026-09-28T20:12:39.000Z",
    "summary": "",
    "source": "アニメイトタイムズ",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZclllbGdfazhXREwzeGRJaTFOUElEb3RrQ1VnWnpfTHNLRmdfdUVVaVpLYm1mb2lrZTRYRDBpejJFSDBXZlZCdFp6U3dJZk9OVmpPQU9zN2QxMlRWQ2lzeS15bk5HaFJ0S3cwMXNRVmg?oc=5",
    "image": null,
    "price": null,
