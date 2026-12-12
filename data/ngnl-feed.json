@@ -1,33 +1,33 @@
 {
- "generatedAt": "2026-12-11T05:58:13.611Z",
+ "generatedAt": "2026-12-12T01:37:58.962Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 66
+   "added": 68
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 19
+   "added": 20
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
    "count": 49,
-   "added": 30
+   "added": 32
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 25
+   "added": 28
   },
   {
    "id": "ann",
@@ -44,6 +44,30 @@
   }
  ],
  "items": [
+  {
+   "id": "76ec66ffdac7ec00",
+   "title": "デスクまわりが「白」づくしに！二次元コスパ『ノーゲーム・ノーライフ』「白」デスクセット・オールプリントTシャツ・パスケース",
+   "date": "2026-12-11T15:16:55.000Z",
+   "summary": "",
+   "source": "Dtimes",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB6cWZSdkwxWEVfYjgwSUJzcFNIOU9LYVp5N2xhZnhGdXFlTTFpMi1UVXVxelZKWnA4R1ZsUTZ3V20zMlNHV3c?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "c83159c436217396",
+   "title": "【ラノベ名作タイトルをチェック】『ノゲノラ』＝『ノーゲーム・ノーライフ』、『ささピー』＝『佐々木とピーちゃん』、『まお",
+   "date": "2026-12-11T08:18:13.000Z",
+   "summary": "",
+   "source": "ニコニコニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zOGNrVTg3SHQxNVpienpiTWNlVzRVdHNnampEd0p6MEF0bHZFZGF0ejZqUnhoU2x0SHl4MXlnYVF4dzdnZFUyR1NyanRPLW03RlFEc0FTeGtub0ZLMGo0M1U2bEpaR0dM?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
   {
    "id": "590e6c4a7147854f",
    "title": "『ノーゲーム・ノーライフ』より、数量限定の「白」デスクセットをはじめ、オールプリントTシャツ、パスケースが登場！コミケ",
@@ -69,6 +93,18 @@
    "kind": "merch"
   },
   {
+   "id": "7f8adb2bed6473f7",
+   "title": "『ノーゲーム・ノーライフ』のオンラインくじが絶賛販売中！",
+   "date": "2026-12-11T03:09:31.000Z",
+   "summary": "",
+   "source": "ニコニコニュース",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wbmNuQjhENmcyQ3huVTVXZGl0Y2JhUkliZmZ1M1BvNnBHRXJ0OXZCQm1ia0NxQi0td21mcjhwWGlVYmRBTGdwT0gwSm8xM2FOU2RDOA?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
    "id": "c58d9c9df2d7ad22",
    "title": "『ノーゲーム・ノーライフ』より、数量限定の「白」デスクセットをはじめ、オールプリントTシャツ、パスケースが登場！コミケ先行販売！【株式会社コスパ】",
    "date": "2026-12-11T01:00:02.000Z",
@@ -76,6 +112,18 @@
    "source": "PR TIMES",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjUm9TYXhMemlHTnVaVnVHLVRjRVVLYmhSdUM0TGFQWU5Wb0tCOVA0anV4Mm92dzZSYjN0SEhRcG8wb1JkMHdPS1hKZjFkVlNGWmMxMUNLNlJoUVlUTFhhSTZtWEozaDJlSVE?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "6d25645480c6d5e9",
+   "title": "『ノーゲーム・ノーライフ』より、数量限定の「白」デスクセットをはじめ、オールプリントTシャツ、パスケースが登場！コミケ先行販売！【株式会社コスパ】",
+   "date": "2026-12-11T01:00:00.000Z",
+   "summary": "",
+   "source": "インサイド",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VSnRhX3J4VTBqUGRqdFNXaG5TMzhuMnJNM3lSNXotZzNuOEFITEZLSlRFQkJTa2VZOUlyUU9xWXJsRmF5WnpraU4tRmU4a3hpVDNYZ3NmZFY4bWxNU056US1rejJQUGtUaTE2am4zdkltQQ?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -357,6 +405,18 @@
    "kind": "merch"
   },
   {
+   "id": "fe83d816602b5834",
+   "title": "『ノーゲーム・ノーライフ』の描き下ろし 白 F3号キャンバスボード、描き下ろし 白 ミニのぼりの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて（PR TIMES）",
+   "date": "2026-11-24T08:00:00.000Z",
+   "summary": "",
+   "source": "毎日新聞",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hU09jN3NCVjlnTFdhWHZiRUNuckVKRXQxQ0swU2pwNGFfM2pkUVZSRzdOZlVXLXViNUoxeWpXdTZkalc3QzJOWEZuaFJKU1lzVFpYTDhscWhwTWt2cFBiOGdZTTNuaXdP?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
    "id": "98ea688ece6973f5",
    "title": "ノゲノラ ポップアップストア in 東京・大阪 11月27日より順次開催!",
    "date": "2026-11-20T08:00:00.000Z",
@@ -395,7 +455,7 @@
   {
    "id": "70306895c31f87c2",
    "title": "Hunter x Hunter Studio’s Best Isekai Anime Officially Loses to GTA 6 After 12 Years",
-   "date": "2026-11-18T23:02:01.000Z",
+   "date": "2026-11-18T08:00:00.000Z",
    "summary": "",
    "source": "FandomWire",
    "via": "Google News (EN)",
@@ -1257,6 +1317,18 @@
    "kind": "merch"
   },
   {
+   "id": "4676009d7cd4eb53",
+   "title": "アニメ『ノゲノラ』主人公の一人「白」がスケールフィギュアで登場",
+   "date": "2026-09-30T18:00:35.000Z",
+   "summary": "",
+   "source": "アニメイトタイムズ",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jQ0J2Nm9BbVhuSzFleHBWQ1VoRDRFQnduWmlNZUNpRnFnMy1vRzB0ZTlHeC1iWjNPNG1ueG5tcHBkaE16UkxaRGpoRkpOZkVFVnN2LU44ajRfRUs2eS1QWlJibVplRzMyNkVwTDJBV2g?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
    "id": "8c7a045807f0c4ec",
    "title": "\"NO GAME NO LIFE\": Grasshopper Manufacture have leapt from the jaws of NetEase and gone indie again",
    "date": "2026-09-30T07:00:00.000Z",
@@ -1298,7 +1370,7 @@
    "date": "2026-09-28T20:12:39.000Z",
    "summary": "",
    "source": "アニメイトタイムズ",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZclllbGdfazhXREwzeGRJaTFOUElEb3RrQ1VnWnpfTHNLRmdfdUVVaVpLYm1mb2lrZTRYRDBpejJFSDBXZlZCdFp6U3dJZk9OVmpPQU9zN2QxMlRWQ2lzeS15bk5HaFJ0S3cwMXNRVmg?oc=5",
    "image": null,
    "price": null,
@@ -1754,8 +1826,20 @@
    "date": "2026-06-23T07:00:00.000Z",
    "summary": "",
    "source": "電撃オンライン",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlWGVsYjNEamU1Rk1BamFudkJDdTd0ODhKVGhPRHVjclhZOWpNRFAybnZkS3NLNjNoSzBDNWNlXzQzeUFldF9TT0pJTjVVdXNQRllTejRQZ2FPTDRTOTRoVXpEVmVHSndqUDRmMQ?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "44adce6070f97874",
+   "title": "『ノーゲーム・ノーライフ』ブラックしろがフィギュア化。セーラー服（？）に身を包み蠱惑的な笑みを浮かべる姿にゾクゾク",
+   "date": "2026-06-23T07:00:00.000Z",
+   "summary": "",
+   "source": "電撃オンライン",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mcGZTY2ZfWVRRSGxMTlRuZlNDZEhGN1E3TXZSMlNfaFVtZHh1dG9XcVRScEE0ajQxSVoxVnoybWhhRUNXam8tb3gzdFNCVU5EeklaRWpWMXdSSl8wOGVUdmE3bHlPYWhBQ2Z6Nw?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -1831,6 +1915,18 @@
    "image": null,
    "price": null,
    "kind": "merch"
+  },
+  {
+   "id": "ce5c2799deba02fb",
+   "title": "Artist Yuu Kamiya of \"No Game No Life\" Fame Declares: \"I'd Rather Quit Than Draw Pubic Hair!\" After Viral Suggestion to Avoid Bans",
+   "date": "2026-06-09T02:50:47.000Z",
+   "summary": "",
+   "source": "玩具人 TOY PEOPLE",
+   "via": "Google News (EN)",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zRTRNaWgzdG1jcEZSMzU5cmRRMzBpa190QU1fc3hpSzNYLXpEczNzTW9zRFF2bFJQR0pJLWFJc0FWdnJPMFJ3aWZBQ2VRcktB?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
   },
   {
    "id": "f9f2c4d135ded0b2",
@@ -2061,6 +2157,18 @@
    "kind": "news"
   },
   {
+   "id": "7f51cefe4907f29f",
+   "title": "12 Years Later, Major Isekai Anime Confirms Disappointing Streaming Update Without Ever Getting a Sequel",
+   "date": "2026-05-02T07:00:00.000Z",
+   "summary": "",
+   "source": "ComicBook.com",
+   "via": "Google News (EN)",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVWJId3hqVnhKV3d5Z1BMYzFCNjRBRTU0WllGa05TTnV4SkRUczZpdW1wNERmci1tdkJJZF9pNlYtQmFndWRHUDhRdWdJZ0FIRm1GTWNxYzVZUU5QZWUtY1RiYjhIVl8xUHE2YnZlcGM5TU9EMG13VHdleWUtbklGbHZTeFJvb0ZQaEIxTm14clRGbE9Fa3pDY3ltM2RsT0lLeVV2RHlfcDdQMm9vb2NrRkRhUUI1TUY2Vlo2NjdiTVlWVFhmbExRRm1UalBqNDZJSlpN?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "4a11d1ba09161c39",
    "title": "「「ノーゲーム・ノーライフ」PALE TONE series ポップアップストア」が開催中［今日のアニメイト池袋本店］",
    "date": "2026-05-01T08:10:07.000Z",
@@ -2092,6 +2200,18 @@
    "source": "Anime News Network",
    "via": "Google News (EN)",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcmJzQ3g3NDNVZW9IWjg2bEhTbEtaVEgybzdnVUdUeWQwVFgxNE16Zjh0RHJpdnRwUW1Ld2JpSUdSSW5yenY3Umw0Z01LejJMa25XOWVKTW1QU3JrWDZUd29lem9ORUV4YTR6MlhiQTFhWmpJQ3NnR1p6eS1VTURSSjN6anUzY0FNb3NhMVVlamxocF96ODVwRDNmWHpyTUpBTGE0bXZEZmNKQnpWUjFvS0RqeGRINTBrTURiR2hKVkhrMXg4?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "cd18f653bbf826d4",
+   "title": "No Game No Life Fans Call Out Claims Over Season 2 Announcement 'Leak'",
+   "date": "2026-04-26T02:57:51.000Z",
+   "summary": "",
+   "source": "IMDb",
+   "via": "Google News (EN)",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94X3l2cDFzdHE1OUx5MGdZV1owajhwU3YwY1BWWUQ2ajhoUFd3MGh2VWtzUVN2QWFrSmU3dzRaR0YtQV9nNG1SeHQ4WEMzdmxRS0VGa3laOWJua29ySHFZSzdESmVoRUk?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -2335,18 +2455,6 @@
    "image": null,
    "price": null,
    "kind": "merch"
-  },
-  {
-   "id": "ce5c2799deba02fb",
-   "title": "Artist Yuu Kamiya of \"No Game No Life\" Fame Declares: \"I'd Rather Quit Than Draw Pubic Hair!\" After Viral Suggestion to Avoid Bans",
-   "date": "2026-03-27T07:00:00.000Z",
-   "summary": "",
-   "source": "玩具人 TOY PEOPLE",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zRTRNaWgzdG1jcEZSMzU5cmRRMzBpa190QU1fc3hpSzNYLXpEczNzTW9zRFF2bFJQR0pJLWFJc0FWdnJPMFJ3aWZBQ2VRcktB?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
   },
   {
    "id": "01678ee91a1c0c1e",
