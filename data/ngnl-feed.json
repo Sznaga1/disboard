@@ -1,33 +1,33 @@
 {
- "generatedAt": "2026-12-12T19:48:29.049Z",
+ "generatedAt": "2026-12-13T08:43:09.245Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 66
+   "added": 64
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 19
+   "added": 14
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
    "count": 49,
-   "added": 32
+   "added": 31
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 30
+   "added": 28
   },
   {
    "id": "ann",
@@ -44,6 +44,18 @@
   }
  ],
  "items": [
+  {
+   "id": "696c3761bf4034f2",
+   "title": "No Game No Life: Zero (2017)",
+   "date": "2026-12-12T06:36:38.000Z",
+   "summary": "",
+   "source": "IMDb",
+   "via": "Google News (EN)",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb0pxeEI2Rmd2UGN3aDJMaDZ1T0NpQUFsZ3BEOTJVNXRkWjF2VnBuNlQ4cTB4RWxFWXRCVUF6V3ZMUGdyWGNfcmdZN3hTaVg5eWc4ekQtRTNfNmR5M0FETjBtVkpRVmRWalVWM0IzZkdGcVgtN0dKUkdEeVYtemM1Q01BTFhfQWJq?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
   {
    "id": "76ec66ffdac7ec00",
    "title": "デスクまわりが「白」づくしに！二次元コスパ『ノーゲーム・ノーライフ』「白」デスクセット・オールプリントTシャツ・パスケース",
@@ -148,6 +160,18 @@
    "source": "ニコニコニュース",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAta3NYWEJiSXVVNmtRa21yaHllNVJ1UDJQQ3RVUnc4ZUxkUjlXekN1YU5fTHFzSk5nZTZIZ2ZRa0JYa0pnVGdJc3E3SEYwLVJTM1ZHVE1jQkl6ZHVKb0t5alNoenYtc3NMOUlUMWFNaTloVzNScmc?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "eefe45e8f6f717e1",
+   "title": "『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！",
+   "date": "2026-12-09T03:16:18.000Z",
+   "summary": "",
+   "source": "RBB TODAY",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XVS1mc3dGN0RqSjY3aHNtWmdlYVRpck12QkJHVm5Hb29zNm5UUTZ2d3kzdHI0ZU5FanBJamg2V3J2bHVjbDRNb29lVWVScFZNclJGbm1vSkxlaVo4bTRPVjdaQy14dkg3UlJPNnJqcDVCd19TUmxOYw?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -1886,7 +1910,7 @@
    "date": "2026-06-23T07:00:00.000Z",
    "summary": "",
    "source": "電撃オンライン",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlWGVsYjNEamU1Rk1BamFudkJDdTd0ODhKVGhPRHVjclhZOWpNRFAybnZkS3NLNjNoSzBDNWNlXzQzeUFldF9TT0pJTjVVdXNQRllTejRQZ2FPTDRTOTRoVXpEVmVHSndqUDRmMQ?oc=5",
    "image": null,
    "price": null,
@@ -1975,18 +1999,6 @@
    "image": null,
    "price": null,
    "kind": "merch"
-  },
-  {
-   "id": "ce5c2799deba02fb",
-   "title": "Artist Yuu Kamiya of \"No Game No Life\" Fame Declares: \"I'd Rather Quit Than Draw Pubic Hair!\" After Viral Suggestion to Avoid Bans",
-   "date": "2026-06-09T02:50:47.000Z",
-   "summary": "",
-   "source": "玩具人 TOY PEOPLE",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zRTRNaWgzdG1jcEZSMzU5cmRRMzBpa190QU1fc3hpSzNYLXpEczNzTW9zRFF2bFJQR0pJLWFJc0FWdnJPMFJ3aWZBQ2VRcktB?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
   },
   {
    "id": "f9f2c4d135ded0b2",
@@ -2515,6 +2527,18 @@
    "image": null,
    "price": null,
    "kind": "merch"
+  },
+  {
+   "id": "ce5c2799deba02fb",
+   "title": "Artist Yuu Kamiya of \"No Game No Life\" Fame Declares: \"I'd Rather Quit Than Draw Pubic Hair!\" After Viral Suggestion to Avoid Bans",
+   "date": "2026-03-27T07:00:00.000Z",
+   "summary": "",
+   "source": "玩具人 TOY PEOPLE",
+   "via": "Google News (EN)",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zRTRNaWgzdG1jcEZSMzU5cmRRMzBpa190QU1fc3hpSzNYLXpEczNzTW9zRFF2bFJQR0pJLWFJc0FWdnJPMFJ3aWZBQ2VRcktB?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
   },
   {
    "id": "01678ee91a1c0c1e",
