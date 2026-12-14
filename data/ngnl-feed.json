@@ -1,33 +1,33 @@
 {
- "generatedAt": "2026-12-13T08:43:09.245Z",
+ "generatedAt": "2026-12-14T03:51:25.897Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 64
+   "added": 65
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 14
+   "added": 13
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
    "count": 49,
-   "added": 31
+   "added": 29
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 28
+   "added": 29
   },
   {
    "id": "ann",
@@ -1010,7 +1010,7 @@
    "date": "2026-11-06T08:00:00.000Z",
    "summary": "",
    "source": "Infoseek",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDa045Qng3YVhwRDB2WWljeF9meEZQUHBlV3hIakxiMTdUQzFWV3R4SzZPMFV0bV9rZGwxbjkyY3d4X1ZlRG5iMVFsUkxaYjJDOEpWT2pwczNiMUxRSEE0?oc=5",
    "image": null,
    "price": null,
