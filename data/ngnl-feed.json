@@ -1,25 +1,25 @@
 {
- "generatedAt": "2026-12-14T03:51:25.897Z",
+ "generatedAt": "2026-12-14T21:08:00.062Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 65
+   "added": 67
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 13
+   "added": 15
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 49,
+   "count": 48,
    "added": 29
   },
   {
@@ -44,6 +44,18 @@
   }
  ],
  "items": [
+  {
+   "id": "62b1ea8980fc6f31",
+   "title": "No Game, No Life (2014)",
+   "date": "2026-12-13T15:59:48.000Z",
+   "summary": "",
+   "source": "IMDb",
+   "via": "Google News (EN)",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QcTdnRzk1RzhqTXBWNXZwbEprRmFVYzVqVWd0NEF1N2YtZHozRGJGYVBuSVFrTzBIZlNDZzNSbzBYSGRHRWNocVFLa1BGYVVvTjdJREpXTjRrMlFrWUpPNkVPV1BCV2d3V2x6MEtST2lmZ1E?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
   {
    "id": "696c3761bf4034f2",
    "title": "No Game No Life: Zero (2017)",
@@ -93,6 +105,18 @@
    "kind": "news"
   },
   {
+   "id": "42fe939bbc6d95ed",
+   "title": "【ラノベ名作タイトルをチェック】『ノゲノラ』＝『ノーゲーム・ノーライフ』、『ささピー』＝『佐々木とピーちゃん』、『まおリト』＝『魔王様、リトライ！』など、ライトノベルがKindle+で読み放題！",
+   "date": "2026-12-11T08:00:00.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yVzlRM1JMSmFLamJOUmRVaFlNVm1rZEFuLXd4OVVKaDdVbW9Bdi0xdmlqcTlubWx6TGsxTFk4Z2huc1NmbTdmb0cxWXhvcGN5ZEdlRUc4d1J2VExpaklr?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "590e6c4a7147854f",
    "title": "『ノーゲーム・ノーライフ』より、数量限定の「白」デスクセットをはじめ、オールプリントTシャツ、パスケースが登場！コミケ",
    "date": "2026-12-11T04:51:39.000Z",
@@ -136,6 +160,18 @@
    "source": "PR TIMES",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjUm9TYXhMemlHTnVaVnVHLVRjRVVLYmhSdUM0TGFQWU5Wb0tCOVA0anV4Mm92dzZSYjN0SEhRcG8wb1JkMHdPS1hKZjFkVlNGWmMxMUNLNlJoUVlUTFhhSTZtWEozaDJlSVE?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "264278facf8cf22a",
+   "title": "「ノーゲーム・ノーライフ」白のデスクセット、12月17日予約開始",
+   "date": "2026-12-11T01:00:02.000Z",
+   "summary": "",
+   "source": "Dellows News",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAtdUQwYVAtbDJsVDQwUnFsWHZOSlBpTFl5Z05oU0VPN3piM2F3YV9HU1BxMFRuM1lERTROSUpMV1FuOFZDZ1A4?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -1298,7 +1334,7 @@
    "date": "2026-10-22T07:00:00.000Z",
    "summary": "",
    "source": "ライブドアニュース",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lRmx3T0FWeXZyVUJ0bVFvWUotY0pzSDlZSmJxM1V1bmZHUkVNbElVQmVBX3VKVGkyUUdHQTRNUUFaOC1KVkx2aFdrRGpZa0xreWo4OVBkUWFqWVNSQ1Fj?oc=5",
    "image": null,
    "price": null,
@@ -1394,7 +1430,7 @@
    "date": "2026-10-01T07:00:00.000Z",
    "summary": "",
    "source": "オタク総研",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE51ZndSX0Z4Y3p0SEZaajA2UTZha0xFa3RrYmpiMnRLM29PakVWZXNEUHd4aV9FVFR3eWZuaDFFNzdqQnRWZEFvbzJMMA?oc=5",
    "image": null,
    "price": null,
@@ -1826,7 +1862,7 @@
    "date": "2026-06-29T07:00:00.000Z",
    "summary": "",
    "source": "オタク総研",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kY2I4RlRWMGtiVkp5aVBpby1VSzlSb3BCN2F6WUlFRzRwZEVqUW9qSHBpelJHd2NDcjBqSXNIZEhUMFBQY3FzTEVCNA?oc=5",
    "image": null,
    "price": null,
@@ -1910,7 +1946,7 @@
    "date": "2026-06-23T07:00:00.000Z",
    "summary": "",
    "source": "電撃オンライン",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlWGVsYjNEamU1Rk1BamFudkJDdTd0ODhKVGhPRHVjclhZOWpNRFAybnZkS3NLNjNoSzBDNWNlXzQzeUFldF9TT0pJTjVVdXNQRllTejRQZ2FPTDRTOTRoVXpEVmVHSndqUDRmMQ?oc=5",
    "image": null,
    "price": null,
@@ -2320,6 +2356,18 @@
    "source": "KADOKAWAグループ ポータルサイト",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdjZnSWw3VTBhY29nMzFQUS13ZjYwcGFhZkdzcjZwaWYzbUs5cmhoSlNNbjFKU1dGLXRiNF9PcndiSG5JS0t4aExVMy0yQUZWb0dnbzBkM2ljWWVWSmxDOVdfLTJtU1VvTFBsaTdGUW05bF9wb04tN2N2WExfd0FXdm8ycmY?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "af1363d0aef1bfb5",
+   "title": "3年ぶりの最新刊！「ノーゲーム・ノーライフ13 ゲーマー兄妹たちは『魔王』を討つ（すくう）ようです」が本日発売",
+   "date": "2026-04-24T07:00:00.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BVm55VlQ4eUtBeTVNSGt0ZzRta3JCTlN0YUVEQnlPWFpBbEFnRndZX001VjEyUDZaM3pCUjdNTHF6WHVUbUoweVNrOW1wMXQ3ZDJOYUFwVXdKR0xfSG93?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
