@@ -1,33 +1,33 @@
 {
- "generatedAt": "2026-12-14T21:08:00.062Z",
+ "generatedAt": "2026-12-15T19:39:03.052Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 67
+   "added": 66
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 15
+   "added": 22
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
    "count": 48,
-   "added": 29
+   "added": 27
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 29
+   "added": 26
   },
   {
    "id": "ann",
@@ -44,6 +44,42 @@
   }
  ],
  "items": [
+  {
+   "id": "a33075ec7c53c29f",
+   "title": "AMNIBUSがノーゲーム・ノーライフの缶バッジなど4種を受注",
+   "date": "2026-12-15T03:00:57.000Z",
+   "summary": "",
+   "source": "とれまがニュース",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3bHBEWXFETGwtRU9Obno3eVFoeUNVU3NKRUktU1RXM2dTR1FRNlEtaVktUjV6SEUwclFNUlEtUzlRTDE2NXpaSG5aaDZyYXpvZGJnTDE4OVI0QjJHbkpBZ0NNWlpUWXBZa1E?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "373c19a6aed91fa0",
+   "title": "『ノーゲーム・ノーライフ ゼロ』のトレーディング場面写グリッター缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+   "date": "2026-12-15T01:04:47.000Z",
+   "summary": "",
+   "source": "PR TIMES",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wMVBMQkxDSWxHN2hkSWIxWDI4OXd2NnZPbHhKSDNVSVRSY0loU3RyV1NVSWhNTFRuWml1UFpyRXBHRUppT3kwcXV6MDY2a3pQTGxLaTVxVHhYdy1LMWcyN1VGOTdEWW1IelE?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "c9fd1f639bbd0f44",
+   "title": "『ノーゲーム・ノーライフ』のトレーディング 『 』 場面写メタリック缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+   "date": "2026-12-15T01:00:51.000Z",
+   "summary": "",
+   "source": "PR TIMES",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43VFRmdGtNM01EeVpCNzc3azhOTWs1VEc0RXJiUW9wYmNuMkVxQnZsY284dGtiWEhFeGhBUy10Sk9oeThXc25hX09tVm9jMkI5OXJ5SjVNcmU1cjNBMm56NzdGdGxwMWl2N1E?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
   {
    "id": "62b1ea8980fc6f31",
    "title": "No Game, No Life (2014)",
@@ -117,6 +153,18 @@
    "kind": "news"
   },
   {
+   "id": "4275025ec957aecc",
+   "title": "【ラノベ名作タイトルをチェック】『ノゲノラ』＝『ノーゲーム・ノーライフ』、『ささピー』＝『佐々木とピーちゃん』、『まおリト』＝『魔王様、リトライ！』など、ライトノベルがKindle+で読み放題！",
+   "date": "2026-12-11T08:00:00.000Z",
+   "summary": "",
+   "source": "ダ・ヴィンチWeb",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5FLVFFMUt5dkNfUFdheklEWUVPY0hNZVpicXVTQWJxbXRwVEdfQ3BpUjA2Nm5ud1pLMm42NTQtU3pCNGE3MldKVUJXc0N2UQ?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "590e6c4a7147854f",
    "title": "『ノーゲーム・ノーライフ』より、数量限定の「白」デスクセットをはじめ、オールプリントTシャツ、パスケースが登場！コミケ",
    "date": "2026-12-11T04:51:39.000Z",
@@ -124,6 +172,18 @@
    "source": "ニコニコニュース",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mUV8ybDdZSDNheXhJYVA5ckx3OE02czNvdEhNRHVoX25VNEhYek1tTF9VeEF6VHlyUEk1UkV0SVFWSjdxVGFwWEk3YmNOSEJqVjhsUUNlQjc5UDBQOGMxUjl1eXBKZklHVjFOLW8teW5icmZfYWthUlNrVQ?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "26f843905b0aec4e",
+   "title": "『ノーゲーム・ノーライフ』より、数量限定の「白」デスクセットをはじめ、オールプリントTシャツ、パスケースが登場！コミケ",
+   "date": "2026-12-11T04:51:39.000Z",
+   "summary": "",
+   "source": "ニコニコニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WRVpoNmVnaFlrd2RueG9ONy1LbC1rN2ZJemtKMjllc1lqVi02SkllSXRDSnFta204SWtsSUswX2ZOWXoxWmxwZ2xlVnlpZ1pvNm5LOVNoRi1ZbnpVanNlZXhWanpUT01xQUc0cXBrOA?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -184,6 +244,18 @@
    "source": "インサイド",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VSnRhX3J4VTBqUGRqdFNXaG5TMzhuMnJNM3lSNXotZzNuOEFITEZLSlRFQkJTa2VZOUlyUU9xWXJsRmF5WnpraU4tRmU4a3hpVDNYZ3NmZFY4bWxNU056US1rejJQUGtUaTE2am4zdkltQQ?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "47489cbe64d45c64",
+   "title": "『ノーゲーム・ノーライフ』より、数量限定の「白」デスクセットをはじめ、オールプリントTシャツ、パスケースが登場！コミケ先行販売！【株式会社コスパ】",
+   "date": "2026-12-11T01:00:00.000Z",
+   "summary": "",
+   "source": "Koubo",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6ZmtyaFhqZU9fWjVMUXdvZ2VGaDlKOXNjNW5OcHpNMEt6a3A3S2xQejRqSmtkU3ZWbUpHRHZlSGVkWW9tZXo4S3hlOHFKOEJsOWtzeEM1OVZzSU13TGs5TA?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -256,6 +328,18 @@
    "source": "アニメ！アニメ！",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oRFFwNkI2QkFZN0JyY1hkWlhvX2EwQnFUOXRCSmI4bC15SUItMHBTeU5EbTNFN1B4U1h2Y0VTVWsycHNicjMwWlhLTjFxblZmZVBFd0tkX2E5aWtmcTE4bmNraFBRZ2VUeUE?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "7aec3d1a8484e885",
+   "title": "『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！",
+   "date": "2026-12-09T01:25:59.000Z",
+   "summary": "",
+   "source": "Infoseek",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OSUwwSkF1TEwwT2lpODhXX0w2MzlBckFQcDNuc3ZZNnk2ZmM5QU1SOFd6ZUhscmJZM1l5ck5rZmZOUGRWVW9vZHh4QVY4LVN5bXg3XzR5U2xrclZORkI5aTludWhvV1FGOU5FcVMtNVYtZw?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -842,7 +926,7 @@
    "date": "2026-11-06T08:00:00.000Z",
    "summary": "",
    "source": "hobby Watch",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UYTkxTEZvZ2FqeGdTZVhEN2pJTnVPRXNEZ19YZ0t0WG5HX3pxWWRYT1dYNF9ONGFFNF84dWNfX0pvd1puUHh0MW5ha0lfQWtwcXYwRmxneTlic0ViTFNmOW5WU0RnUlk?oc=5",
    "image": null,
    "price": null,
@@ -974,7 +1058,7 @@
    "date": "2026-11-06T08:00:00.000Z",
    "summary": "",
    "source": "玩具人 TOY PEOPLE",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yMlptVGxENmttMG9UR2lQM3cxQ2s1eWpnZlFqLTlaQzRXWVB3TU1oaGRJOTVyc0l6dzhtXy1WTjJQVHAxU25HRVFvUnBjamJm?oc=5",
    "image": null,
    "price": null,
@@ -1022,7 +1106,7 @@
    "date": "2026-11-06T08:00:00.000Z",
    "summary": "",
    "source": "玩具人 TOY PEOPLE",
-   "via": "Google News (EN)",
+   "via": "Google News: merch (EN)",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9veE5CU2dXQ002ZWRzU21ralNEOE9ocXRwcnBzWTgtNzh4OGtDZkEwUFhEZVpfVWZQb0FBekhuLXVnZUlkeV9Qb0FFVElwV2xC?oc=5",
    "image": null,
    "price": null,
@@ -1773,18 +1857,6 @@
    "kind": "merch"
   },
   {
-   "id": "215fc67dbbfce55b",
-   "title": "Good Smile Company Unveils \"NO GAME NO LIFE Shiro -Yu Kamiya Art Works-\" 1/7 Scale Figure, Capturing Vibrant Original Art!",
-   "date": "2026-07-16T08:04:03.000Z",
-   "summary": "",
-   "source": "玩具人 TOY PEOPLE",
-   "via": "Google News: merch (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IZFBsU182bjVtbENZNGdNeGZZNnRpU0QtdVF6VmUtS3dsZmFwMHdYMV9POFFHaVUycnhsTTBNaEpRbkxFaHVQVHUyMERYZk0?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
    "id": "ed0258780aa8fdd3",
    "title": "5 Masterpiece Isekai Anime Better Than No Game, No Life",
    "date": "2026-07-16T07:00:00.000Z",
@@ -2035,6 +2107,18 @@
    "image": null,
    "price": null,
    "kind": "merch"
+  },
+  {
+   "id": "ce5c2799deba02fb",
+   "title": "Artist Yuu Kamiya of \"No Game No Life\" Fame Declares: \"I'd Rather Quit Than Draw Pubic Hair!\" After Viral Suggestion to Avoid Bans",
+   "date": "2026-06-09T02:50:47.000Z",
+   "summary": "",
+   "source": "玩具人 TOY PEOPLE",
+   "via": "Google News (EN)",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zRTRNaWgzdG1jcEZSMzU5cmRRMzBpa190QU1fc3hpSzNYLXpEczNzTW9zRFF2bFJQR0pJLWFJc0FWdnJPMFJ3aWZBQ2VRcktB?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
   },
   {
    "id": "f9f2c4d135ded0b2",
@@ -2481,6 +2565,18 @@
    "kind": "news"
   },
   {
+   "id": "34fa83d23ca4dd94",
+   "title": "さぁ、ゲームをはじめよう――。TVアニメ『ノーゲーム・ノーライフ』より香水が登場！",
+   "date": "2026-04-10T07:00:00.000Z",
+   "summary": "",
+   "source": "ニコニコニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MNGlHNmNfalNlMmFQc1JiQXBkQWh0aUN2ZURkQ191WVhTemFrZEh6RnpqVi1zZUlVVk1XS05IeFhiMFdhWTZFZ1M4azVHOVk3NzlSag?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "6cb70c7f41d5d523",
    "title": "『ノーゲーム・ノーライフ』の腕時計の受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
    "date": "2026-04-09T07:00:00.000Z",
@@ -2575,18 +2671,6 @@
    "image": null,
    "price": null,
    "kind": "merch"
-  },
-  {
-   "id": "ce5c2799deba02fb",
-   "title": "Artist Yuu Kamiya of \"No Game No Life\" Fame Declares: \"I'd Rather Quit Than Draw Pubic Hair!\" After Viral Suggestion to Avoid Bans",
-   "date": "2026-03-27T07:00:00.000Z",
-   "summary": "",
-   "source": "玩具人 TOY PEOPLE",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zRTRNaWgzdG1jcEZSMzU5cmRRMzBpa190QU1fc3hpSzNYLXpEczNzTW9zRFF2bFJQR0pJLWFJc0FWdnJPMFJ3aWZBQ2VRcktB?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
   },
   {
    "id": "01678ee91a1c0c1e",
@@ -3148,18 +3232,6 @@
    "source": "電撃ホビーウェブ",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5QnFhYkNBNUhpcHdPVUowWFBCQkN1SFdhU19sc0ktdVdXYUNUSDdKOUFlNFkzbTY3ZGZmSWhwSVBTNm9Kclh5Y1N6bkxvRmdX?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "fbc8c79e3faa66ba",
-   "title": "『ノーゲーム・ノーライフ』のトレーディング Ani-Art 第2弾 アクリルスタンドなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
-   "date": "2025-11-10T08:00:00.000Z",
-   "summary": "",
-   "source": "PR TIMES",
-   "via": "Google News (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1QnNYX2RVNmdTNUtzcGV4LVhxNTdQN0lVQVB6dFVNQnV2X1BkUXkxUFA4ZFAzZU9GaF80dFp2Ty1taFR1SUQ1NHVnZHhRY2V6NjRsV0pGaEp1ck9wNlJwNi1DWndkX3ZHdVE?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
