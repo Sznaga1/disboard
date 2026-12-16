@@ -1,33 +1,33 @@
 {
- "generatedAt": "2026-12-16T09:14:11.899Z",
+ "generatedAt": "2026-12-16T21:13:04.272Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 67
+   "added": 64
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 18
+   "added": 15
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
    "count": 48,
-   "added": 28
+   "added": 33
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 18
+   "added": 17
   },
   {
    "id": "ann",
@@ -201,6 +201,18 @@
    "kind": "news"
   },
   {
+   "id": "854bdf3d91f29ad4",
+   "title": "【画像】【ラノベ名作タイトルをチェック】『ノゲノラ』＝『ノーゲーム・ノーライフ』、『ささピー』＝『佐々木とピーちゃん』、『まおリト』＝『魔王様、リトライ！』など、ライトノベルがKindle+で読み放題！ 1/5",
+   "date": "2026-12-11T08:00:00.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04N2hiT0xBNXVOb2RGTmFjTW1sTkZmbXlDdS1ZdXlPbDNTSnVxS05SVk9kSGxyeWtmNTBnd1NYeTRhN2lfZEdudXlucGhBRGYzNUVkWmNHS0dNQTJJb3JjY2FQYVpQa0wxdHRUWEpfR0xJenBKN3NLQVlYeEw?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "590e6c4a7147854f",
    "title": "『ノーゲーム・ノーライフ』より、数量限定の「白」デスクセットをはじめ、オールプリントTシャツ、パスケースが登場！コミケ",
    "date": "2026-12-11T04:51:39.000Z",
@@ -321,6 +333,30 @@
    "kind": "merch"
   },
   {
+   "id": "2f1fbcf37504754b",
+   "title": "『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！",
+   "date": "2026-12-09T03:16:00.000Z",
+   "summary": "",
+   "source": "時事ドットコム",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xZWdBWUpUQkl6Vy1zb201ZFZzM3RJUlV2REpodllQMU5UYWdiRkRaVldFV0xnUG1PWmF6TlVZRFhjcFJOeU85MkVtLU9LYmlWTWtpZGVkWmlTVWZRRlZSQ09nTXNyRkRvZkhj?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "f362490e6f49e83e",
+   "title": "『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！",
+   "date": "2026-12-09T03:15:00.000Z",
+   "summary": "",
+   "source": "Excite エキサイト",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oOEJwY0hqby1QcHpjcktyUUlwUUVkdnJidlBQdmhBM2x4UXlEQldCaXNxSHlnNEU0S3pzcnFWYTIwQnFIX3ZCX3IxSXo1UTlPYURqSHN4RXdtUFdCb2NvTE9qN2ZjTVVhV2RBUUNja2l1YU5ValE?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
    "id": "4f1416b885f09cb8",
    "title": "『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！",
    "date": "2026-12-09T01:25:59.000Z",
@@ -417,6 +453,18 @@
    "kind": "news"
   },
   {
+   "id": "26565ed5e00c7682",
+   "title": "『ノゲノラ』オンラインくじ 踊り子ver.が販売開始",
+   "date": "2026-12-03T08:00:00.000Z",
+   "summary": "",
+   "source": "アニメイトタイムズ",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56R2lxQ2d4Q0pFUUtkOExEdzBRdUZTVThJWnREZXJXOU42UW5Vd3NpTW1iMm55VDljZW45dHlLcThGeDNQUGI3NlVEdTVzVGNqOWF3MEZtNUJnbzJ0OGFiOGZVSF8xYnpDZVBF?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
    "id": "eb9290d3362b9579",
    "title": "Nogenora: Shibuya Moddy Pre-sale—Newly Illustrated Cheerleading Outfit Merchandise Now Available to the General Public!",
    "date": "2026-11-29T08:09:18.000Z",
@@ -494,7 +542,7 @@
    "date": "2026-11-27T08:00:00.000Z",
    "summary": "",
    "source": "アニメ！アニメ！",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DRFhxTnhGVmRCY2taYVdTX0dLdGFRVFNfWWN2WjVmTzdLUzVpMHdzMHdIRXhEcVl4c244dVJ2WUNqblVKVUFXVG9ybkU3cE9QMFZPTWNYWUlabVdmVk01TGV3VFlvYUFJZ1g4ZmNXNjc?oc=5",
    "image": null,
    "price": null,
@@ -1346,7 +1394,7 @@
    "date": "2026-11-04T08:00:00.000Z",
    "summary": "",
    "source": "PR TIMES",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00dm5rU3FjY0xjR1ZNcFZ0QU1HZHJOWmxLVExQOXA3dWlKeUFjeWxvdnN6VEY1a0x5OG9qWjFpb19oeWpKV2VkWFM0ZGhRWXNsa19zTnJ3MjJ3RVhJaEZBM0p0cEhRYmNqNVE?oc=5",
    "image": null,
    "price": null,
@@ -1466,7 +1514,7 @@
    "date": "2026-10-22T07:00:00.000Z",
    "summary": "",
    "source": "ライブドアニュース",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lRmx3T0FWeXZyVUJ0bVFvWUotY0pzSDlZSmJxM1V1bmZHUkVNbElVQmVBX3VKVGkyUUdHQTRNUUFaOC1KVkx2aFdrRGpZa0xreWo4OVBkUWFqWVNSQ1Fj?oc=5",
    "image": null,
    "price": null,
@@ -1804,6 +1852,18 @@
    "source": "IMDb",
    "via": "Google News (EN)",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTXM5dkE5a2hpNTk0Zl9OS3EyUUs0M0FUU2pyTGh0ZFZFaFNYLUJaQVl0R05pWlpZZ0lNeFI5Z2trN1A1OVZ2VVdTNkJyWTZnUUt5cHB1ZG9sdk5GNGZYOWRQU1psMUVPemVOSExiSUdkSVc4TnFTOVpDNXY5alN0Vw?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "3b534e05ffa37c5b",
+   "title": "No Game no Life has a lot of Ecchi, but also very strong Mind Games",
+   "date": "2026-09-05T07:00:00.000Z",
+   "summary": "",
+   "source": "Mein-MMO",
+   "via": "Google News (EN)",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM0d6XzJZb3BlbWU1ZjQ0NnBGaWM3b2hZWWVUSlNiZHN1Z3YzVU9OVjkyckVURF9VZUJtaXJhdER4UTJIRFNkai1PWE10ZjU0RVYtdmNNSUVuZ05uR0RDdVh4X2NRd3FERzVCOGhTMWtkbGRUM0cydl9GeW5VdlNUX21lRERXZw?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -2872,6 +2932,18 @@
    "source": "Comic Book Resources",
    "via": "Google News (EN)",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jTVlSQzNDeDktNll6RUEzbTRSZURmZ1JaWjZBS011Y1R0U3VDTjZyRTZndENoUWVrSVY1SVJtNnZxTUswdzhJVkhkUFE5RkpfR1VHc3ZLV1ZBUWd0RnNmSjg5MGIyYkY0S0E0?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "e39add2a79c9ce81",
+   "title": "Anime Virtual Worlds",
+   "date": "2026-03-11T07:00:00.000Z",
+   "summary": "",
+   "source": "Tokyo Otaku Mode",
+   "via": "Google News: merch (EN)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BUENZazNGN3pMcWE0YlhTU0NrTy1fem05eFFpTEhjT19STnBYeFAyUU1VSWJOS2ctOHRQUFlnZ0ZPMFFQZ29MRVFsVmVjZzhOd3JZN1FmTERua1V2T2phYzdpLWl5NTVfaU5TcmZxTmFTZFhlc21iYXpmajI?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
