@@ -1,33 +1,33 @@
 {
- "generatedAt": "2026-12-15T19:39:03.052Z",
+ "generatedAt": "2026-12-16T09:14:11.899Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 66
+   "added": 67
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 22
+   "added": 18
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
    "count": 48,
-   "added": 27
+   "added": 28
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 26
+   "added": 18
   },
   {
    "id": "ann",
@@ -44,6 +44,30 @@
   }
  ],
  "items": [
+  {
+   "id": "d5395beb3d15de23",
+   "title": "『ノーゲーム・ノーライフ』のオンラインくじが登場 踊り子姿の描き下ろしイラストを使用したオリジナルグッズがラインナップ",
+   "date": "2026-12-16T00:32:52.000Z",
+   "summary": "",
+   "source": "ラノベニュースオンライン",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1WRGg4WDVQenEwbVJNTGktdGpYMzVraW01TVlQekhjeWFQVnotU0k2VE9RUXl6RU1BNjVVSi04LXAyWmFweVNFTFNZOA?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "f0105baaadeb6bc8",
+   "title": "『ノーゲーム・ノーライフ』より、数量限定の「白」デスクセットをはじめ、オール..（コスパグループ株式会社 プレスリリース）",
+   "date": "2026-12-15T23:23:23.000Z",
+   "summary": "",
+   "source": "財経新聞",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZMkZmZU1LUGlGUXU3SThVMFkzdzlialJKVU85X191WGhQZnV3YWZ1S2xYODluU0tCOFZuV0VoQ0hWbTVCTWJhaUVFRzhlQW10cDJFdw?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
   {
    "id": "a33075ec7c53c29f",
    "title": "AMNIBUSがノーゲーム・ノーライフの缶バッジなど4種を受注",
@@ -64,6 +88,18 @@
    "source": "PR TIMES",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wMVBMQkxDSWxHN2hkSWIxWDI4OXd2NnZPbHhKSDNVSVRSY0loU3RyV1NVSWhNTFRuWml1UFpyRXBHRUppT3kwcXV6MDY2a3pQTGxLaTVxVHhYdy1LMWcyN1VGOTdEWW1IelE?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "06601c204ccdc830",
+   "title": "ノーゲーム・ノーライフ ゼロのグッズ4種、AMNIBUSで受注開始",
+   "date": "2026-12-15T01:04:47.000Z",
+   "summary": "",
+   "source": "Dellows News",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9JY0FfaTBKc2k1OGNzbVgtNDZmUGw1LUY2bnlKU2J1VUVtamhxRUFWUzZNaGhybHJLNS1sSDM2Z2RsOFpuYnZR?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -230,7 +266,7 @@
    "date": "2026-12-11T01:00:02.000Z",
    "summary": "",
    "source": "Dellows News",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAtdUQwYVAtbDJsVDQwUnFsWHZOSlBpTFl5Z05oU0VPN3piM2F3YV9HU1BxMFRuM1lERTROSUpMV1FuOFZDZ1A4?oc=5",
    "image": null,
    "price": null,
@@ -458,7 +494,7 @@
    "date": "2026-11-27T08:00:00.000Z",
    "summary": "",
    "source": "アニメ！アニメ！",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DRFhxTnhGVmRCY2taYVdTX0dLdGFRVFNfWWN2WjVmTzdLUzVpMHdzMHdIRXhEcVl4c244dVJ2WUNqblVKVUFXVG9ybkU3cE9QMFZPTWNYWUlabVdmVk01TGV3VFlvYUFJZ1g4ZmNXNjc?oc=5",
    "image": null,
    "price": null,
@@ -1197,6 +1233,18 @@
    "kind": "merch"
   },
   {
+   "id": "fb360d2482fa46be",
+   "title": "『ノーゲーム・ノーライフ』白が1/1スケールでフィギュア化！価格132万円、全幅110cmの等身大スタチューが予約開始！2027年6月発売予定",
+   "date": "2026-11-06T08:00:00.000Z",
+   "summary": "",
+   "source": "EnterJam？-エンタジャム",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HTGlpcUVqSmt6MlJQVTI3X25HX3BXTll1bm9GeWFmOTZ3dk1RZTZsMEFMQ2RsU1BTLWRzd2ROQ2VhRXRtMTVGSXNPUkM?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
    "id": "f61b81d905b9407b",
    "title": "全高72cm、全幅110cmの等身大サイズ！「ノーゲーム・ノーライフ」より「白」が1/1スケールスタチューで登場 (HOBBY Watch)",
    "date": "2026-11-06T07:51:00.000Z",
@@ -1333,7 +1381,7 @@
    "title": "『ノーゲーム・ノーライフ』バニーガール姿のジブリール1／6スケールフィギュアが2028年1月発売",
    "date": "2026-10-25T07:00:00.000Z",
    "summary": "",
-   "source": "千葉テレビ放送",
+   "source": "千葉テレビ放送株式会社",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jZ0syVmdyNW5HcnJydmsxSVdVYWRFbkRQcnhjeTFpcEN0dXNiRHpkWGNaU2R5OWNuRjl2UHVfeTZRU2J5a1hwWXBYTVhEWG15Nm11OHl1ZE5LRGRBR2tV?oc=5",
    "image": null,
@@ -1514,7 +1562,7 @@
    "date": "2026-10-01T07:00:00.000Z",
    "summary": "",
    "source": "オタク総研",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE51ZndSX0Z4Y3p0SEZaajA2UTZha0xFa3RrYmpiMnRLM29PakVWZXNEUHd4aV9FVFR3eWZuaDFFNzdqQnRWZEFvbzJMMA?oc=5",
    "image": null,
    "price": null,
@@ -1857,6 +1905,18 @@
    "kind": "merch"
   },
   {
+   "id": "215fc67dbbfce55b",
+   "title": "Good Smile Company Unveils \"NO GAME NO LIFE Shiro -Yu Kamiya Art Works-\" 1/7 Scale Figure, Capturing Vibrant Original Art!",
+   "date": "2026-07-16T08:04:03.000Z",
+   "summary": "",
+   "source": "玩具人 TOY PEOPLE",
+   "via": "Google News: merch (EN)",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IZFBsU182bjVtbENZNGdNeGZZNnRpU0QtdVF6VmUtS3dsZmFwMHdYMV9POFFHaVUycnhsTTBNaEpRbkxFaHVQVHUyMERYZk0?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
    "id": "ed0258780aa8fdd3",
    "title": "5 Masterpiece Isekai Anime Better Than No Game, No Life",
    "date": "2026-07-16T07:00:00.000Z",
@@ -1934,7 +1994,7 @@
    "date": "2026-06-29T07:00:00.000Z",
    "summary": "",
    "source": "オタク総研",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kY2I4RlRWMGtiVkp5aVBpby1VSzlSb3BCN2F6WUlFRzRwZEVqUW9qSHBpelJHd2NDcjBqSXNIZEhUMFBQY3FzTEVCNA?oc=5",
    "image": null,
    "price": null,
