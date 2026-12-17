@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T06:05:58.920Z",
+ "generatedAt": "2026-12-17T15:11:03.281Z",
  "sources": [
   {
    "id": "gnews-en",
@@ -13,21 +13,21 @@
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 12
+   "added": 23
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 58,
-   "added": 43
+   "count": 62,
+   "added": 48
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 16
+   "added": 20
   },
   {
    "id": "ann",
@@ -44,6 +44,18 @@
   }
  ],
  "items": [
+  {
+   "id": "0651bb1904bec0dc",
+   "title": "『ノーゲーム・ノーライフ』より、数量限定デスクセットとTシャツ、パスケースが登場！ コミケにて先行販売と通販を実施！",
+   "date": "2026-12-17T09:06:31.000Z",
+   "summary": "",
+   "source": "ニコニコニュース",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jWlQyWC1KSWgyTXpydVVHcEotQW50NDBuLWdWVlhnQV92aUNWLTloTDBTRnZEUk45Y3dlTXVWVlNJNFRxQ0NXTG9hRXNtVm5CWXhLZGt6WW92NDJIVDVCT1d5cHNZZkpGWll3dHM0T2Y5MkIxV08tWmNGcw?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
   {
    "id": "d5395beb3d15de23",
    "title": "『ノーゲーム・ノーライフ』のオンラインくじが登場 踊り子姿の描き下ろしイラストを使用したオリジナルグッズがラインナップ",
@@ -98,7 +110,7 @@
    "date": "2026-12-15T01:04:47.000Z",
    "summary": "",
    "source": "Dellows News",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9JY0FfaTBKc2k1OGNzbVgtNDZmUGw1LUY2bnlKU2J1VUVtamhxRUFWUzZNaGhybHJLNS1sSDM2Z2RsOFpuYnZR?oc=5",
    "image": null,
    "price": null,
@@ -112,6 +124,18 @@
    "source": "PR TIMES",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43VFRmdGtNM01EeVpCNzc3azhOTWs1VEc0RXJiUW9wYmNuMkVxQnZsY284dGtiWEhFeGhBUy10Sk9oeThXc25hX09tVm9jMkI5OXJ5SjVNcmU1cjNBMm56NzdGdGxwMWl2N1E?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "852bfeb4e4e9449b",
+   "title": "ノーゲーム・ノーライフのグッズ4種、AMNIBUSで受注開始",
+   "date": "2026-12-15T01:00:51.000Z",
+   "summary": "",
+   "source": "Dellows News",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1SZnVLeU5CUHI3TVdhV0NtdUZWWXUtZjM3eDhuOWJvdFB0VEdlOHZJUVlIemdhdzNOYnVZYTFiWEI4dXdtWG1v?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -513,6 +537,18 @@
    "kind": "merch"
   },
   {
+   "id": "4deb54a8b024a76b",
+   "title": "Nogenora: Shibuya Moddy Pre-sale—Newly Illustrated Cheerleading Outfit Merchandise Now Available to the General Public! – Collabo Cafe",
+   "date": "2026-11-29T08:00:00.000Z",
+   "summary": "",
+   "source": "コラボカフェ",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWVBIczZDZzVoY2djNjAzM28zbGl3WWhYX0hNZmszdWNnRHoyclVCSDM2OVpQaHBnMEFHQUpFRzdLb01pZTJjYW4zRHJ6bGpqbE5XZ1VKMGxMUDYyNDRZRDhPMG01bnM3cHdRalNaZkJ3SFBVWlAwYW5zZzYyT3pleFVaYzYtSHFiNWQ0c2ctYzc0VFMxcFJTNXNkMmhvenZTcVQ3Yy1Vc1dmc1U?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
    "id": "cab00c9b56dc5a32",
    "title": "お値段なんと132万円！ 「ノゲノラ」白の等身大フィギュアが登場♪ 華奢なシルエット、脱げかけの靴下…クオリティの高さに震える！",
    "date": "2026-11-27T08:00:00.000Z",
@@ -815,10 +851,10 @@
   {
    "id": "3b3ad64b804daa8d",
    "title": "週末はイベントに行こう！：「『ノーゲーム・ノーライフ ゼロ』 POP UP SHOP in AMNIBUS STORE -white-」や「アニメ『デート・ア・ライブF Last Date』×カラオケの鉄人」など",
-   "date": "2026-11-14T08:00:00.000Z",
+   "date": "2026-11-13T10:03:41.000Z",
    "summary": "",
    "source": "ラノベニュースオンライン",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jLWs1bnYxZTZvV1psckVyRUE0enpRQ3oxWHFwNXhHcnhVclJ5Tkw0SElGaDJBekFhVWM1MUtBNXZfR0lLWUdjMm5Vdw?oc=5",
    "image": null,
    "price": null,
@@ -1547,7 +1583,7 @@
   {
    "id": "00d9cc93435dc4da",
    "title": "『ノーゲーム・ノーライフ』バニーガール姿のジブリールがフィギュア化。余裕ある微笑みやしなやかなボディラインに見惚れる",
-   "date": "2026-10-21T07:00:00.000Z",
+   "date": "2026-10-22T07:00:00.000Z",
    "summary": "",
    "source": "電撃オンライン",
    "via": "Google News: グッズ (JP)",
@@ -1617,6 +1653,18 @@
    "kind": "merch"
   },
   {
+   "id": "cdee3d99c0dabe5e",
+   "title": "Nogenora Cheer POP-UP SHOP at Shibuya Moddy Starts October 30! – Collabo Cafe",
+   "date": "2026-10-07T07:00:00.000Z",
+   "summary": "",
+   "source": "コラボカフェ",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOEY3ZU5PRkpBRHFZbkVicTFMSEJVYTUxdnZSdlFsakgtMkwxTmxkR3lIaWNid3RtanotQl9SaGJsTlJxVWF1Q21PM2R2LThVY0NKLUl3bm0tUG5BU0pqaUJuVVNrYTMxRzg0a2ZOTVlLb1hHbVBjVktGaGJyanVOejZONHpxS0FfZGU1ZUwwanQ?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
    "id": "9db6decdb0f4139b",
    "title": "Wonder Festival 2026 Shanghai: Good Smile Unveils New Hatsune Miku, Blue Archive, Berserk, and MyGO!!!!! Scale Figures",
    "date": "2026-10-03T07:00:00.000Z",
@@ -1634,7 +1682,7 @@
    "date": "2026-10-01T07:00:00.000Z",
    "summary": "",
    "source": "オタク総研",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE51ZndSX0Z4Y3p0SEZaajA2UTZha0xFa3RrYmpiMnRLM29PakVWZXNEUHd4aV9FVFR3eWZuaDFFNzdqQnRWZEFvbzJMMA?oc=5",
    "image": null,
    "price": null,
@@ -1720,6 +1768,18 @@
    "source": "ABEMA",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xRTNtaEp6SWZVbmd1TTNSOTNsSmhUY1RvRFZacHNGMmY1M0U5NWtNRURma0JacEFmRjNUblh1U0wxREVPTFNxSzU4N3dheTczNEVDRV9rUEJxdVM0cE9BQ2otV1Fhek9jSmFfX3E2VVg?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "c4c1d2ff2359d7c5",
+   "title": "ノーゲーム・ノーライフ #1〜12【無料ビデオ9月30日まで】",
+   "date": "2026-09-22T07:00:00.000Z",
+   "summary": "",
+   "source": "ABEMA",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PMmM4Y3hWbi1najRxNDZxbVFLTmZjdnN5TmRwdHFpUlZIcy1jekxOWS0zeFNiZ0NHdVUtem1sdTRaY09CNE5PaGxtVHFQS3hMVFN3Y3Vwa2Z2NDlLa3JqdlRWNVRLc1Rmc1hsUHJQMUk?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -1845,6 +1905,18 @@
    "kind": "merch"
   },
   {
+   "id": "e3a978d98aead7d5",
+   "title": "ノゲノラ 描き下ろしボンテージver.ゲーマーズ先行グッズ11月発売",
+   "date": "2026-09-09T07:00:00.000Z",
+   "summary": "",
+   "source": "コラボカフェ",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONDNneWpWWmxTY3poNFV5T04xNi1tYXl1RmJwM19feURYLWxrMWtWT2hSRVZkbExCZ05naDUxcDROMjkwXy1QbmRrUHpVVFJGQXdPS1hxVTBCZkpUcVJsRDBwR3NjZnRHZmVsUEFqUldhZ0cydUJGSy1zVnpQNEtWZ1AwTzJHWi03WFlGdERSTl9IOTlDVXUxZWhVOXhmaWlvb2pJ?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
    "id": "50aa5ea6ea8148b2",
    "title": "ノーゲーム・ノーライフ #1〜12【無料ビデオ2週間】",
    "date": "2026-09-07T07:00:00.000Z",
@@ -1903,6 +1975,18 @@
    "image": null,
    "price": null,
    "kind": "news"
+  },
+  {
+   "id": "51977ee4e894491b",
+   "title": "ノゲノラ ポップアップストア in ボークス秋葉原 8月28日より開催!",
+   "date": "2026-08-24T07:00:00.000Z",
+   "summary": "",
+   "source": "コラボカフェ",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUktIN0lGM3J6V09zMUlaR0llQ1hsczI3cGk4RXlKMW9MN2tpTDlHb2xGUkVZT2s5cDh1SzlGSjFrS1o5MEtGRnUxTlZBVlpsekN5S0ZBRzFONnZJZ1dZVHZVT1diRUJQbkJMcGpOcGEzNXkxT2FUSEdKTVFMeEt3T3RFak9tMnJPQWVz?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
   },
   {
    "id": "a61aff4bfb0df0ff",
@@ -2078,7 +2162,7 @@
    "date": "2026-06-29T07:00:00.000Z",
    "summary": "",
    "source": "オタク総研",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kY2I4RlRWMGtiVkp5aVBpby1VSzlSb3BCN2F6WUlFRzRwZEVqUW9qSHBpelJHd2NDcjBqSXNIZEhUMFBQY3FzTEVCNA?oc=5",
    "image": null,
    "price": null,
@@ -2971,6 +3055,18 @@
    "image": null,
    "price": null,
    "kind": "news"
+  },
+  {
+   "id": "3d0315e51e16d35c",
+   "title": "グッドスマイルカンパニー 『その着せ替え人形は恋をする』黒江雫 cosplay by Marin 1/6スケールフィギュアが、妖艶なオリジナルポーズで登場！",
+   "date": "2026-03-10T23:24:25.000Z",
+   "summary": "",
+   "source": "玩具人 TOY PEOPLE",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IcjlKNjdzR1dFNVRtRlpuTXlEc1FiUkh5Z1hNTUl3UHhQVEt5U3drMmQ4WFRnTHZwUmt1ZTRrNGZaQ2JnNGpCUTFPSzBJd2c?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
   },
   {
    "id": "530f55978525f1fa",
