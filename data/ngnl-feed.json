@@ -1,33 +1,33 @@
 {
- "generatedAt": "2026-12-16T21:13:04.272Z",
+ "generatedAt": "2026-12-17T06:05:58.920Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 64
+   "added": 63
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 15
+   "added": 12
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 48,
-   "added": 33
+   "count": 58,
+   "added": 43
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 17
+   "added": 16
   },
   {
    "id": "ann",
@@ -542,7 +542,7 @@
    "date": "2026-11-27T08:00:00.000Z",
    "summary": "",
    "source": "アニメ！アニメ！",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DRFhxTnhGVmRCY2taYVdTX0dLdGFRVFNfWWN2WjVmTzdLUzVpMHdzMHdIRXhEcVl4c244dVJ2WUNqblVKVUFXVG9ybkU3cE9QMFZPTWNYWUlabVdmVk01TGV3VFlvYUFJZ1g4ZmNXNjc?oc=5",
    "image": null,
    "price": null,
@@ -688,6 +688,18 @@
    "source": "毎日新聞",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hU09jN3NCVjlnTFdhWHZiRUNuckVKRXQxQ0swU2pwNGFfM2pkUVZSRzdOZlVXLXViNUoxeWpXdTZkalc3QzJOWEZuaFJKU1lzVFpYTDhscWhwTWt2cFBiOGdZTTNuaXdP?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "359e00e2042093e0",
+   "title": "『ノーゲーム・ノーライフ』の描き下ろし 白 F3号キャンバスボード、描き下ろし 白 ミニのぼりの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+   "date": "2026-11-24T08:00:00.000Z",
+   "summary": "",
+   "source": "イザ！",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wZXdCSXVZNHdwMmZoR0lrNGdta1MyaHNNUlp5N0RtQjdSaHZyY3h6bE9yemhFNHd5eFBzY1UtUWRHbnp6aGxaem4zampObkNVdUIydjR0aFV5clB5ck5yWUoya0FoOC1VR0ZmU3RIdFkwU2tPVGZFbjl3?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -1288,6 +1300,18 @@
    "source": "EnterJam？-エンタジャム",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HTGlpcUVqSmt6MlJQVTI3X25HX3BXTll1bm9GeWFmOTZ3dk1RZTZsMEFMQ2RsU1BTLWRzd2ROQ2VhRXRtMTVGSXNPUkM?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "abde19449b8dacca",
+   "title": "『ノーゲーム・ノーライフ』から、「白」の1/1スケールフィギュアが登場",
+   "date": "2026-11-06T08:00:00.000Z",
+   "summary": "",
+   "source": "イザ！",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1QLUVIT29lWnQyVnA0S0xFdDY1ZUxhS3hsdHV1X2txN25jWlYxaGVkMHl0a1dTVWZoODVESVRYVFhLRUliaEtZT1gycnh0Z2hMNU5ESFVobE9YaU5ZdU11QTB3WlBYRjBONlgwYmJOYkt4ZVBiSnAxd1F3?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -2138,7 +2162,7 @@
    "date": "2026-06-23T07:00:00.000Z",
    "summary": "",
    "source": "電撃オンライン",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlWGVsYjNEamU1Rk1BamFudkJDdTd0ODhKVGhPRHVjclhZOWpNRFAybnZkS3NLNjNoSzBDNWNlXzQzeUFldF9TT0pJTjVVdXNQRllTejRQZ2FPTDRTOTRoVXpEVmVHSndqUDRmMQ?oc=5",
    "image": null,
    "price": null,
