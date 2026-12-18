@@ -1,33 +1,31 @@
 {
- "generatedAt": "2026-12-18T05:36:01.206Z",
+ "generatedAt": "2026-12-18T15:06:07.578Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 63
+   "added": 64
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
-   "ok": true,
-   "count": 100,
-   "added": 10
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
-   "ok": true,
-   "count": 62,
-   "added": 49
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 15
+   "added": 17
   },
   {
    "id": "ann",
@@ -158,7 +156,7 @@
    "date": "2026-12-15T01:00:51.000Z",
    "summary": "",
    "source": "Dellows News",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1SZnVLeU5CUHI3TVdhV0NtdUZWWXUtZjM3eDhuOWJvdFB0VEdlOHZJUVlIemdhdzNOYnVZYTFiWEI4dXdtWG1v?oc=5",
    "image": null,
    "price": null,
@@ -638,7 +636,7 @@
    "date": "2026-11-27T08:00:00.000Z",
    "summary": "",
    "source": "アニメ！アニメ！",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DRFhxTnhGVmRCY2taYVdTX0dLdGFRVFNfWWN2WjVmTzdLUzVpMHdzMHdIRXhEcVl4c244dVJ2WUNqblVKVUFXVG9ybkU3cE9QMFZPTWNYWUlabVdmVk01TGV3VFlvYUFJZ1g4ZmNXNjc?oc=5",
    "image": null,
    "price": null,
@@ -938,7 +936,7 @@
    "date": "2026-11-09T08:00:00.000Z",
    "summary": "",
    "source": "Comic Book Resources",
-   "via": "Google News: merch (EN)",
+   "via": "Google News (EN)",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sdno1SDBBdnpUWmhjdVA2ZXRlQkJzU0J5QXhvNmdfQjUtVG1ucXlZZ09vNkdUajlVUlF6TG5TZ0lSMnZqUkFlNWRZU3g0Rjc0SU9zUHNFeHNQa0NNSDhqQXNqaXBqdWx2LURGRms0RkxSOEU?oc=5",
    "image": null,
    "price": null,
@@ -1022,7 +1020,7 @@
    "date": "2026-11-07T08:00:00.000Z",
    "summary": "",
    "source": "Essential Japan",
-   "via": "Google News: merch (EN)",
+   "via": "Google News (EN)",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVmJUMXowQUtMSk91RVpDeF8yNVhtaFFxdkg5MTNLd05aVVZ4S0pfLTJOZzhwWjdLY0VVMllFVkM4LUVQaE9PS3Q3NElSRUdDYlpEOFBpdms2bHh2N2ZwNlJ5cFlZcE5UaF84U29OZkg1allQYWRDME5yRHl3ZUJPdTUwOXdlUWRkWURxel9xU1RxVlByZUtPSGlnREM5eHNYc3JVT0JnVGF2RDF3ckpmTV9R?oc=5",
    "image": null,
    "price": null,
@@ -1298,7 +1296,7 @@
    "date": "2026-11-06T08:00:00.000Z",
    "summary": "",
    "source": "玩具人 TOY PEOPLE",
-   "via": "Google News: merch (EN)",
+   "via": "Google News (EN)",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9veE5CU2dXQ002ZWRzU21ralNEOE9ocXRwcnBzWTgtNzh4OGtDZkEwUFhEZVpfVWZQb0FBekhuLXVnZUlkeV9Qb0FFVElwV2xC?oc=5",
    "image": null,
    "price": null,
@@ -1586,7 +1584,7 @@
    "date": "2026-10-22T07:00:00.000Z",
    "summary": "",
    "source": "玩具人 TOY PEOPLE",
-   "via": "Google News: merch (EN)",
+   "via": "Google News (EN)",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iZElmMzdJVUp1MFM2d2UtWWVRZE1DMFROdGxqOVVuanBaT1p3SmprQzFJTnlnRF9PSDRKRVQzRWRvQlNBbWNUZzJHTTN0bGxw?oc=5",
    "image": null,
    "price": null,
@@ -1708,6 +1706,18 @@
    "source": "ニコニコニュース",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5maUptenBxUVNfTThmbjhWSGxqU1RrdkxRaExDOVY5R3NETmJqSjZwNWVqSmZiTTdxeTJMSDZWLWh3OE1ibV9wZ01WRlFiSGd3TUgxeg?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "5f4f1a64dc1664ce",
+   "title": "「『ノーゲーム・ノーライフ ゼロ』 POP UP SHOP in AMNIBUS STORE -white-」が開催決定！",
+   "date": "2026-10-09T07:00:00.000Z",
+   "summary": "",
+   "source": "イザ！",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YTm1Vd3plQXdCcVctMzdLZk9UdzU3TzVCcWJuZzRKVVNvTzlSalJheG5aYmxKMDZrajNQRUEzNWtpRmlZSkdiR2FHeWdrcWVhRF9NblMtRVNZT1JIRXdDemtNMFJMdHRhb2RQQTJ3Z0M2S0hVTWxTWFF3?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -1953,6 +1963,18 @@
    "kind": "news"
   },
   {
+   "id": "2ba9ba8c904130f3",
+   "title": "1/1スケール『着せ恋』喜多川海夢をはじめ、『グレンラガン』ヨーコや『サイバーパンク：エッジランナーズ』ルーシー、レベッカ、デイビッドなどのスタチューフィギュアが発表！",
+   "date": "2026-09-18T07:00:00.000Z",
+   "summary": "",
+   "source": "電撃ホビーウェブ",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1RUnQyTDcxa0RoV0hjOHdnLTN4cEZiWWZ6b01Pb3dLYkg5NVkzbkhEYTZFbnhBSGVXVVFlQ3VrZXc4eHZ5VmMyTVhGdklrN29J?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
    "id": "f24657d03e404774",
    "title": "ノーゲーム・ノーライフ #1〜12【無料ビデオ9月30日まで】",
    "date": "2026-09-16T07:00:00.000Z",
@@ -2162,7 +2184,7 @@
    "date": "2026-07-16T08:04:03.000Z",
    "summary": "",
    "source": "玩具人 TOY PEOPLE",
-   "via": "Google News: merch (EN)",
+   "via": "Google News (EN)",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IZFBsU182bjVtbENZNGdNeGZZNnRpU0QtdVF6VmUtS3dsZmFwMHdYMV9POFFHaVUycnhsTTBNaEpRbkxFaHVQVHUyMERYZk0?oc=5",
    "image": null,
    "price": null,
@@ -2270,7 +2292,7 @@
    "date": "2026-06-27T07:00:00.000Z",
    "summary": "",
    "source": "Comic Book Resources",
-   "via": "Google News: merch (EN)",
+   "via": "Google News (EN)",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DMkdUQXRGSGlQMmxXaXVBZnNuYlRtb1hyazE3Q3JiMkNleXMxdW9WMERycUZEbGFqMFNvRlNJZUU4SHh0NUU4em50S21JMzRNdmE0cURIWUhjR3RtNkpIQTJlZXlaVVlOM1NMbA?oc=5",
    "image": null,
    "price": null,
@@ -2306,7 +2328,7 @@
    "date": "2026-06-23T07:00:00.000Z",
    "summary": "",
    "source": "Essential Japan",
-   "via": "Google News: merch (EN)",
+   "via": "Google News (EN)",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX21iTlZKQXpndmc3NGFSZGZPZEgtdGxxUGVqLTNaV2VVN1V6bG9Mek8zWjRUZDNsWTllbUxTOGU2MHVUSGw0aVIzdmxLZElKTGNfeUM0Tkd6WEVvVFA0MGN4dG5HWWdUYU5nekRZR0wyd3RlZXlvbDVWTGpra0NFc3pkSHJrVWFaejRRWjFobkt0Y0t0elpRV0dlaWFjb2pKdlMyZExGN1dPeC1VRUQ0SC1mQXB2VGtPTlBPRHROdEM?oc=5",
    "image": null,
    "price": null,
@@ -3110,7 +3132,7 @@
    "date": "2026-03-12T12:22:29.000Z",
    "summary": "",
    "source": "玩具人 TOY PEOPLE",
-   "via": "Google News: merch (EN)",
+   "via": "Google News (EN)",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUazZvS2c3U3haUlo5NWRjZy05aDVSUHFRa05fYU9pWXZuRjdxSUZfZGpEbnhrMEZfUlVTMGNWWmlhN1o2X2s4Vk80eW44bEk?oc=5",
    "image": null,
    "price": null,
