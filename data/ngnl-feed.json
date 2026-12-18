@@ -1,31 +1,33 @@
 {
- "generatedAt": "2026-12-18T15:06:07.578Z",
+ "generatedAt": "2026-12-18T20:36:47.001Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 64
+   "added": 65
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "count": 100,
+   "added": 9
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "count": 69,
+   "added": 55
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 17
+   "added": 15
   },
   {
    "id": "ann",
@@ -74,6 +76,18 @@
    "source": "ニコニコニュース",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9iSE90UHk4VC1ldkxZY1BrdkNIWngzamU4Z1pTNVIwM0lSdEN0LUxYd2NITGJqUmM0bkRfS3R6ZWNqRzZYS1FFMUZPZlBlMUZXcUxnanJ3NXlHaVh5QWIwZzNta3pDZ3lwM1VOSDEzTQ?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "43873f4c6877f325",
+   "title": "『ノーゲーム・ノーライフ』より、数量限定デスクセットとTシャツ、パスケースが登場！ コミケにて先行販売と通販を実施！",
+   "date": "2026-12-17T09:06:31.000Z",
+   "summary": "",
+   "source": "ニコニコニュース",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84LVZXZVdrSGVEckctdGdyNGtCTGlPSmtxYlBfTGluZV9uQ0c5Z2kyb1dtSnhfUnl0bnd2clFnRWdPMG9SbFA3dmZEU01mWFR5Njcwdw?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -259,6 +273,18 @@
    "kind": "news"
   },
   {
+   "id": "45fb05cf390a2fc3",
+   "title": "【ラノベ名作タイトルをチェック】『ノゲノラ』＝『ノーゲーム・ノーライフ』、『ささピー』＝『佐々木とピーちゃん』、『まおリト』＝『魔王様、リトライ！』など、ライトノベルがKindle+で読み放題！ 2枚目/全5枚 1466682",
+   "date": "2026-12-11T08:00:00.000Z",
+   "summary": "",
+   "source": "ダ・ヴィンチWeb",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVWtPTnRKOXVJOGEzWVEzUkVOYk04TkJ0b29WczZFbTFGUDM3QzdOTG14bmhEdHh3YlVaOUdXTEJlajFDWlNUcWZVSWpsaVFKTmtxdGIzOWxUUERSdWM5MkJIQXZIaXVCbFdhU2FCLTNYVGhkUkNqSWF0dTNsal9lS0IwbGtVNjZDTmRLenRjeC1vUmZ3ZjVsWlI4R3AxZjRfTUxJemdza2pmZXcxMjZFN1JXQTZWYmtmNjE1MFB4T2xQaEpLTVdadHBuQml3d0JmT1pLM3pOdDIxZw?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "590e6c4a7147854f",
    "title": "『ノーゲーム・ノーライフ』より、数量限定の「白」デスクセットをはじめ、オールプリントTシャツ、パスケースが登場！コミケ",
    "date": "2026-12-11T04:51:39.000Z",
@@ -386,6 +412,42 @@
    "source": "ニコニコニュース",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAta3NYWEJiSXVVNmtRa21yaHllNVJ1UDJQQ3RVUnc4ZUxkUjlXekN1YU5fTHFzSk5nZTZIZ2ZRa0JYa0pnVGdJc3E3SEYwLVJTM1ZHVE1jQkl6ZHVKb0t5alNoenYtc3NMOUlUMWFNaTloVzNScmc?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "15fd9095860837a0",
+   "title": "『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！",
+   "date": "2026-12-09T08:00:00.000Z",
+   "summary": "",
+   "source": "朝日新聞",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56U0N4eG1DbHZBZmszU3VTRDAtcHNNSU5rQk8ybVpVUDZ1czQ4eU1EZEJNNDBCWkE0Q2tZSm9GQzB4SjkzZDczNVNGN2tvNGJKOGNiOVBzVXY0THc?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "4b326eb05825fa95",
+   "title": "『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！",
+   "date": "2026-12-09T08:00:00.000Z",
+   "summary": "",
+   "source": "イザ！",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53S1duTGNpa1BQUkQ0VzRmVmktYl90d2hlcTJwaUh3bjVjckU5WWlyVWhvNlRoLU1Jazd1X3VrUlFkQzhPM1ZHa1ZEODZnaDN4TmltdFlvQkQtc01DZFc4UTVmeV9TMnV4cGR5NFJFZU95QTAwaWwxRWFR?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "ce6a61dda9cadc7e",
+   "title": "『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！",
+   "date": "2026-12-09T08:00:00.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtdnBEV3A4MjkxalhtdDNJaE05WjNZUUwtUmJZcTJrT29qLTg2d093cURySkJsNDdXRklnZ0JudU5mYU9kNUFpYlJQQzRKdWdINzBwZHdZZ3E4R09ld0JNeEVoNA?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -936,7 +998,7 @@
    "date": "2026-11-09T08:00:00.000Z",
    "summary": "",
    "source": "Comic Book Resources",
-   "via": "Google News (EN)",
+   "via": "Google News: merch (EN)",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sdno1SDBBdnpUWmhjdVA2ZXRlQkJzU0J5QXhvNmdfQjUtVG1ucXlZZ09vNkdUajlVUlF6TG5TZ0lSMnZqUkFlNWRZU3g0Rjc0SU9zUHNFeHNQa0NNSDhqQXNqaXBqdWx2LURGRms0RkxSOEU?oc=5",
    "image": null,
    "price": null,
@@ -1020,7 +1082,7 @@
    "date": "2026-11-07T08:00:00.000Z",
    "summary": "",
    "source": "Essential Japan",
-   "via": "Google News (EN)",
+   "via": "Google News: merch (EN)",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVmJUMXowQUtMSk91RVpDeF8yNVhtaFFxdkg5MTNLd05aVVZ4S0pfLTJOZzhwWjdLY0VVMllFVkM4LUVQaE9PS3Q3NElSRUdDYlpEOFBpdms2bHh2N2ZwNlJ5cFlZcE5UaF84U29OZkg1allQYWRDME5yRHl3ZUJPdTUwOXdlUWRkWURxel9xU1RxVlByZUtPSGlnREM5eHNYc3JVT0JnVGF2RDF3ckpmTV9R?oc=5",
    "image": null,
    "price": null,
@@ -1296,7 +1358,7 @@
    "date": "2026-11-06T08:00:00.000Z",
    "summary": "",
    "source": "玩具人 TOY PEOPLE",
-   "via": "Google News (EN)",
+   "via": "Google News: merch (EN)",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9veE5CU2dXQ002ZWRzU21ralNEOE9ocXRwcnBzWTgtNzh4OGtDZkEwUFhEZVpfVWZQb0FBekhuLXVnZUlkeV9Qb0FFVElwV2xC?oc=5",
    "image": null,
    "price": null,
@@ -1464,7 +1526,7 @@
    "date": "2026-11-05T08:00:00.000Z",
    "summary": "",
    "source": "Infoseek",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xVEJpVll5akRrTm1hSkY4Tl9mdjVXUnJEUlpCQUp0aTA4NnB6MmFBUTl2ZFB4Z3B1aDNyYkRNSTZEY0UxSjhrMjJfZjFReWNQU1d4N3Bjdjl0b3p4aHZraEVGNm1PMnEzaDUwTE9YREIxQQ?oc=5",
    "image": null,
    "price": null,
@@ -1584,7 +1646,7 @@
    "date": "2026-10-22T07:00:00.000Z",
    "summary": "",
    "source": "玩具人 TOY PEOPLE",
-   "via": "Google News (EN)",
+   "via": "Google News: merch (EN)",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iZElmMzdJVUp1MFM2d2UtWWVRZE1DMFROdGxqOVVuanBaT1p3SmprQzFJTnlnRF9PSDRKRVQzRWRvQlNBbWNUZzJHTTN0bGxw?oc=5",
    "image": null,
    "price": null,
@@ -2184,7 +2246,7 @@
    "date": "2026-07-16T08:04:03.000Z",
    "summary": "",
    "source": "玩具人 TOY PEOPLE",
-   "via": "Google News (EN)",
+   "via": "Google News: merch (EN)",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IZFBsU182bjVtbENZNGdNeGZZNnRpU0QtdVF6VmUtS3dsZmFwMHdYMV9POFFHaVUycnhsTTBNaEpRbkxFaHVQVHUyMERYZk0?oc=5",
    "image": null,
    "price": null,
@@ -2292,7 +2354,7 @@
    "date": "2026-06-27T07:00:00.000Z",
    "summary": "",
    "source": "Comic Book Resources",
-   "via": "Google News (EN)",
+   "via": "Google News: merch (EN)",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DMkdUQXRGSGlQMmxXaXVBZnNuYlRtb1hyazE3Q3JiMkNleXMxdW9WMERycUZEbGFqMFNvRlNJZUU4SHh0NUU4em50S21JMzRNdmE0cURIWUhjR3RtNkpIQTJlZXlaVVlOM1NMbA?oc=5",
    "image": null,
    "price": null,
@@ -2328,7 +2390,7 @@
    "date": "2026-06-23T07:00:00.000Z",
    "summary": "",
    "source": "Essential Japan",
-   "via": "Google News (EN)",
+   "via": "Google News: merch (EN)",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX21iTlZKQXpndmc3NGFSZGZPZEgtdGxxUGVqLTNaV2VVN1V6bG9Mek8zWjRUZDNsWTllbUxTOGU2MHVUSGw0aVIzdmxLZElKTGNfeUM0Tkd6WEVvVFA0MGN4dG5HWWdUYU5nekRZR0wyd3RlZXlvbDVWTGpra0NFc3pkSHJrVWFaejRRWjFobkt0Y0t0elpRV0dlaWFjb2pKdlMyZExGN1dPeC1VRUQ0SC1mQXB2VGtPTlBPRHROdEM?oc=5",
    "image": null,
    "price": null,
@@ -2558,6 +2620,18 @@
    "source": "玩具人 TOY PEOPLE",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjYlFDZ0lpeVJnekcydzEtcHZpcVRsRWRMZ1hPcW9IdkxkbF9MelF1OWgxdVp2UmNHOGtXSFlVdnJxUHlCSlZJYWpDTnpXRms?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "23a750be1dfbd624",
+   "title": "Weekly Figure Roundup: 17 May, 2026 to 23 May, 2026",
+   "date": "2026-05-23T07:00:00.000Z",
+   "summary": "",
+   "source": "Tokyo Otaku Mode",
+   "via": "Google News: merch (EN)",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUHRqbzJOZnFDMnR6YTBvUURRa1ItT1g1QmtTWGtFU0oxZzIyVnZFendXdlRFMUU1MG9YTm42dmE1UVA4emFxd09CQXNvcFA5dEVCTWdHUmZkQ2Z4cHQzOGRTb0hpUldCNGs3UEhTTk9KREs2VkoyTmdtNC1CNmw1X1FhWmpmT05xR3JIeWp1NFR2RW5BRmhUV1B3eUhES3BOT1E?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -3132,7 +3206,7 @@
    "date": "2026-03-12T12:22:29.000Z",
    "summary": "",
    "source": "玩具人 TOY PEOPLE",
-   "via": "Google News (EN)",
+   "via": "Google News: merch (EN)",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUazZvS2c3U3haUlo5NWRjZy05aDVSUHFRa05fYU9pWXZuRjdxSUZfZGpEbnhrMEZfUlVTMGNWWmlhN1o2X2s4Vk80eW44bEk?oc=5",
    "image": null,
    "price": null,
@@ -3569,30 +3643,6 @@
    "image": null,
    "price": null,
    "kind": "news"
-  },
-  {
-   "id": "86be8c3f24fdd567",
-   "title": "スマパチノーゲーム・ノーライフ199の信頼度まとめ！先ギレ・チェックメイト・激アツ演出・予告・リーチ",
-   "date": "2025-11-28T08:00:00.000Z",
-   "summary": "",
-   "source": "DMMぱちタウン",
-   "via": "Google News (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE84UmMxNjZJUHFRNEtXQ2U4V0NTWVd3dWJaM21vWjIwcVhMMHMzbDFtazZGS0hjVGQyTndXblBHdkh4TjJYbHRicTJpSnM?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "c8bbb857b52b7d5b",
-   "title": "『ノーゲーム・ノーライフ』ゆるっと着こなしたピンクのシャツが印象的な猫耳姿の白がプライズフィギュア化！守りたくなる可愛さ全開のデザインで展開！",
-   "date": "2025-11-18T08:00:00.000Z",
-   "summary": "",
-   "source": "電撃ホビーウェブ",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5QnFhYkNBNUhpcHdPVUowWFBCQkN1SFdhU19sc0ktdVdXYUNUSDdKOUFlNFkzbTY3ZGZmSWhwSVBTNm9Kclh5Y1N6bkxvRmdX?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
   }
  ]
 }
