@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T19:53:07.069Z",
+ "generatedAt": "2026-12-19T23:10:24.088Z",
  "sources": [
   {
    "id": "gnews-en",
@@ -13,21 +13,21 @@
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 12
+   "added": 8
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 67,
-   "added": 50
+   "count": 68,
+   "added": 51
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 29
+   "added": 31
   },
   {
    "id": "ann",
@@ -1180,6 +1180,18 @@
    "source": "ライブドアニュース",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56akFQeWJfWjhqX29DVUlrakoyTWlZNHJoMnJJcGlzdGlxc0c2UnI3UUFkQldRNkZCR2FScExwam51cGpacVBBMlktZHh1NjlZMS11MERSb2h6S2JKcGh3Z1ZTRldNY1ZRTm5GVFQ1aWN1cE1wOFd1M19YXzk?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "53de68875cbddec0",
+   "title": "【画像】カラフルな髪をなびかせ、宙を舞う！「ノーゲーム・ノーライフ ジブリール バニーVer.」【あみあみ展示撮り下ろし】MF文庫J「夏の学園祭2023」の描き下ろしイラストを立体化 13/15",
+   "date": "2026-11-08T08:00:00.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB4UE1ldUJaS2ZaQ19qaVlJc1UtSk16Y2JCUzUtY0VnakkzWWZ4aVowbW5TZUlJS3ozV1RYRkl2SEJnZ0pEQU5jamk5dm5Ud2JPTFNJMWt3cEwzbDBkZl9sT2ZBQnhnVzMzenpBRG1ONHljeGtXV1ZmMmExVUw?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -3631,18 +3643,6 @@
    "image": null,
    "price": null,
    "kind": "merch"
-  },
-  {
-   "id": "c550fd02e2a8dc11",
-   "title": "鈴木このみ、ぱちんこ『ｅノーゲーム・ノーライフ』搭載の新曲「GARANDO」を1月30日配信リリース。作詞・岩里祐穂×作編曲・ebaによる強力タッグ！",
-   "date": "2026-01-15T08:00:00.000Z",
-   "summary": "",
-   "source": "日刊エンタメクリップ",
-   "via": "Google News (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBZNlhybks3ckstN3FBX2tuSm9IRzI1c3E5Smc1Ml90a1VobG82RmF4SEM2NXpFUFpPSGtzRmpJQVBGdGxWSjl5bjlXcw?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
   }
  ]
 }
