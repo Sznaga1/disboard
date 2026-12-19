@@ -1,33 +1,33 @@
 {
- "generatedAt": "2026-12-18T20:36:47.001Z",
+ "generatedAt": "2026-12-19T05:26:45.634Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 65
+   "added": 64
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 9
+   "added": 12
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 69,
-   "added": 55
+   "count": 67,
+   "added": 52
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 15
+   "added": 14
   },
   {
    "id": "ann",
@@ -44,6 +44,30 @@
   }
  ],
  "items": [
+  {
+   "id": "06601c204ccdc830",
+   "title": "ノーゲーム・ノーライフ ゼロのグッズ4種、AMNIBUSで受注開始",
+   "date": "2026-12-19T03:09:53.000Z",
+   "summary": "",
+   "source": "Dellows News",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9JY0FfaTBKc2k1OGNzbVgtNDZmUGw1LUY2bnlKU2J1VUVtamhxRUFWUzZNaGhybHJLNS1sSDM2Z2RsOFpuYnZR?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "264278facf8cf22a",
+   "title": "「ノーゲーム・ノーライフ」白のデスクセット、12月17日予約開始",
+   "date": "2026-12-18T13:20:27.000Z",
+   "summary": "",
+   "source": "Dellows News",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAtdUQwYVAtbDJsVDQwUnFsWHZOSlBpTFl5Z05oU0VPN3piM2F3YV9HU1BxMFRuM1lERTROSUpMV1FuOFZDZ1A4?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
   {
    "id": "63be8edc5e2c6ccd",
    "title": "【インタビュー】ミラン・ケストレルが語るアニメ愛――『フルメタル・パニック！』の日常と、『ノーゲーム・ノーライフ』の泥",
@@ -93,6 +117,18 @@
    "kind": "news"
   },
   {
+   "id": "62688b70f4dbe6eb",
+   "title": "『ノーゲーム・ノーライフ』のオンラインくじが絶賛販売中！ 描き下ろしイラストを使った抱き枕カバーなど、ファン必見のグッズがラインナップ！(3/7)｜メクリメクル",
+   "date": "2026-12-16T21:14:01.000Z",
+   "summary": "",
+   "source": "Howl.link",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBZSUlBZlpOMDNLWWQzUFJpNF9oeTN4VTE3dmRVTGxRazdxMXpiMnA2MUMtemdaNEkxUmRv?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
    "id": "d5395beb3d15de23",
    "title": "『ノーゲーム・ノーライフ』のオンラインくじが登場 踊り子姿の描き下ろしイラストを使用したオリジナルグッズがラインナップ",
    "date": "2026-12-16T00:32:52.000Z",
@@ -136,18 +172,6 @@
    "source": "PR TIMES",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wMVBMQkxDSWxHN2hkSWIxWDI4OXd2NnZPbHhKSDNVSVRSY0loU3RyV1NVSWhNTFRuWml1UFpyRXBHRUppT3kwcXV6MDY2a3pQTGxLaTVxVHhYdy1LMWcyN1VGOTdEWW1IelE?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "06601c204ccdc830",
-   "title": "ノーゲーム・ノーライフ ゼロのグッズ4種、AMNIBUSで受注開始",
-   "date": "2026-12-15T01:04:47.000Z",
-   "summary": "",
-   "source": "Dellows News",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9JY0FfaTBKc2k1OGNzbVgtNDZmUGw1LUY2bnlKU2J1VUVtamhxRUFWUzZNaGhybHJLNS1sSDM2Z2RsOFpuYnZR?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -357,18 +381,6 @@
    "kind": "news"
   },
   {
-   "id": "264278facf8cf22a",
-   "title": "「ノーゲーム・ノーライフ」白のデスクセット、12月17日予約開始",
-   "date": "2026-12-11T01:00:02.000Z",
-   "summary": "",
-   "source": "Dellows News",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAtdUQwYVAtbDJsVDQwUnFsWHZOSlBpTFl5Z05oU0VPN3piM2F3YV9HU1BxMFRuM1lERTROSUpMV1FuOFZDZ1A4?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
    "id": "6d25645480c6d5e9",
    "title": "『ノーゲーム・ノーライフ』より、数量限定の「白」デスクセットをはじめ、オールプリントTシャツ、パスケースが登場！コミケ先行販売！【株式会社コスパ】",
    "date": "2026-12-11T01:00:00.000Z",
@@ -388,6 +400,18 @@
    "source": "Koubo",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6ZmtyaFhqZU9fWjVMUXdvZ2VGaDlKOXNjNW5OcHpNMEt6a3A3S2xQejRqSmtkU3ZWbUpHRHZlSGVkWW9tZXo4S3hlOHFKOEJsOWtzeEM1OVZzSU13TGs5TA?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "8385db31327ea249",
+   "title": "『ノーゲーム・ノーライフ』より、数量限定の「白」デスクセットをはじめ、オールプリントTシャツ、パスケースが登場！コミケ先行販売！【株式会社コスパ】",
+   "date": "2026-12-11T01:00:00.000Z",
+   "summary": "",
+   "source": "アニメ！アニメ！",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50em43OWp4dWljMWZ2YmI3bWhfeVhUanZ3dkJFSWRRZ0M5ZHE1dF9aTGMzZHdOWmFpLUJjVnF3SHIwb3JxV2R6bnJQSTc4c002S3h2TjhHUVZ2VnBWVmlobi15U0FZQnFoREE?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -422,7 +446,7 @@
    "date": "2026-12-09T08:00:00.000Z",
    "summary": "",
    "source": "朝日新聞",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56U0N4eG1DbHZBZmszU3VTRDAtcHNNSU5rQk8ybVpVUDZ1czQ4eU1EZEJNNDBCWkE0Q2tZSm9GQzB4SjkzZDczNVNGN2tvNGJKOGNiOVBzVXY0THc?oc=5",
    "image": null,
    "price": null,
@@ -448,6 +472,42 @@
    "source": "ライブドアニュース",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtdnBEV3A4MjkxalhtdDNJaE05WjNZUUwtUmJZcTJrT29qLTg2d093cURySkJsNDdXRklnZ0JudU5mYU9kNUFpYlJQQzRKdWdINzBwZHdZZ3E4R09ld0JNeEVoNA?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "7aec3d1a8484e885",
+   "title": "『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！",
+   "date": "2026-12-09T08:00:00.000Z",
+   "summary": "",
+   "source": "Infoseek",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OSUwwSkF1TEwwT2lpODhXX0w2MzlBckFQcDNuc3ZZNnk2ZmM5QU1SOFd6ZUhscmJZM1l5ck5rZmZOUGRWVW9vZHh4QVY4LVN5bXg3XzR5U2xrclZORkI5aTludWhvV1FGOU5FcVMtNVYtZw?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "f6677cbabbe003bb",
+   "title": "『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！",
+   "date": "2026-12-09T08:00:00.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1SRk85WWJLRVBwMkxqLVlkVlhsb2R2UEZjV2xBb2xwN1lzQzBIMTlGRm14a1lTWktxR21XZ1IzUFFDbXprS2VqUWtCUHNBTUpDYnJfREFrYVVJTWtTSXgzYmU3Q1lJRFBaY09wR2lQdW5Ob0U2UTczS1Z6Nkw?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "ff05f9131e59b260",
+   "title": "【画像】『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！ 1/8",
+   "date": "2026-12-09T08:00:00.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CZTl1VmlMU2ZkNE9kOERsSE9CM1N0UngxdEt1b1RiVjdiaTdXX0taQk5jTFY4S1IydUtLUVQ0ZUhpZmdocE1VRTNzN0ZkUjZ1dklrOTlfYWQ3bXF3VlVtaWVkZnFBZEE5aXVUeXhaWlpSM0dOa2c4?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -532,18 +592,6 @@
    "source": "アニメ！アニメ！",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oRFFwNkI2QkFZN0JyY1hkWlhvX2EwQnFUOXRCSmI4bC15SUItMHBTeU5EbTNFN1B4U1h2Y0VTVWsycHNicjMwWlhLTjFxblZmZVBFd0tkX2E5aWtmcTE4bmNraFBRZ2VUeUE?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "7aec3d1a8484e885",
-   "title": "『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！",
-   "date": "2026-12-09T01:25:59.000Z",
-   "summary": "",
-   "source": "Infoseek",
-   "via": "Google News (JP)",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OSUwwSkF1TEwwT2lpODhXX0w2MzlBckFQcDNuc3ZZNnk2ZmM5QU1SOFd6ZUhscmJZM1l5ck5rZmZOUGRWVW9vZHh4QVY4LVN5bXg3XzR5U2xrclZORkI5aTludWhvV1FGOU5FcVMtNVYtZw?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -1060,6 +1108,18 @@
    "source": "hobby Watch",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxTXJPZmJ0YzQ4bmtscHNQU0tpRG5YMzlMMkw2V3NkRTVnaUYzN2l2SENxWGRrUHowa2c5aE11UEY3RXZ1NVRCT2hfNURkSk5YR2NValFjdDAxYmZ6R3BqeEc3dHFhLVk2eEVF?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "ba0d6a197aa8d750",
+   "title": "【画像】カラフルな髪をなびかせ、宙を舞う！「ノーゲーム・ノーライフ ジブリール バニーVer.」【あみあみ展示撮り下ろし】MF文庫J「夏の学園祭2023」の描き下ろしイラストを立体化 2/15",
+   "date": "2026-11-08T08:00:00.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEZ0dHbDBQLTJxRmpCcWhSWjlQc1Vvc1NLbURTSGk4ZXdaYklOTXdFNEJQV0dwbDBKOTdYVFVoU0VpV3J6Qmw1TTQ2eUZpZ0RpSFFkeTUteG5sdXMzUjdCZjlLeml5NlRRT3dya09Mb2ZrX3IxUkw2UmhlZGY?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -3357,6 +3417,18 @@
    "kind": "news"
   },
   {
+   "id": "f5326c233bf7dcc2",
+   "title": "Weekly Figure Roundup: 08 Feb, 2026 to 14 Feb, 2026",
+   "date": "2026-02-14T08:00:00.000Z",
+   "summary": "",
+   "source": "Tokyo Otaku Mode",
+   "via": "Google News: merch (EN)",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQWt6Q1NjTnpMVF9rekZVV0xxZm4tRmhTeUVHWjNUSnY2RFJsVnFoWmJzc3JYMW83NzlDNVE2YkdtSHU0WVRSWVlOZ3Z3c25PSFBPRUZ1MVI4YnlLaW1laWt6SWVfXzcyZWQwZUl4QlY2Y2hBSnJocE04T0NRc3MyUjhfajV5d3hIc1BRVTJtVFRJV2d2MGY5X2RBQU5weE5zbmc?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
    "id": "f105cd583250ec20",
    "title": "「ノゲノラ」セーラー風水着姿の白がフィギュア化！髪のグラデーションを色鮮やかに表現して元イラストの空気感を再現",
    "date": "2026-02-09T08:00:00.000Z",
@@ -3568,78 +3640,6 @@
    "source": "IMDb",
    "via": "Google News (EN)",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NM2kzcnNxYzJ2Q182VkNVVkxybVkzeXROcVl3RS1ucC12ajhkQXE4YV9pTTFRV3ZCTW1OdHVpZHBLOFJoYzdMdlNaQi1FUQ?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "818e10870f84b486",
-   "title": "Amazon removes controversial AI dubs from multiple anime",
-   "date": "2025-12-03T08:00:00.000Z",
-   "summary": "",
-   "source": "Polygon.com",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa00xWVZBRXBteVo0S2tUN2NMSms0NDlCbUFjM2lZcEllNGJDbFV3OVpyQ2J1cGY0akNPRk9zek5lMjFORVFING9URUktZFc0NURwTmVHdG1hLVdvamRWMW05ZFZYS3F2ZWtwckJ0NS01ZWF1WkdGX3pOOFc2UFpYWjh0ZEVSUEQzbWVSaDVRUWpTTnd1OG1ic1BBTnlLWjdvUkI5bA?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "f6b76e02e26ab04d",
-   "title": "Amazon Streamed AI English Dubs on Banana Fish, 'No Game, No Life Zero,' Pet Anime (Updated)",
-   "date": "2025-12-03T08:00:00.000Z",
-   "summary": "",
-   "source": "Anime News Network",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMVpQbkw3WUlRRzlJeXRBaWJBcFQ3VVFYbHR2UkFISmFYd1lZVDExMFp6c3NrTVBNdGZuS21IblNMbS0zNnVKSGhOZUpkVFJDREVYeXFnRTFqcjhxWXdnaEJ3STloMG54Q2o4NTN3LXVmU2F3dXh5RkZRVTRVNGRObTltaVFKa0EtVmFFT19XX0tEdUhCYUdMNTZiTDRJYXA3MmZ6X25NN2I5RVhxTXAtTG5ibEl4NnJ5dXVSUktKZkdzWEhlWkJGc3BDeG5OVlU?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "b6c7a45f6a7cc5d7",
-   "title": "Amazon Deletes New No Game No Life Anime Release From Prime Video Streaming After Intense Backlash",
-   "date": "2025-12-02T08:00:00.000Z",
-   "summary": "",
-   "source": "Comic Book Resources",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sNTl2ZHREbEUzLTZzX3duZkRRQmNSdjZQTXo3TjFsdzd3SHAybVlacUFYUk55VEJzdXJPX1JUUlZ0eXNlRXN2NDNobldKOFY2UDJiZW9kaDM0T1dpb1VnVWVmVDdnMDliemY1RUFUOA?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "626a50e74e617ddc",
-   "title": "Amazon Quietly Pulls Disastrous AI Dubs For Popular Anime After Outcry",
-   "date": "2025-12-02T08:00:00.000Z",
-   "summary": "",
-   "source": "Futurism",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5BUnhpeXVGbHVwdzRQQTV6TEY3SlNVNVZ2c2Z1WVdWNEJuOEhUdEtma3NWUEV6SnFjYU5aUUpDTGdtZ2xGQkliZk5mMVQtTlJSdDQ4cUNkaXRsYkkySmZNWTlvV1lZRkNVWFNuQmhhWnVmY3JhWHlPeDZn?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "faa33c201f251981",
-   "title": "Amazon Quietly Rolls Back Its AI Anime Dubs After Massive Backlash",
-   "date": "2025-12-02T08:00:00.000Z",
-   "summary": "",
-   "source": "Gizmodo",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XVGkybmg5bWlzQk5oQXF2Vy1SY3BaM19OSU9yQ1lZZ3dKM2NFY3VWZjFibGRLeV9DTWVwMy01QnNCbnVFaElvd3F2Yi1mSTg2bVN0dndSZWw1Zk1ZWW1sVmlNQmVncS0wNkNMdWIwN1ZoTmVlX3c?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "4bf5cdc270fed76e",
-   "title": "Amazon’s Atrocious AI Anime Dubs Are a Dark Sign of Things to Come",
-   "date": "2025-12-01T08:00:00.000Z",
-   "summary": "",
-   "source": "Gizmodo",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUVNXSFV4ZURjVkJWLTRxV2tlOUR6ZFA4clFwSk9PQ21Ed3MwVGxPX2dLSWQ2QkN3ZDNmMmhoM0NEMlltNlVOckMtTTd0R250VXIzcUlRaWxRZXJWNGlqaHNCOE5sWVF0c2o1NmdBZVQtRG1WWmFlM05pUHQtOXVMbzA5RHQ?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
