@@ -1,33 +1,33 @@
 {
- "generatedAt": "2026-12-19T05:26:45.634Z",
+ "generatedAt": "2026-12-19T14:19:12.072Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 64
+   "added": 66
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 12
+   "added": 11
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 67,
-   "added": 52
+   "count": 70,
+   "added": 54
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 14
+   "added": 28
   },
   {
    "id": "ann",
@@ -446,7 +446,7 @@
    "date": "2026-12-09T08:00:00.000Z",
    "summary": "",
    "source": "朝日新聞",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56U0N4eG1DbHZBZmszU3VTRDAtcHNNSU5rQk8ybVpVUDZ1czQ4eU1EZEJNNDBCWkE0Q2tZSm9GQzB4SjkzZDczNVNGN2tvNGJKOGNiOVBzVXY0THc?oc=5",
    "image": null,
    "price": null,
@@ -902,7 +902,7 @@
    "date": "2026-11-24T08:00:00.000Z",
    "summary": "",
    "source": "イザ！",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wZXdCSXVZNHdwMmZoR0lrNGdta1MyaHNNUlp5N0RtQjdSaHZyY3h6bE9yemhFNHd5eFBzY1UtUWRHbnp6aGxaem4zampObkNVdUIydjR0aFV5clB5ck5yWUoya0FoOC1VR0ZmU3RIdFkwU2tPVGZFbjl3?oc=5",
    "image": null,
    "price": null,
@@ -1120,6 +1120,42 @@
    "source": "ライブドアニュース",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEZ0dHbDBQLTJxRmpCcWhSWjlQc1Vvc1NLbURTSGk4ZXdaYklOTXdFNEJQV0dwbDBKOTdYVFVoU0VpV3J6Qmw1TTQ2eUZpZ0RpSFFkeTUteG5sdXMzUjdCZjlLeml5NlRRT3dya09Mb2ZrX3IxUkw2UmhlZGY?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "d9a75d82075f876b",
+   "title": "【画像】カラフルな髪をなびかせ、宙を舞う！「ノーゲーム・ノーライフ ジブリール バニーVer.」【あみあみ展示撮り下ろし】MF文庫J「夏の学園祭2023」の描き下ろしイラストを立体化 5/15",
+   "date": "2026-11-08T08:00:00.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBoUVo0dXRQTl9Tc2F3anRzb1diMzN2UFF4OTRrR3h5ZjZScGZ0RDdjNEp1NGpMWUlGRlh3VTE5SV9QSXJuQjV2VTJLMFRiNXZ5eGZxX1RPamVDNlFTMlQ4TGV0dGdrTVFWTjR4TFprQktSRFhBQWhpS2pjWUE?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "1cf07292d9239214",
+   "title": "【画像】カラフルな髪をなびかせ、宙を舞う！「ノーゲーム・ノーライフ ジブリール バニーVer.」【あみあみ展示撮り下ろし】MF文庫J「夏の学園祭2023」の描き下ろしイラストを立体化 3/15",
+   "date": "2026-11-08T08:00:00.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JWW1ubF9pclBvcXpTNFJIWmdwNmxyVFJKOGE3cXhVYkZIQ240V1RhUFBHZDJOMUxHdFloUzFxc2FYbXp4NUpETHBSS25ZX2ttVEhRVlltSXNGS3RXNzNVLXFaTXp0T05NSGlqeTY3U0hNV0VUeVVwLUtUODc?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "00e098d874a95216",
+   "title": "【画像】カラフルな髪をなびかせ、宙を舞う！「ノーゲーム・ノーライフ ジブリール バニーVer.」【あみあみ展示撮り下ろし】MF文庫J「夏の学園祭2023」の描き下ろしイラストを立体化 4/15",
+   "date": "2026-11-08T08:00:00.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tZXFMdFVSWDRmblM2QUhjMWpZdC0yT3JnTzVYTHNhV0RJdkh5Zmx1aWhEOHBEZHFoc1czcDJ4eWdPbUZuREF5THlkY1EzRlRiZ0ZGT0NSMnNQcE0xQnJNTUxScFQyTFpzUGtIQ01RSXpLcVJfdlJmTElYb18?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -2344,6 +2380,18 @@
    "source": "玩具人 TOY PEOPLE",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JM0dfRmxwcEVHYkRTa1ZpSS1UWndGcFJnZ255Nk4wZ0dWY0RiZnZWR2JrTmhUeWV6YU8yVGNpM1dHVXY3S09YTnV3cHdDcE0?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "077a86449242118f",
+   "title": "Weekly Figure Roundup: 28 Jun, 2026 to 04 Jul, 2026",
+   "date": "2026-07-04T07:00:00.000Z",
+   "summary": "",
+   "source": "Tokyo Otaku Mode",
+   "via": "Google News: merch (EN)",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYTZQLXB1QnRFdTd3WElZVDRSTG9xWUQ3Ylc3QUhZOHVUVkpveklydjBnNFc3bEJNaGJZOFhOa0lzT09EYkVmZWw4bUVDNDY0T1g3RTZKTlNDXzV2RV9FaG16Ym9jVl95cFZVY3lZR0Y3bW9QcUFyZ2ZIS284N0JEd1dPZGd5UTVqYmJDU2lOMWNXQkZhNzlaZkNtS2lUc3lOLXc?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -3595,54 +3643,6 @@
    "image": null,
    "price": null,
    "kind": "merch"
-  },
-  {
-   "id": "405f5604bb77f659",
-   "title": "ノーゲーム・ノーライフ ライトノベル展2025 白の描き下ろしグッズ 発売!",
-   "date": "2025-12-31T08:00:00.000Z",
-   "summary": "",
-   "source": "コラボカフェ",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaS1sUXZpcDAwUEVXS0lNUVFTQ0N0Y3JlVVVUR0ZqQ0Nyd095YTVQUU5pM1FNanpqNUJDeDNYMnFwdmdaUE9nQUxGM09DLW9TUmtuNS1fOG5BaWRGUkUwTnFkZ2hJSlJGMEt0ZFVodmVXM3kzOEVIZUE3MkpNX2dJRE5udTQzc0RCOEVGWVZrWXRRMl9KeWdlNFhtWQ?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "cbf35000464bf1ee",
-   "title": "Answerman - Addressing the Amazon AI Dubs Controversy",
-   "date": "2025-12-22T08:00:00.000Z",
-   "summary": "",
-   "source": "Anime News Network",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KMzctRUNGV3JpTC1mY1hDcGdqcjJEeDFkYzBYb2RtMzBjWXZVaWZjQkQyb3dUdUJhNjFBZmNRRWEtMnF5QUZhclN6Z05GYkk0aFVMLWlvczlub1FpR2FCZ0sxWW8wY3FCcjJnZ3NR?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "45122021efe3bf27",
-   "title": "This Week in Anime - The Great Amazon Dub Flub",
-   "date": "2025-12-09T08:00:00.000Z",
-   "summary": "",
-   "source": "Anime News Network",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0wR2dfV2xBSlZGOTR1S0NSNFFmcnF3cjhneUtpTl94M1I4Vmc3NmItckkzVjRqZlNYanY1Zm9nWmlYcWFUU1ZOWjBTc0s3MlAtZFdDYndiWjVzeEI1SGpXRGNRZFdpaFdFTVJrRkt1VTMzTWVrdWZLM3NR?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "8e5e5f335afca791",
-   "title": "Amazon Deletes New No Game No Life Anime Release From Prime Video Streaming After Intense Backlash",
-   "date": "2025-12-07T20:09:26.000Z",
-   "summary": "",
-   "source": "IMDb",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NM2kzcnNxYzJ2Q182VkNVVkxybVkzeXROcVl3RS1ucC12ajhkQXE4YV9pTTFRV3ZCTW1OdHVpZHBLOFJoYzdMdlNaQi1FUQ?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
   }
  ]
 }
