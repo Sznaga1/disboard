@@ -1,33 +1,33 @@
 {
- "generatedAt": "2026-12-19T14:19:12.072Z",
+ "generatedAt": "2026-12-19T19:53:07.069Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 66
+   "added": 65
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 11
+   "added": 12
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 70,
-   "added": 54
+   "count": 67,
+   "added": 50
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 28
+   "added": 29
   },
   {
    "id": "ann",
@@ -415,6 +415,18 @@
    "image": null,
    "price": null,
    "kind": "news"
+  },
+  {
+   "id": "70c180a1e8652336",
+   "title": "『ノーゲーム・ノーライフ』オンラインくじ、12月3日販売開始",
+   "date": "2026-12-09T09:03:36.000Z",
+   "summary": "",
+   "source": "Dellows News",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9EYndnbjU0V0tKbk50WXhQdFdINTZvLTN1QlU4ZFpVV1FRa3dCR3U1Q2VybkdaWVcxRy1tWmlwTmRSNkJ4OEhr?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
   },
   {
    "id": "7aba2adbd2ee074c",
@@ -1156,6 +1168,18 @@
    "source": "ライブドアニュース",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tZXFMdFVSWDRmblM2QUhjMWpZdC0yT3JnTzVYTHNhV0RJdkh5Zmx1aWhEOHBEZHFoc1czcDJ4eWdPbUZuREF5THlkY1EzRlRiZ0ZGT0NSMnNQcE0xQnJNTUxScFQyTFpzUGtIQ01RSXpLcVJfdlJmTElYb18?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "90c9984a14aabd40",
+   "title": "【画像】カラフルな髪をなびかせ、宙を舞う！「ノーゲーム・ノーライフ ジブリール バニーVer.」【あみあみ展示撮り下ろし】MF文庫J「夏の学園祭2023」の描き下ろしイラストを立体化 11/15",
+   "date": "2026-11-08T08:00:00.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56akFQeWJfWjhqX29DVUlrakoyTWlZNHJoMnJJcGlzdGlxc0c2UnI3UUFkQldRNkZCR2FScExwam51cGpacVBBMlktZHh1NjlZMS11MERSb2h6S2JKcGh3Z1ZTRldNY1ZRTm5GVFQ1aWN1cE1wOFd1M19YXzk?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -1917,6 +1941,18 @@
    "kind": "merch"
   },
   {
+   "id": "6e900288bc14d05f",
+   "title": "『ノーゲーム・ノーライフ』水着ドレスを纏う白の10周年イラストがフィギュアに。可愛らしくて華やかな造形＆彩色や約29cmのTALLサイズも魅力",
+   "date": "2026-10-02T07:00:00.000Z",
+   "summary": "",
+   "source": "電撃オンライン",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKbmowd0oyZXJCX0NSb0RRNUx2cHkyNnhoQndLbUVVdmRJRGdNOU41eEpnVTlOZGhZS0FYNnUzaFBIT1ZfMWlfcG9UUDctRy1pSjhyWmpuTkdUdw?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
    "id": "80618ed5ef24fc28",
    "title": "『ノーゲーム・ノーライフ』白が“水着ドレス”姿でフィギュア化！1.2万円で華奢なシルエットや長い髪を再現",
    "date": "2026-10-01T07:00:00.000Z",
@@ -2440,6 +2476,18 @@
    "source": "オタク総研",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kY2I4RlRWMGtiVkp5aVBpby1VSzlSb3BCN2F6WUlFRzRwZEVqUW9qSHBpelJHd2NDcjBqSXNIZEhUMFBQY3FzTEVCNA?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "f79ea6fac6043f60",
+   "title": "『ノーゲーム・ノーライフ』より、原作11巻に登場する「ブラックしろ」がフィギュアで登場。あみあみにて予約受付中。",
+   "date": "2026-06-29T07:00:00.000Z",
+   "summary": "",
+   "source": "PR TIMES",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HUDVoUXhMN3oxQWpvRUV0RTdEelp0Q1dhV0JsY0xITTZLTDl4cHBZNjZiLXhLRXhKMWhkbXhDcUFnUmlfNzlEQTI1ZmtIeFl2cUJidWllRHVLNzlHX2xSU00zZElLSXgyZVJZ?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -3595,54 +3643,6 @@
    "image": null,
    "price": null,
    "kind": "news"
-  },
-  {
-   "id": "90e08edd03c9db2b",
-   "title": "ノーゲーム・ノーライフ 着物姿のスリーブなどサプライグッズ 4月発売!",
-   "date": "2026-01-13T08:00:00.000Z",
-   "summary": "",
-   "source": "コラボカフェ",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNODAtMGlqNUpWejZZTDEtRHl2M3lvc3AyaU5tVjB6b3RVak40RDhkMG5IaDhFQmM5Q2IxZXBzaTYxQk5hVGltVldJOWpHcnlxV3d6T29uVlprWXkwcEMycUQweHhBR3prMWFiWHg5QXhTUjRNRjE3Y2p5eEJWZFAxV1VTS19aSVFuWlROTGhiZlhUNjdOTlBLTEpvejd4NWxHWjhNR29yZHRHZ9IBsgFBVV95cUxOeWpkR1F4bjR6ZF94ZWtPemdJU2NTeFV4cWsydHFYUDE2V2dhSWVYSU5WUjdtLXFMVmxnMlpxVmo2eEVDcnVPcExYeGtJc25neWJvd1JXM0k0NVVWeWlLbm1lVDdsY1FLYzhyVFNfM0FuMjNkWmVlVS12S0RZV0JHdEdHUVFTVnZ0Mng1RzVrdjduWmRuUTA0cjRocjZqQnhiZkkxMDFBang3QzNmYkpyTlFn?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "e0d3481c86e2718a",
-   "title": "ノーゲーム・ノーライフ 着物姿のスリーブなどサプライグッズ 4月発売!｜予約は2月15日まで",
-   "date": "2026-01-13T08:00:00.000Z",
-   "summary": "",
-   "source": "コラボカフェ",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNODAtMGlqNUpWejZZTDEtRHl2M3lvc3AyaU5tVjB6b3RVak40RDhkMG5IaDhFQmM5Q2IxZXBzaTYxQk5hVGltVldJOWpHcnlxV3d6T29uVlprWXkwcEMycUQweHhBR3prMWFiWHg5QXhTUjRNRjE3Y2p5eEJWZFAxV1VTS19aSVFuWlROTGhiZlhUNjdOTlBLTEpvejd4NWxHWjhNR29yZHRHZw?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "6c11dcea0ec17bda",
-   "title": "ノーゲーム・ノーライフ #1〜12【無料ビデオ2週間】",
-   "date": "2026-01-03T08:00:00.000Z",
-   "summary": "",
-   "source": "ABEMA",
-   "via": "Google News (JP)",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWMEM4bTBkYmNsR3ItWnp3RC1FZEo0UEFLWkhfNHRBMFNtU3MzOGpYZ1J0Y3hONU12SjY4c01XZFcwYno1ZVNnSFByWnBxaGNTa1RXbTJTTzVaOHV3NjQtYVc2MWJTR1hsdkxBNjZwWl8?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "4b6450ccc40cef6c",
-   "title": "ノーゲーム・ノーライフ ライトノベル展2025 白の描き下ろしグッズ 発売!",
-   "date": "2025-12-31T08:00:00.000Z",
-   "summary": "",
-   "source": "コラボカフェ",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaS1sUXZpcDAwUEVXS0lNUVFTQ0N0Y3JlVVVUR0ZqQ0Nyd095YTVQUU5pM1FNanpqNUJDeDNYMnFwdmdaUE9nQUxGM09DLW9TUmtuNS1fOG5BaWRGUkUwTnFkZ2hJSlJGMEt0ZFVodmVXM3kzOEVIZUE3MkpNX2dJRE5udTQzc0RCOEVGWVZrWXRRMl9KeWdlNFhtWdIBowFBVV95cUxOY2x1RTlMZnpUSnZNZ3RKdXMwODZPeV9ZbkVVS20tQm1VNG0yNi1zRS05a1AxU1BzZ2RFS3BOMGJVbE53SVZoSWdRMlo3VWl0djFnemNBeGY3Sm9vVjlqelRkSmptNjRndTNtYldjbzk5QTFDaEphd2VaV0tweVhyX0Q0Z2w0blhZTy1CUjJCdVRBT1BMajE2ZGNXMEF5bGNhYUNB?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
   }
  ]
 }
