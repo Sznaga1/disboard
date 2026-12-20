@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T14:39:47.297Z",
+ "generatedAt": "2026-12-20T20:09:53.694Z",
  "sources": [
   {
    "id": "gnews-en",
@@ -13,21 +13,21 @@
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 11
+   "added": 2
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
    "count": 66,
-   "added": 51
+   "added": 52
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 29
+   "added": 21
   },
   {
    "id": "ann",
@@ -44,6 +44,18 @@
   }
  ],
  "items": [
+  {
+   "id": "3861d9346cd40197",
+   "title": "DMM GAMES 【かんぱに☆ガールズ】『ノーゲーム・ノーライフ ゼロ』コラボイベント開催中！【緊急生放送】11月29日（水）21:00よりかんぱに☆ガールズ公式生放送を実施！",
+   "date": "2026-12-19T03:46:58.000Z",
+   "summary": "",
+   "source": "PR TIMES",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lZFZsRlpjRUR6VHdoaUgtdzdNNkF1VGIyZkpVbmxNdUNaak91WHA2YmtxSFpUSEprekRncUp2bERlTFRtTGoxX1lTMTA2dEhVZ3BDdXZvdTlnS21PWVJ5RzB2S2xYTkl6VFVj?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
   {
    "id": "06601c204ccdc830",
    "title": "ノーゲーム・ノーライフ ゼロのグッズ4種、AMNIBUSで受注開始",
@@ -938,7 +950,7 @@
    "date": "2026-11-24T08:00:00.000Z",
    "summary": "",
    "source": "イザ！",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wZXdCSXVZNHdwMmZoR0lrNGdta1MyaHNNUlp5N0RtQjdSaHZyY3h6bE9yemhFNHd5eFBzY1UtUWRHbnp6aGxaem4zampObkNVdUIydjR0aFV5clB5ck5yWUoya0FoOC1VR0ZmU3RIdFkwU2tPVGZFbjl3?oc=5",
    "image": null,
    "price": null,
@@ -3628,18 +3640,6 @@
    "source": "Anime Corner",
    "via": "Google News (EN)",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQWNxemxHYko0V01haEpnS2VHaWZmMDNKWHIzTTFMdTBuRzVxTFN0MjNPeFlyVk04WjBlYWtPQXFhS1VpTmhnOWFnZDI1RTRuQnVObDhOcHJVcnlmdm5XalIyRXFNLWZQdXQ5ZVBQNDNhZzkxOFQ2UlM0cnJiN0pLVVNJOGdhMGRMN01vSUFTOWhFb25RaHVpTUFDYkpyX05qUUpXYzA0QjQ?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "40d94d4786be1a0b",
-   "title": "Prime Video VP: 'We Want to Become Preferred Destination for Anime Content Globally'",
-   "date": "2026-02-19T08:00:00.000Z",
-   "summary": "",
-   "source": "Anime News Network",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZm5WZFBUMVB2NXBiTm5fblI5NGhxa1dheFJUdzl1NlJvV0FfUzlJZnlGZWpncVhsbjcwRXFnSGZUYWZrWURjang4VmhvcHB6aUdCSHFhMkQ0amx5My16amh5b3FNdE1scnlEQUZFZkhQSFFRTk9zV1BlT05VMEpUNm16VzJ0azRpUVlpTXVEQXNPR004VkNXaW9xZ1BwaG5rWUpkVU5TdDdFbGQ0Q21JVFNOZ3hDYkdKQUZ2aG1iN0NkWEZORTdMUUhyMlMwVm1sY183UQ?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
