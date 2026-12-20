@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T05:16:36.915Z",
+ "generatedAt": "2026-12-20T14:39:47.297Z",
  "sources": [
   {
    "id": "gnews-en",
@@ -19,8 +19,8 @@
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 72,
-   "added": 54
+   "count": 66,
+   "added": 51
   },
   {
    "id": "gnews-merch-ja",
@@ -309,6 +309,18 @@
    "kind": "news"
   },
   {
+   "id": "47489cbe64d45c64",
+   "title": "『ノーゲーム・ノーライフ』より、数量限定の「白」デスクセットをはじめ、オールプリントTシャツ、パスケースが登場！コミケ先行販売！【株式会社コスパ】",
+   "date": "2026-12-11T08:00:00.000Z",
+   "summary": "",
+   "source": "Koubo",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6ZmtyaFhqZU9fWjVMUXdvZ2VGaDlKOXNjNW5OcHpNMEt6a3A3S2xQejRqSmtkU3ZWbUpHRHZlSGVkWW9tZXo4S3hlOHFKOEJsOWtzeEM1OVZzSU13TGs5TA?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "590e6c4a7147854f",
    "title": "『ノーゲーム・ノーライフ』より、数量限定の「白」デスクセットをはじめ、オールプリントTシャツ、パスケースが登場！コミケ",
    "date": "2026-12-11T04:51:39.000Z",
@@ -381,6 +393,18 @@
    "kind": "news"
   },
   {
+   "id": "14ec7f87f7de2ee7",
+   "title": "『ノーゲーム・ノーライフ』より、数量限定の「白」デスクセットをはじめ、オールプリントTシャツ、パスケースが登場！コミケ先行販売！【株式会社コスパ】",
+   "date": "2026-12-11T01:00:02.000Z",
+   "summary": "",
+   "source": "PR TIMES",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sMk5IeWJVRHB4MGtXSFlVMUR1UFQzWEx5YU5od2NxWnk4dFFjZng3Q25wVHB4b2t4U0ltMFdFd2ZhVWY5NkhRNmxzUGZBUmxiSjZHbXQxLXdDTWRhYVNVaU1hY0M0TlNieXZV?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "6d25645480c6d5e9",
    "title": "『ノーゲーム・ノーライフ』より、数量限定の「白」デスクセットをはじめ、オールプリントTシャツ、パスケースが登場！コミケ先行販売！【株式会社コスパ】",
    "date": "2026-12-11T01:00:00.000Z",
@@ -388,18 +412,6 @@
    "source": "インサイド",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VSnRhX3J4VTBqUGRqdFNXaG5TMzhuMnJNM3lSNXotZzNuOEFITEZLSlRFQkJTa2VZOUlyUU9xWXJsRmF5WnpraU4tRmU4a3hpVDNYZ3NmZFY4bWxNU056US1rejJQUGtUaTE2am4zdkltQQ?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "47489cbe64d45c64",
-   "title": "『ノーゲーム・ノーライフ』より、数量限定の「白」デスクセットをはじめ、オールプリントTシャツ、パスケースが登場！コミケ先行販売！【株式会社コスパ】",
-   "date": "2026-12-11T01:00:00.000Z",
-   "summary": "",
-   "source": "Koubo",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6ZmtyaFhqZU9fWjVMUXdvZ2VGaDlKOXNjNW5OcHpNMEt6a3A3S2xQejRqSmtkU3ZWbUpHRHZlSGVkWW9tZXo4S3hlOHFKOEJsOWtzeEM1OVZzSU13TGs5TA?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -1125,6 +1137,18 @@
    "kind": "merch"
   },
   {
+   "id": "55bdd1a5cf7c31b6",
+   "title": "『ノーゲーム・ノーライフ ゼロ』の描き下ろし チアver. 等身大タペストリーなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+   "date": "2026-11-09T08:00:00.000Z",
+   "summary": "",
+   "source": "PR TIMES",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1peTJJZ3VjU3ZXUTdnQW1TRHBZRVpnRVlUVWFmWUQzSEVKRGxfTDZiMWNLUFhOcHB1STlWcE9YZTV6Zm5qSW1neG95cWlJSktSM1lfd2taSl9MYjZ5RU53emNNdFhmWlo3TDhr?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
    "id": "e2833dfa54c9d2bc",
    "title": "カラフルな髪をなびかせ、宙を舞う！「ノーゲーム・ノーライフ ジブリール バニーVer.」【あみあみ展示撮り下ろし】",
    "date": "2026-11-08T08:00:00.000Z",
@@ -1627,6 +1651,18 @@
    "image": null,
    "price": null,
    "kind": "merch"
+  },
+  {
+   "id": "31b4d890d738e526",
+   "title": "【画像】全高72cm、全幅110cmの等身大サイズ！「ノーゲーム・ノーライフ」より「白」が1/1スケールスタチューで登場価格は132万円 3/18",
+   "date": "2026-11-06T08:00:00.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14ZUVPTnZUeW1OYnFJLXhYUFBzaF9ZQ3JDamZhdk9CMzdSOHU2MzR5VUpNMFY2Z0hkR0cxRWFZMDRqVmtmUnlOWjc2OElVMmszbm8wWkF2eUFQVC1IN1FuRnpTTDZZN2lXbE90RmhYa0gtRmRidGZfa0VqelM?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
   },
   {
    "id": "f61b81d905b9407b",
@@ -3607,42 +3643,6 @@
    "image": null,
    "price": null,
    "kind": "news"
-  },
-  {
-   "id": "f5326c233bf7dcc2",
-   "title": "Weekly Figure Roundup: 08 Feb, 2026 to 14 Feb, 2026",
-   "date": "2026-02-14T08:00:00.000Z",
-   "summary": "",
-   "source": "Tokyo Otaku Mode",
-   "via": "Google News: merch (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQWt6Q1NjTnpMVF9rekZVV0xxZm4tRmhTeUVHWjNUSnY2RFJsVnFoWmJzc3JYMW83NzlDNVE2YkdtSHU0WVRSWVlOZ3Z3c25PSFBPRUZ1MVI4YnlLaW1laWt6SWVfXzcyZWQwZUl4QlY2Y2hBSnJocE04T0NRc3MyUjhfajV5d3hIc1BRVTJtVFRJV2d2MGY5X2RBQU5weE5zbmc?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "f105cd583250ec20",
-   "title": "「ノゲノラ」セーラー風水着姿の白がフィギュア化！髪のグラデーションを色鮮やかに表現して元イラストの空気感を再現",
-   "date": "2026-02-09T08:00:00.000Z",
-   "summary": "",
-   "source": "アニメ！アニメ！",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlVG9UR0N3cHJjU2FFcXZ6MC1CSU55eGo4aTl5T2hNYnB5XzNFd1lqN1ZjN2ZUTm9QNElpNE9LRkFudVdwbnpnbkRYTHkzTkE4dmJORkdFRXZHMWw1cTM3ag?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "d656647199fd2699",
-   "title": "「ノゲノラ」セーラー風水着姿の白がフィギュア化！髪のグラデーションを色鮮やかに表現して元イラストの空気感を再現 1枚目の写真・画像",
-   "date": "2026-02-09T08:00:00.000Z",
-   "summary": "",
-   "source": "アニメ！アニメ！",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Lc19GdmRkclgzb1NJQmZnLXMtVWZ2ZlQtVU9PQ0xrUkhGN1JVblNsckwyMlRheHhQY2FVQVdiWW1BSFJfVGlKRkNORGNfT2dYaVJvTTlfQ21OQlFpVFdzZjY2cHNzWkdFWk9Eb3U3bw?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
   }
  ]
 }
