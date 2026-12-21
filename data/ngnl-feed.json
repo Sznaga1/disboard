@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T05:53:18.114Z",
+ "generatedAt": "2026-12-21T17:58:44.473Z",
  "sources": [
   {
    "id": "gnews-en",
@@ -13,7 +13,7 @@
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 6
+   "added": 7
   },
   {
    "id": "gnews-merch-en",
@@ -27,7 +27,7 @@
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 25
+   "added": 26
   },
   {
    "id": "ann",
@@ -45,9 +45,21 @@
  ],
  "items": [
   {
+   "id": "fb6794cf3fb2d930",
+   "title": "『ノーゲーム・ノーライフ』の印象的な場面写を使ったメタリック缶バッジなど、新作アイテムの予約受け付け中！",
+   "date": "2026-12-21T08:12:33.000Z",
+   "summary": "",
+   "source": "ニコニコニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UOVZrbHFXU0E3TlhfSm5xODMxY3BtRjI2U1M5ZTNNbmd5UHJVNzM4VzROZnRyTXkxakZvRGFoUTZoZHBUVkFiM2M3a1Q4OVhnNmR5MlhoMWRWX2pxQmU1dDNYX0p1WGZESU12MFJJNHJxQTg?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "3861d9346cd40197",
    "title": "DMM GAMES 【かんぱに☆ガールズ】『ノーゲーム・ノーライフ ゼロ』コラボイベント開催中！【緊急生放送】11月29日（水）21:00よりかんぱに☆ガールズ公式生放送を実施！",
-   "date": "2026-12-19T03:46:58.000Z",
+   "date": "2026-12-19T03:46:59.000Z",
    "summary": "",
    "source": "PR TIMES",
    "via": "Google News (JP)",
@@ -55,18 +67,6 @@
    "image": null,
    "price": null,
    "kind": "news"
-  },
-  {
-   "id": "06601c204ccdc830",
-   "title": "ノーゲーム・ノーライフ ゼロのグッズ4種、AMNIBUSで受注開始",
-   "date": "2026-12-19T03:09:53.000Z",
-   "summary": "",
-   "source": "Dellows News",
-   "via": "Google News (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9JY0FfaTBKc2k1OGNzbVgtNDZmUGw1LUY2bnlKU2J1VUVtamhxRUFWUzZNaGhybHJLNS1sSDM2Z2RsOFpuYnZR?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
   },
   {
    "id": "264278facf8cf22a",
@@ -163,6 +163,18 @@
    "image": null,
    "price": null,
    "kind": "news"
+  },
+  {
+   "id": "06601c204ccdc830",
+   "title": "ノーゲーム・ノーライフ ゼロのグッズ4種、AMNIBUSで受注開始",
+   "date": "2026-12-15T17:44:40.000Z",
+   "summary": "",
+   "source": "Dellows News",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9JY0FfaTBKc2k1OGNzbVgtNDZmUGw1LUY2bnlKU2J1VUVtamhxRUFWUzZNaGhybHJLNS1sSDM2Z2RsOFpuYnZR?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
   },
   {
    "id": "a33075ec7c53c29f",
@@ -592,6 +604,30 @@
    "source": "ライブドアニュース",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1MRnpFelc4dy1FaUlrMjYwNFVMX3VjLXlkaFRTVUZhclhKNVNuMnJES0tzb0x2bVBYUFd5ZmRhenJGVWVzTVdSTUZXdnJQekUxWms1eE1RLWw0alNkZ2NFSHR3bmxaWDZ4dmtXUGJVR3FwaDRNZGM0?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "a3501a1af69a3737",
+   "title": "【画像】『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！ 5/8",
+   "date": "2026-12-09T08:00:00.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oRURSY3dmaVJCOEhQSUdBbktoWEt4VEdmVUdEZ1FUMURycUxzTHJfemtyRVowNUs0WnBBOS1BNGdHczY1RmpGbExhR0p1Wmw5YktuT0otbHh5Z3RZckNLaVd1dS03U212d05vX25Wd1FLUkllRFRF?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "30cb9f5a5eb3f3a4",
+   "title": "【画像】『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！ 7/8",
+   "date": "2026-12-09T08:00:00.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwUFRoeUxOVl9TQkdHNE5LVHl6UDhSU0Myblc2Z1FfU0VldEk4bU8zdms1dDlJdjlhUTlxQ29admd0ZmhSdmtGMmRKaUNkdzVrWWhMYkhPMl9rRlYyc1FCdFR1REllOGQ1V0xLNlVfMEJRUmV0T1lz?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -1046,7 +1082,7 @@
    "date": "2026-11-18T08:00:00.000Z",
    "summary": "",
    "source": "千葉テレビ放送株式会社",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MRGtZRlB3WThMczdPYTVDYV9XVmxpaGRMXzJVekx2NDdJQ3R6b2I5RGpsQm5wajFxWHZjangzcEVyRTl6TXF2YXhtbm0yVU1yTERRYlVrRFh5bXM2ZXgw?oc=5",
    "image": null,
    "price": null,
@@ -1713,6 +1749,54 @@
    "kind": "news"
   },
   {
+   "id": "73b8a360aeb06936",
+   "title": "【画像】全高72cm、全幅110cmの等身大サイズ！「ノーゲーム・ノーライフ」より「白」が1/1スケールスタチューで登場価格は132万円 1/18 - ライブドアニュース",
+   "date": "2026-11-06T08:00:00.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZc0FoT3djQjZjSkxyYnk0Tzg5UmlxQ3JaWnlsRl82T2toYXdNZE1VNkd6ZDQ1X0syWFlWNWRYMW5LT0Qya3BMbVdMeExWYThKMDQ3Z19JT0ZiQzRDNE9QMU1SeVV0WFpxVUlMc2xZZE8wdTVBSkYtNGo3ZmI?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "b32a8c039331a2f9",
+   "title": "【画像】全高72cm、全幅110cmの等身大サイズ！「ノーゲーム・ノーライフ」より「白」が1/1スケールスタチューで登場価格は132万円 8/18",
+   "date": "2026-11-06T08:00:00.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XdVlrWVp5RG9qdUxOSGFGZmVBN3RlSW02SlV5dDFEYk9NRGtwOEVJdEMyLUU2SDgwYndPTVgtM2VQeXVEeEpJTzNhMTJnS2N0WjJVdkZ0bEc4X1c2WHJvUkJSUTc2X1plLUx4b2xfT0YtN0kxdkhSNmplY24?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "34370ed0b686fd9f",
+   "title": "【画像】全高72cm、全幅110cmの等身大サイズ！「ノーゲーム・ノーライフ」より「白」が1/1スケールスタチューで登場価格は132万円 7/18",
+   "date": "2026-11-06T08:00:00.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84UGdLeWxKR1h2X2tsd1RONlpnU3hYXzZud09wbmFISTNyZHVCRkVFYmtmRnlXTkREWnBCYXhjempqZWM1YllSVTJhSjhlTDJPRGtvSFpNWnl2cFV5MlVnX0VrV0hfX3B5WEdlbHhzTVVDU2hrVjc3YzExYjk?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "fc3ed9f58c846a46",
+   "title": "【画像】全高72cm、全幅110cmの等身大サイズ！「ノーゲーム・ノーライフ」より「白」が1/1スケールスタチューで登場価格は132万円 4/18",
+   "date": "2026-11-06T08:00:00.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9iTktQelFIT0I1aENPUjNOcGttSTVadVlfSTVGNmdvYmNfNm11MU5JQzBJWVBWT242R0QwcUZYRkpfYnRLTUgycFc4a3ZRWWJ1QW1WcElWc09fSnlndmVrM1NBRUNjSlAydnRBLU52Tlg4TDNmcC1pdGJuZWY?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "f61b81d905b9407b",
    "title": "全高72cm、全幅110cmの等身大サイズ！「ノーゲーム・ノーライフ」より「白」が1/1スケールスタチューで登場 (HOBBY Watch)",
    "date": "2026-11-06T07:51:00.000Z",
@@ -2233,7 +2317,7 @@
    "title": "プライム1スタジオ：「着せ恋」喜多川海夢の等身大スタチュー 「ノーゲーム・ノーライフ」白も 新商品一挙発表",
    "date": "2026-09-18T07:00:00.000Z",
    "summary": "",
-   "source": "Mantan Web",
+   "source": "MANTAN WEB",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80UEZzWjVDUW4xNmZGT3pCci1hal9tdXR4RlRZRzMxOFVwMUdyTHY0Qm9mY1VaLTg4MWxPUmI3NHltWGgzVDVReF9wcENRTDFjM2FWSFFiaDQ2N2kwVElVY2k4MXFZRXY3VDRV?oc=5",
    "image": null,
@@ -2257,7 +2341,7 @@
    "title": "【写真・画像 2/46枚】プライム1スタジオ：「着せ恋」喜多川海夢の等身大スタチュー 「ノーゲーム・ノーライフ」白も 新商品一挙発表",
    "date": "2026-09-18T07:00:00.000Z",
    "summary": "",
-   "source": "Mantan Web",
+   "source": "MANTAN WEB",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JR2xwaUUwQVRNWUdfVjBxSlE4VHV3bm16RHFWTVdoaWxMODhfaVFfSWhWNGtmdUhsSk1NRUxKN2Nib000ZkNaNEpRWGgzbDdTLU55THBoRWl6cjlIUXg0eHFrQ0VURW94REVNcjhTUm1ndG0tcGt6UzZZX29uQQ?oc=5",
    "image": null,
@@ -3559,90 +3643,6 @@
    "image": null,
    "price": null,
    "kind": "merch"
-  },
-  {
-   "id": "18bf757dd7d60ec8",
-   "title": "No Game No Life The Movie Heroine to be Released as an Articulated Figure 'figma Schwi' Scheduled for December Release!",
-   "date": "2026-03-12T12:22:29.000Z",
-   "summary": "",
-   "source": "玩具人 TOY PEOPLE",
-   "via": "Google News: merch (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUazZvS2c3U3haUlo5NWRjZy05aDVSUHFRa05fYU9pWXZuRjdxSUZfZGpEbnhrMEZfUlVTMGNWWmlhN1o2X2s4Vk80eW44bEk?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "2674001dad17abbf",
-   "title": "10 Classic Isekai That Are Unwatchable Today",
-   "date": "2026-03-12T07:00:00.000Z",
-   "summary": "",
-   "source": "Comic Book Resources",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jTVlSQzNDeDktNll6RUEzbTRSZURmZ1JaWjZBS011Y1R0U3VDTjZyRTZndENoUWVrSVY1SVJtNnZxTUswdzhJVkhkUFE5RkpfR1VHc3ZLV1ZBUWd0RnNmSjg5MGIyYkY0S0E0?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "e39add2a79c9ce81",
-   "title": "Anime Virtual Worlds",
-   "date": "2026-03-11T07:00:00.000Z",
-   "summary": "",
-   "source": "Tokyo Otaku Mode",
-   "via": "Google News: merch (EN)",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BUENZazNGN3pMcWE0YlhTU0NrTy1fem05eFFpTEhjT19STnBYeFAyUU1VSWJOS2ctOHRQUFlnZ0ZPMFFQZ29MRVFsVmVjZzhOd3JZN1FmTERua1V2T2phYzdpLWl5NTVfaU5TcmZxTmFTZFhlc21iYXpmajI?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "3d0315e51e16d35c",
-   "title": "グッドスマイルカンパニー 『その着せ替え人形は恋をする』黒江雫 cosplay by Marin 1/6スケールフィギュアが、妖艶なオリジナルポーズで登場！",
-   "date": "2026-03-10T23:24:25.000Z",
-   "summary": "",
-   "source": "玩具人 TOY PEOPLE",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IcjlKNjdzR1dFNVRtRlpuTXlEc1FiUkh5Z1hNTUl3UHhQVEt5U3drMmQ4WFRnTHZwUmt1ZTRrNGZaQ2JnNGpCUTFPSzBJd2c?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "530f55978525f1fa",
-   "title": "GSC \"Lycoris Recoil Chisato Nishikigi Key Visual Ver.\" 1/6 Scale Figure: An Energetic Smile and V-Sign Gesture!",
-   "date": "2026-03-10T07:00:00.000Z",
-   "summary": "",
-   "source": "玩具人 TOY PEOPLE",
-   "via": "Google News: merch (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TZlRKTGVjczhDYkxfOUkxcDV4d1RHb0RsOG04MnRQdnFWb050cFpuWFBHcDY3VVAzUXVwZU4xaFcwSWRsa2dZVU1QQlNoZ0Jh?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "fb60589e69e42bec",
-   "title": "グッドスマイルカンパニー『リコリス・リコイル 井ノ上たきな キービジュアルVer.』1/6スケールフィギュア 落ち着いた冷静な特質を完璧に表現",
-   "date": "2026-03-10T07:00:00.000Z",
-   "summary": "",
-   "source": "玩具人 TOY PEOPLE",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGaTZwZV9CUDNLLXlpUi1IVHc5MGFIVmU4UUZHOWNMQVMwMzY3bmVpYVc1M213VDBIZ0cteXViSHBGZGk1d1d0VFhnSzBoWDF1?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "7ee15d9af5086458",
-   "title": "「数年ぶりの続編」続く平成アニメ 2026年に”進捗”あり←進展に期待する作品は？",
-   "date": "2026-03-05T08:00:00.000Z",
-   "summary": "",
-   "source": "ｄメニューニュース",
-   "via": "Google News (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV0dNYWRvVHFHX21qeXprMXBpZl9sdXZvb0ctMDFUR1pmd2k3c2M1V1FSdjdSVThiX25yVnhtSFR1MzFkb29zLUwxNDU0Ri00R0tYYndfUmZtRW1ZR3JUZWU3OUx4Q2k0c3Z0NDByMWZBY29xSjRzaU1HcTIxSDBRZ3JnamJ0Q28w0gGEAUFVX3lxTFBDQVA3T1lCV1hJRVB3UVhRMkV0WU91Z0Y4S2dRVDctVWdQc3JqWEpBLVRUbjNoVmEwbDVfVjlYYlFsMkp4al9FajFqVzg4dmczUFhFLUlhNVlQbThrdEs5ZXNxSnlLYnl3ci02RUtfRlJKV3BLRUtTTWQ1SGV3endpZlNWUQ?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
   }
  ]
 }
