@@ -1,33 +1,33 @@
 {
- "generatedAt": "2026-12-21T17:58:44.473Z",
+ "generatedAt": "2026-12-22T02:12:42.368Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 67
+   "added": 70
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 7
+   "added": 6
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 64,
-   "added": 50
+   "count": 61,
+   "added": 47
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 26
+   "added": 27
   },
   {
    "id": "ann",
@@ -170,11 +170,35 @@
    "date": "2026-12-15T17:44:40.000Z",
    "summary": "",
    "source": "Dellows News",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9JY0FfaTBKc2k1OGNzbVgtNDZmUGw1LUY2bnlKU2J1VUVtamhxRUFWUzZNaGhybHJLNS1sSDM2Z2RsOFpuYnZR?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
+  },
+  {
+   "id": "792e6dfc149340c6",
+   "title": "『ノーゲーム・ノーライフ ゼロ』のトレーディング場面写グリッター缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+   "date": "2026-12-15T06:00:30.000Z",
+   "summary": "",
+   "source": "ニコニコニュース",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CRzdyQmRYcW5FandndThnMWc5OWVQbHdyQkNwUjNUUmYwVEptTUZ6NUFzYjhCYVRrXzB4dEVxX0pLeGhyT242MnBhZ25RQV8weGozcg?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "e722bc49e7fc32c1",
+   "title": "『ノーゲーム・ノーライフ』のトレーディング 『 』",
+   "date": "2026-12-15T05:51:19.000Z",
+   "summary": "",
+   "source": "ニコニコニュース",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsLS1VVTVhWWRFakxZVHBYTHljQ2xCYUdia1dzdGs3RFJzelBFeHdkek9WbjVZYThVdWVxUi1ZY0c4VGtHZl9BWDdXc1N3VHpaVlZIdQ?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
   },
   {
    "id": "a33075ec7c53c29f",
@@ -230,8 +254,20 @@
    "date": "2026-12-15T01:00:51.000Z",
    "summary": "",
    "source": "Dellows News",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1SZnVLeU5CUHI3TVdhV0NtdUZWWXUtZjM3eDhuOWJvdFB0VEdlOHZJUVlIemdhdzNOYnVZYTFiWEI4dXdtWG1v?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "c302a83086dc8cd8",
+   "title": "『ノーゲーム・ノーライフ』のトレーディング 『 』 場面写メタリック缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+   "date": "2026-12-15T01:00:51.000Z",
+   "summary": "",
+   "source": "PR TIMES",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QR2NHM2xGbWZvMFd4aHBYTUlRMUdjd2J4SnRHNzFMbkRmX052QXZQSHN5YjVjSnpSd0VqZ1l5ZU5YTFZHUnRPc2JWNFpXcmd3My1acTVrRDVGcklFSEtQendPYWJTd3g1UVJj?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -628,6 +664,18 @@
    "source": "ライブドアニュース",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwUFRoeUxOVl9TQkdHNE5LVHl6UDhSU0Myblc2Z1FfU0VldEk4bU8zdms1dDlJdjlhUTlxQ29admd0ZmhSdmtGMmRKaUNkdzVrWWhMYkhPMl9rRlYyc1FCdFR1REllOGQ1V0xLNlVfMEJRUmV0T1lz?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "f4d7a3ffaa08f57c",
+   "title": "【画像】『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！ 4/8",
+   "date": "2026-12-09T08:00:00.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13OFpUbGtjRTNvSDM2M1RHWVM1U3ZaOHVtOURXeXZnTXFWZDJZbzNYTnNsUnZ4SGxwcDJwZ2ZscUlkVTBYckNrYWlBR3A2LWJFS1lwbF8xZFB1VnhjWEl5bTJzWHVPQUxSbWZQZGlkalFyaEZDN2VZ?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -1082,7 +1130,7 @@
    "date": "2026-11-18T08:00:00.000Z",
    "summary": "",
    "source": "千葉テレビ放送株式会社",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MRGtZRlB3WThMczdPYTVDYV9XVmxpaGRMXzJVekx2NDdJQ3R6b2I5RGpsQm5wajFxWHZjangzcEVyRTl6TXF2YXhtbm0yVU1yTERRYlVrRFh5bXM2ZXgw?oc=5",
    "image": null,
    "price": null,
@@ -1118,7 +1166,7 @@
    "date": "2026-11-17T08:00:00.000Z",
    "summary": "",
    "source": "au Webポータル",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ka3hRenVUNlRudUU5d01UanZYZzNrcU1xanlvM2xEd2otRUt6ZTFVN3BJeXJHZzJDa1pEeTQwVlI5a2Q5RWEtYnBaY0JySlhVbURCMGJYRGVmQzlWQmVDaXVKUkQ4eUhoZWx0ZEF3?oc=5",
    "image": null,
    "price": null,
@@ -1792,6 +1840,30 @@
    "source": "ライブドアニュース",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9iTktQelFIT0I1aENPUjNOcGttSTVadVlfSTVGNmdvYmNfNm11MU5JQzBJWVBWT242R0QwcUZYRkpfYnRLTUgycFc4a3ZRWWJ1QW1WcElWc09fSnlndmVrM1NBRUNjSlAydnRBLU52Tlg4TDNmcC1pdGJuZWY?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "95736601afe5d871",
+   "title": "『ノーゲーム・ノーライフ』から、「白」の1/1スケールフィギュアが登場",
+   "date": "2026-11-06T08:00:00.000Z",
+   "summary": "",
+   "source": "PR TIMES",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sQ2NzaTNzcUQyUFF1MG8xV3F2a3BHMlJhdVIxM1RsRnZvT3V4Y3BkaUdhaW1mTHgxTl8yVzJpcEhlZ1pOUE1CZlpMMmZtTkg4M3Vyb3U0Ujd0TXh6M2xPYkdNX1VWUmV2M2x3?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "2b6138a0e7491b8d",
+   "title": "【画像】全高72cm、全幅110cmの等身大サイズ！「ノーゲーム・ノーライフ」より「白」が1/1スケールスタチューで登場価格は132万円 2/18",
+   "date": "2026-11-06T08:00:00.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4wTEFabkpSRDFsc0VwemF4amhqcUtYcWdKY2RzVjVRdnY5X0gtM2hLU2VCTUtOUEdHeHlSOUtpQTJCU082N2JZTDAwYlhvYXN6NHQ4WXFCZ3YxME1hWG10NmM4MURsengtSlF5MUNYVk5Qb2xvQWxrV0JaRHg?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -3571,78 +3643,6 @@
    "image": null,
    "price": null,
    "kind": "news"
-  },
-  {
-   "id": "d2f2f018ed61de9d",
-   "title": "ノゲノラ 白の和装＆チャイナドレスver.描き下ろしグッズ 6月発売",
-   "date": "2026-03-25T07:00:00.000Z",
-   "summary": "",
-   "source": "コラボカフェ",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQl9mMUY5STdWeDJ3UzBGOWVNQmNKTzczX19EVnpWeGNjREowTkt0bGFzem9aM0h6cWJINTB2ZkRfM2dKZFhQZjVtcUdGRXFNeFRIR0tiTnQxSGZYb1lQR1BJVTRJc2hBZXdCc1NySTlpZTlyTVM1YjQzUHRKMkt6Snc3ci1QcV9heE5rWm1ZWEh6WFZVZXpYOTR1aDlkMHB5RzFTRFJldUNGQ2daV0VzZ1dLc3U?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "59aeb98ea09eb8f0",
-   "title": "『ノーゲーム・ノーライフ』の描き下ろし 白 A4キャラファイングラフ、描き下ろし 白 等身大タペストリーなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
-   "date": "2026-03-23T07:00:00.000Z",
-   "summary": "",
-   "source": "PR TIMES",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sMDdSR0F1YWdVVVBsZG9jMVJqLXZYdlNtRHl4a2FLLUlyT0tjOUVsMkxLM2dSLVZKYUNzY1V3QkdsSHVrM3FmeHVXVV82WWlxNF9NUm8wd0ptMEtJNUpuMU01OVBjU2dacVE?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "235f1ff752709429",
-   "title": "『ノーゲーム・ノーライフ』の描き下ろし 白 A4キャラファイングラフ、描き下ろし 白 等身大タペストリーなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて | 株式会社arma biancaのプレスリリース",
-   "date": "2026-03-23T07:00:00.000Z",
-   "summary": "",
-   "source": "PR TIMES",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VdUtuZlViNzhDV2ljb25sUS1VS1Azc0k1RlNzSzBBN0tIOWZ0WElGYzVWTnFXSFBERnNRYXRCS3VpbUlqaV9ITkJOM0Fyc1BUWFhSSGJtYzlUVUtmZ0RXODY4UWxxVm5zOExV?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "8d7b60c95a9fceda",
-   "title": "No Game, No Life (2014)",
-   "date": "2026-03-16T14:35:29.000Z",
-   "summary": "",
-   "source": "IMDb",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN3dsdUNreGtXRUUza0h5d2R0dDRfSUhGY2djRklUTnc2RDBYM1NZYXNaazVxOF9jVy1ILU5vSWxHRWNxSFdiYXFSdWd6Z1h4U2ZIOHp2d2plRFpySUVkc2M3Y3c4TkVUVUxZcndtZU1OdzRUS0hjcHFQVUVnakprMDhTY2hSazZ5bXc?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "2693d68f2dd58870",
-   "title": "7 Near-Perfect Anime No One Remembers Because They Were Canceled Too Soon",
-   "date": "2026-03-15T07:00:00.000Z",
-   "summary": "",
-   "source": "Comic Book Resources",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNNmRQUmpZTzExUWFPc2gyTWcwQlhNTHd6anpKeWMyS1Y4cjcwY3doanR1UW1mbUl1NlY4cjNHbFA1dEtoSUZoOW9zdjUwUlhjdy11ZXM4Zk5MVUZkMDRZUWR5LUlUOWRhUW5PbWUxSnJzcjdhUklzaHJRZm5keDg?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "da820add6e405e26",
-   "title": "『ノーゲーム・ノーライフ ゼロ』のヒロインが可動フィギュア化！「figma シュヴィ」12月発売予定！",
-   "date": "2026-03-12T19:01:05.000Z",
-   "summary": "",
-   "source": "玩具人 TOY PEOPLE",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nS3o3aXUxc1ZJOVdiZHNZS3FzMkk5aVplVmhNZHZVSHlZTUxPbzVnVWRXSFZpXzJhRkNobG42ZzBaTVdGRFJUVmlSd0tnU28?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
   }
  ]
 }
