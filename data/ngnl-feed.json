@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T11:45:53.501Z",
+ "generatedAt": "2026-12-22T19:27:25.461Z",
  "sources": [
   {
    "id": "gnews-en",
@@ -13,14 +13,14 @@
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 5
+   "added": 6
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 59,
-   "added": 45
+   "count": 58,
+   "added": 44
   },
   {
    "id": "gnews-merch-ja",
@@ -44,6 +44,30 @@
   }
  ],
  "items": [
+  {
+   "id": "59660160d735acdc",
+   "title": "No Game No Life Season 2: Release Date and News (2026)",
+   "date": "2026-12-22T11:24:54.000Z",
+   "summary": "",
+   "source": "FuransuJapon",
+   "via": "Google News (EN)",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52Y21va1BhRWx6TmlPN3pxbE96SDh6RVZLYV93WHlMMzRpQjEyTUxvTWtyc2lGb25hNzg2b2p6MDN3NDJJRDU1LW9rLW1EUWlRM0dRQ3Y0N0VIUUJCMjN2VHNsOA?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "0a6aad4fb60716f5",
+   "title": "レッドアイ (@akaitorinigeta_) on X",
+   "date": "2026-12-21T09:59:43.000Z",
+   "summary": "",
+   "source": "X",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWmRWd3NUWno2NFBhUUJhYU5oQ3J3SmVZVGpuV1pmTXpqbjRJdTBROG5PaVhkdl9Ga2VCWjJiT3JwR3piT3RxeXpMWVVNWndWNzEwd2ZPVFU0SVJHVzZDVGJURWNRVEFzOU5kQnZxQURGWk00bEZ2bnMyZmExVklaRE84R0gtWmFoMWNubWotMFl2QTZYVkM4SC1WejFCdw?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
   {
    "id": "fb6794cf3fb2d930",
    "title": "『ノーゲーム・ノーライフ』の印象的な場面写を使ったメタリック缶バッジなど、新作アイテムの予約受け付け中！",
@@ -182,7 +206,7 @@
    "date": "2026-12-15T06:00:30.000Z",
    "summary": "",
    "source": "ニコニコニュース",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CRzdyQmRYcW5FandndThnMWc5OWVQbHdyQkNwUjNUUmYwVEptTUZ6NUFzYjhCYVRrXzB4dEVxX0pLeGhyT242MnBhZ25RQV8weGozcg?oc=5",
    "image": null,
    "price": null,
@@ -218,7 +242,7 @@
    "date": "2026-12-15T01:04:47.000Z",
    "summary": "",
    "source": "PR TIMES",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wMVBMQkxDSWxHN2hkSWIxWDI4OXd2NnZPbHhKSDNVSVRSY0loU3RyV1NVSWhNTFRuWml1UFpyRXBHRUppT3kwcXV6MDY2a3pQTGxLaTVxVHhYdy1LMWcyN1VGOTdEWW1IelE?oc=5",
    "image": null,
    "price": null,
@@ -230,7 +254,7 @@
    "date": "2026-12-15T01:04:47.000Z",
    "summary": "",
    "source": "PR TIMES",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DVVlQY0MwRjd1YU8wdDBPNGU2ckJTakJtSldhekFNYVNoR1RwOEVMWTFGQmkwcEk2ajFEMng1MWpuNW9MRW0xLUFxdHVxYmdyUlg2aEgxNXdVbm84bzloWkZycVYyZmtiaWhr?oc=5",
    "image": null,
    "price": null,
@@ -705,6 +729,18 @@
    "kind": "merch"
   },
   {
+   "id": "2f1fbcf37504754b",
+   "title": "『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！",
+   "date": "2026-12-09T08:00:00.000Z",
+   "summary": "",
+   "source": "時事ドットコム",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xZWdBWUpUQkl6Vy1zb201ZFZzM3RJUlV2REpodllQMU5UYWdiRkRaVldFV0xnUG1PWmF6TlVZRFhjcFJOeU85MkVtLU9LYmlWTWtpZGVkWmlTVWZRRlZSQ09nTXNyRkRvZkhj?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
    "id": "eefe45e8f6f717e1",
    "title": "『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！",
    "date": "2026-12-09T03:16:18.000Z",
@@ -712,18 +748,6 @@
    "source": "RBB TODAY",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XVS1mc3dGN0RqSjY3aHNtWmdlYVRpck12QkJHVm5Hb29zNm5UUTZ2d3kzdHI0ZU5FanBJamg2V3J2bHVjbDRNb29lVWVScFZNclJGbm1vSkxlaVo4bTRPVjdaQy14dkg3UlJPNnJqcDVCd19TUmxOYw?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "2f1fbcf37504754b",
-   "title": "『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！",
-   "date": "2026-12-09T03:16:00.000Z",
-   "summary": "",
-   "source": "時事ドットコム",
-   "via": "Google News (JP)",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xZWdBWUpUQkl6Vy1zb201ZFZzM3RJUlV2REpodllQMU5UYWdiRkRaVldFV0xnUG1PWmF6TlVZRFhjcFJOeU85MkVtLU9LYmlWTWtpZGVkWmlTVWZRRlZSQ09nTXNyRkRvZkhj?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -3021,18 +3045,6 @@
    "kind": "merch"
   },
   {
-   "id": "ce5c2799deba02fb",
-   "title": "Artist Yuu Kamiya of \"No Game No Life\" Fame Declares: \"I'd Rather Quit Than Draw Pubic Hair!\" After Viral Suggestion to Avoid Bans",
-   "date": "2026-06-09T02:50:47.000Z",
-   "summary": "",
-   "source": "玩具人 TOY PEOPLE",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zRTRNaWgzdG1jcEZSMzU5cmRRMzBpa190QU1fc3hpSzNYLXpEczNzTW9zRFF2bFJQR0pJLWFJc0FWdnJPMFJ3aWZBQ2VRcktB?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
    "id": "f9f2c4d135ded0b2",
    "title": "【スマイルフェス2026】スケールフィギュア編①：『初音ミク』『勝利の女神：NIKKE』『ブルーアーカイブ』など新作アイテムが多数公開！",
    "date": "2026-06-08T07:00:00.000Z",
@@ -3232,6 +3244,18 @@
    "source": "YouTube",
    "via": "Google News (EN)",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rVFFBZkZNZUxDWXg4MG8xcFozWkZfY0FoVkR4eHk3Y3JSTktkV3JFcllFamhkbWRUVE5ZN2x4S1Nsb3dGV25JV0Nkcjd4MGdf?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "c11cfb3b75934a68",
+   "title": "「『ノーゲーム・ノーライフ ゼロ』POP UP SHOP in マルイ」の開催が決定！",
+   "date": "2026-05-14T07:00:00.000Z",
+   "summary": "",
+   "source": "PR TIMES",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZVWtjMzVZcWFVa2VxeTgzelFOQmZhNVhWeGI2V00wQk5nTUlvQl9EQjBUTUVER2RZZnU4SDBtTkstWl9UYUlMSVdPSXg0WG94OHhLOVJVT0ZyX0FMU25qbDRoSGN0RUxEc1RF?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -3619,30 +3643,6 @@
    "image": null,
    "price": null,
    "kind": "news"
-  },
-  {
-   "id": "0d69479e542871ea",
-   "title": "3 Years Later, No Game No Life Finally Gets the Official Update Fans Were Waiting For",
-   "date": "2026-03-31T07:00:00.000Z",
-   "summary": "",
-   "source": "Comic Book Resources",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Ma2FYZ1VzQ0pQWWYzdmJxaVVlNjZsTDZlWjhSd3FTZmlpaloxanNVSzNWM0s5eHcxSWxHVnJrZE5pekpvZWdvMGFfelRFV3AyODlQdFNnU1FrNGFPMTdoTE42QVFvbndFWWViSVJ1dXNqNV9JMWliZlZTeVU?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "a7af23241175374e",
-   "title": "ノゲノラ 踊り子 ストア in TOWER RECORDS 4月10日より開催!",
-   "date": "2026-03-30T07:00:00.000Z",
-   "summary": "",
-   "source": "コラボカフェ",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOHBacHBOMGlOM0luQVNPa0FOTmJqZDhZU3FNUTluWUNJbHFVbldadmpEeG1qdHlsMjZWdTZ1MnIwOENjWTNva3ZYZDhKZ1I2d21LcE9ZeDZuNDIyaS1UVDNKLVQtd0g2VnR4Snpvczdka2hTMGdnS2dKV0llVVJMc19YazUtbDdvZ0RwTU1pZ3NlbVNTcnVv?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
   }
  ]
 }
