@@ -1,26 +1,26 @@
 {
- "generatedAt": "2026-12-22T02:12:42.368Z",
+ "generatedAt": "2026-12-22T11:45:53.501Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 70
+   "added": 72
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 6
+   "added": 5
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 61,
-   "added": 47
+   "count": 59,
+   "added": 45
   },
   {
    "id": "gnews-merch-ja",
@@ -254,7 +254,7 @@
    "date": "2026-12-15T01:00:51.000Z",
    "summary": "",
    "source": "Dellows News",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1SZnVLeU5CUHI3TVdhV0NtdUZWWXUtZjM3eDhuOWJvdFB0VEdlOHZJUVlIemdhdzNOYnVZYTFiWEI4dXdtWG1v?oc=5",
    "image": null,
    "price": null,
@@ -681,6 +681,30 @@
    "kind": "merch"
   },
   {
+   "id": "37483a5083fbaf5a",
+   "title": "【画像】『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！ 6/8",
+   "date": "2026-12-09T08:00:00.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rNFU3eDVjMkhDdWFJVUx4dXFRamNkRFIxOVlMdkg1Y2JEZEFucHhzLS1vNlNNNmJGSnBBUW9NU2hoemZ4ekJCaDI2bzN6ZF9PTzJRWGZlMWZmQl9tZEg5ckNLWEUwSXJXbG1yOGtpa3VKSkl0ZFZv?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "4d683fb27a3d0dc1",
+   "title": "【画像】『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！ 2/8",
+   "date": "2026-12-09T08:00:00.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mekJFOXBadTZzUE1vb042LWtOck0yQVY2Rk1HeUFRMV9mN0tfQnZGb2o1SlBPb1lGVkVnZTN1TFRZZHNKczlXc3F3djZZdGJLMVN2U0RfVlpkTHVTSlNSLXlYY25fNFE4TzY1d182Z0JUOW5WQ0w4?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
    "id": "eefe45e8f6f717e1",
    "title": "『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！",
    "date": "2026-12-09T03:16:18.000Z",
@@ -1072,6 +1096,18 @@
    "source": "イザ！",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wZXdCSXVZNHdwMmZoR0lrNGdta1MyaHNNUlp5N0RtQjdSaHZyY3h6bE9yemhFNHd5eFBzY1UtUWRHbnp6aGxaem4zampObkNVdUIydjR0aFV5clB5ck5yWUoya0FoOC1VR0ZmU3RIdFkwU2tPVGZFbjl3?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "f3a8f8288a87b6b1",
+   "title": "『ノーゲーム・ノーライフ』の描き下ろし 白 F3号キャンバスボード、描き下ろし 白 ミニのぼりの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+   "date": "2026-11-24T08:00:00.000Z",
+   "summary": "",
+   "source": "オリコンニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzendGYkJyWUZZZldfeERCR2UwMXNvbDVuNHp3a3BIM2VMYlRYR0pDSXhFLWN5U29FNWNpRjRxbHFvMFhzSVNnOE1wVmpPc1ZxUEg0c0tfRmdVQQ?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -1864,6 +1900,30 @@
    "source": "ライブドアニュース",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4wTEFabkpSRDFsc0VwemF4amhqcUtYcWdKY2RzVjVRdnY5X0gtM2hLU2VCTUtOUEdHeHlSOUtpQTJCU082N2JZTDAwYlhvYXN6NHQ4WXFCZ3YxME1hWG10NmM4MURsengtSlF5MUNYVk5Qb2xvQWxrV0JaRHg?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "f96ae7d435cb76ad",
+   "title": "【画像】全高72cm、全幅110cmの等身大サイズ！「ノーゲーム・ノーライフ」より「白」が1/1スケールスタチューで登場価格は132万円 5/18",
+   "date": "2026-11-06T08:00:00.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YdlJOZmNKZXhPUGxZWTd0T2xVXzQtSnZQcDR5OGVqdFYwcGJ4R1liMV9rY0VBWWJCNnkzcG9IUExTbzJmaDFCN3BFXzJRb19zbERKRFRMbHZZaElnTEx2NEFzZlRJMkZvQW45ajRPQTdoTmpYWjgzTkJnMms?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "90f3ac4c815e1184",
+   "title": "【画像】全高72cm、全幅110cmの等身大サイズ！「ノーゲーム・ノーライフ」より「白」が1/1スケールスタチューで登場価格は132万円 6/18",
+   "date": "2026-11-06T08:00:00.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZTFpoakc1Z0tuZzdEVmhSRXpUUEVUTk5wS2F6NUI3S2lyNVo0cElGaC1WR2N5VnJxQVlCNjByVUNWNDdFNGF2NHNTOGlEdkVRTzd1a2FLcGZ5Z2JaYzA4NHlTWXFYaXcwd2lfNlVNdGR1MW1JalRES25OTUk?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -3357,6 +3417,18 @@
    "kind": "merch"
   },
   {
+   "id": "383cb875a3b6ea2f",
+   "title": "『ノーゲーム・ノーライフ』の描き下ろし 踊り子ver. トレーディングアクリルカードなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+   "date": "2026-04-23T07:00:00.000Z",
+   "summary": "",
+   "source": "PR TIMES",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHXzZMSjdIeklrZ0xRbVBRS1NTQ2xjOGNDaEdTazBMM0VYUWJMRGE1UktFWGhGUU9vS1VtUkc0ZDA5cF9nTDFUSGNfYll4bjRaLVR0aGdSbXk0TFQ0ZERBOWZ6SktTQ2lhV3Zn?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
    "id": "5439c6e39370db62",
    "title": "ノーゲーム・ノーライフ サイバーメイドの描き下ろしグッズ 発売!",
    "date": "2026-04-21T07:00:00.000Z",
@@ -3571,78 +3643,6 @@
    "image": null,
    "price": null,
    "kind": "merch"
-  },
-  {
-   "id": "01678ee91a1c0c1e",
-   "title": "寺尾香信（DXTEEN）の人生を変えたアニメ「ノーゲーム・ノーライフ」 | 私の人生を変えたアニメ 第7回",
-   "date": "2026-03-27T07:00:00.000Z",
-   "summary": "",
-   "source": "ナタリー",
-   "via": "Google News (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1jMm5aaEh1RWZTOWJ3blF5ZTQ1RlVZVFY3U1h4M0RtaGNuQ2pDZjA2VTI4QVo3Z3UyaHFhOFlXRUNtd1JKdy1lMmpzSEljaEU?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "07bacb9c38165653",
-   "title": "VIVIgnette \"BURN THE WITCH\" Ninny Spangcole 1/6 Scale Figure",
-   "date": "2026-03-27T03:10:23.000Z",
-   "summary": "",
-   "source": "玩具人 TOY PEOPLE",
-   "via": "Google News: merch (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nNVlyVVhlVHdGcy1HenlScFhta3hJajY4R3hsMVIyNWRDbmlJcXhTVDQ1TzZaVThpNGJlaTAyRkRjeUJrcVVYaXBBRDBJbVU?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "28490ef55128d152",
-   "title": "「『ノーゲーム・ノーライフ』 POP UP SHOP in TOWER RECORDS」が開催決定",
-   "date": "2026-03-26T07:00:00.000Z",
-   "summary": "",
-   "source": "タワーレコード オンライン",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9iUWZfSThMTUcyY0d0d0FXOWlWVWFiOEZjcGhGcWhJMzNRMm1JbDhrSGdJaTNxRHRCTUw0bnJHcjRPTk8wTUp1d1M3S25CUFBNZ1M1b2N3V2JmV1oyc2RMTWhQZw?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "7b75e2c4bbe8acc3",
-   "title": "「『ノーゲーム・ノーライフ』 POP UP SHOP in TOWER RECORDS」が開催決定！",
-   "date": "2026-03-26T07:00:00.000Z",
-   "summary": "",
-   "source": "PR TIMES",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nd2RnajJfZEdfcWdhcW4xcXYzOEctVHh3alVrdzhrTFFBMElwOW5MZlBmVEZFOTdMRzBYRnJWUTFHckk4bUhtMWcxd2RZSHA5N0FpY25JQWt1NWpZTC1WdUx2cVB5Z2NhaGc?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "a5ad2e9f5b191191",
-   "title": "「『ノーゲーム・ノーライフ』 POP UP SHOP in TOWER RECORDS」が開催決定！",
-   "date": "2026-03-26T07:00:00.000Z",
-   "summary": "",
-   "source": "PR TIMES",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10NFZQY2RkTWhjZzJiTHA4Vkc4NXIyNi1zbXFjTUlHR3BhM240Uk9zUjhURGZMOW9SSXlyel9UQWhuZEZSdkttSVlNRGw2VkQ2UFFKMHhoYWYyVnRvZ1JuQmJoUGpUWmFjX280?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "b70cb8116ac68fe9",
-   "title": "No Game No Life Is Officially Returning in Spring 2026",
-   "date": "2026-03-25T13:28:11.000Z",
-   "summary": "",
-   "source": "IMDb",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ed3J0VEM3QUxfMHY4MTZwUkY1eDdNT1pRU2JaQm41emhaUU81ZFVJc09RU0JmdTJPUXp2Z1RCaExNZi04STdfS1E0Z2h5RWN6Q2c?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
   }
  ]
 }
