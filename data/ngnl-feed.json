@@ -1,33 +1,33 @@
 {
- "generatedAt": "2026-12-22T19:27:25.461Z",
+ "generatedAt": "2026-12-23T00:33:44.962Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 72
+   "added": 73
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 6
+   "added": 7
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 58,
-   "added": 44
+   "count": 56,
+   "added": 42
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 27
+   "added": 37
   },
   {
    "id": "ann",
@@ -91,6 +91,18 @@
    "image": null,
    "price": null,
    "kind": "news"
+  },
+  {
+   "id": "06601c204ccdc830",
+   "title": "ノーゲーム・ノーライフ ゼロのグッズ4種、AMNIBUSで受注開始",
+   "date": "2026-12-19T03:09:53.000Z",
+   "summary": "",
+   "source": "Dellows News",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9JY0FfaTBKc2k1OGNzbVgtNDZmUGw1LUY2bnlKU2J1VUVtamhxRUFWUzZNaGhybHJLNS1sSDM2Z2RsOFpuYnZR?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
   },
   {
    "id": "264278facf8cf22a",
@@ -189,18 +201,6 @@
    "kind": "news"
   },
   {
-   "id": "06601c204ccdc830",
-   "title": "ノーゲーム・ノーライフ ゼロのグッズ4種、AMNIBUSで受注開始",
-   "date": "2026-12-15T17:44:40.000Z",
-   "summary": "",
-   "source": "Dellows News",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9JY0FfaTBKc2k1OGNzbVgtNDZmUGw1LUY2bnlKU2J1VUVtamhxRUFWUzZNaGhybHJLNS1sSDM2Z2RsOFpuYnZR?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
    "id": "792e6dfc149340c6",
    "title": "『ノーゲーム・ノーライフ ゼロ』のトレーディング場面写グリッター缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
    "date": "2026-12-15T06:00:30.000Z",
@@ -218,7 +218,7 @@
    "date": "2026-12-15T05:51:19.000Z",
    "summary": "",
    "source": "ニコニコニュース",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsLS1VVTVhWWRFakxZVHBYTHljQ2xCYUdia1dzdGs3RFJzelBFeHdkek9WbjVZYThVdWVxUi1ZY0c4VGtHZl9BWDdXc1N3VHpaVlZIdQ?oc=5",
    "image": null,
    "price": null,
@@ -256,6 +256,18 @@
    "source": "PR TIMES",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DVVlQY0MwRjd1YU8wdDBPNGU2ckJTakJtSldhekFNYVNoR1RwOEVMWTFGQmkwcEk2ajFEMng1MWpuNW9MRW0xLUFxdHVxYmdyUlg2aEgxNXdVbm84bzloWkZycVYyZmtiaWhr?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "f6a6e61875512875",
+   "title": "『ノーゲーム・ノーライフ ゼロ』のトレーディング場面写グリッター缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+   "date": "2026-12-15T01:04:47.000Z",
+   "summary": "",
+   "source": "インサイド",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xUXV3MkE2U2phRTJYQUdldGxSelJUNUl5bWRvRk9jdUotLUt2amt5S3Rhb0VMb0tGWS10V3dpTjJiMEJ1MzFSYUF2aTlUZ3lvUF9LR0RHNDVkUWROS0cxSWlrbGtqc3hVSE40Sm8zTU9HZw?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -566,7 +578,7 @@
    "date": "2026-12-09T08:00:00.000Z",
    "summary": "",
    "source": "ニコニコニュース",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAta3NYWEJiSXVVNmtRa21yaHllNVJ1UDJQQ3RVUnc4ZUxkUjlXekN1YU5fTHFzSk5nZTZIZ2ZRa0JYa0pnVGdJc3E3SEYwLVJTM1ZHVE1jQkl6ZHVKb0t5alNoenYtc3NMOUlUMWFNaTloVzNScmc?oc=5",
    "image": null,
    "price": null,
@@ -590,7 +602,7 @@
    "date": "2026-12-09T08:00:00.000Z",
    "summary": "",
    "source": "イザ！",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53S1duTGNpa1BQUkQ0VzRmVmktYl90d2hlcTJwaUh3bjVjckU5WWlyVWhvNlRoLU1Jazd1X3VrUlFkQzhPM1ZHa1ZEODZnaDN4TmltdFlvQkQtc01DZFc4UTVmeV9TMnV4cGR5NFJFZU95QTAwaWwxRWFR?oc=5",
    "image": null,
    "price": null,
@@ -1118,7 +1130,7 @@
    "date": "2026-11-24T08:00:00.000Z",
    "summary": "",
    "source": "イザ！",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wZXdCSXVZNHdwMmZoR0lrNGdta1MyaHNNUlp5N0RtQjdSaHZyY3h6bE9yemhFNHd5eFBzY1UtUWRHbnp6aGxaem4zampObkNVdUIydjR0aFV5clB5ck5yWUoya0FoOC1VR0ZmU3RIdFkwU2tPVGZFbjl3?oc=5",
    "image": null,
    "price": null,
@@ -3254,7 +3266,7 @@
    "date": "2026-05-14T07:00:00.000Z",
    "summary": "",
    "source": "PR TIMES",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZVWtjMzVZcWFVa2VxeTgzelFOQmZhNVhWeGI2V00wQk5nTUlvQl9EQjBUTUVER2RZZnU4SDBtTkstWl9UYUlMSVdPSXg0WG94OHhLOVJVT0ZyX0FMU25qbDRoSGN0RUxEc1RF?oc=5",
    "image": null,
    "price": null,
@@ -3628,18 +3640,6 @@
    "source": "IGN India",
    "via": "Google News (EN)",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcXhyUVFXMm90ZTltOEx4V2hTdk5vOUZTYmxPRUpEcW9rUi14MGlObEhxb2lEektyOTl3bmxseEd5TGhGdGVWX19sRk0xc1NaZjE4ZjlwYzlONWhPR3M0SjBDUFNQSmNRRU1yOHBxNjFqeEhmSnQyTnBsUFJieDF1amt5dWpFQzJSUUhrcXJYYlQ3UU9DUW8xVmhaQkxzY19CZ0FuUWQ1MElCSmstZjFZamt3WlB6VlhKOGZWTmNpUHNDY0EzX3ZEUWN3cW5iWU9KQjJFSjNmamF0UjJYYzUzMQ?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "eb1ac3a61e3e7c10",
-   "title": "3 Years Later, A Wildly Popular Isekai Is Finally Returning",
-   "date": "2026-04-01T07:00:00.000Z",
-   "summary": "",
-   "source": "ScreenRant",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GYXRMVFhtclRCQTV0R2Vqek9XTkRKb3cwNzNBVVNSWlVnZ0xzQ01xZUxiY1B2UlY5NjIxcTF6cHBHYTRSd1YxbU1HSUktQ2FCZDJrTWZDTlR2Z2xwWlpTU3doM20?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
