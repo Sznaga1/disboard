@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-23T11:37:51.684Z",
+ "generatedAt": "2026-12-23T19:07:46.233Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 74
+   "added": 75
   },
   {
    "id": "gnews-ja",
@@ -19,15 +19,15 @@
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 54,
-   "added": 40
+   "count": 51,
+   "added": 37
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 24
+   "added": 23
   },
   {
    "id": "ann",
@@ -650,7 +650,7 @@
    "date": "2026-12-09T08:00:00.000Z",
    "summary": "",
    "source": "ライブドアニュース",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1SRk85WWJLRVBwMkxqLVlkVlhsb2R2UEZjV2xBb2xwN1lzQzBIMTlGRm14a1lTWktxR21XZ1IzUFFDbXprS2VqUWtCUHNBTUpDYnJfREFrYVVJTWtTSXgzYmU3Q1lJRFBaY09wR2lQdW5Ob0U2UTczS1Z6Nkw?oc=5",
    "image": null,
    "price": null,
@@ -2414,7 +2414,7 @@
    "date": "2026-09-28T20:12:39.000Z",
    "summary": "",
    "source": "アニメイトタイムズ",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZclllbGdfazhXREwzeGRJaTFOUElEb3RrQ1VnWnpfTHNLRmdfdUVVaVpLYm1mb2lrZTRYRDBpejJFSDBXZlZCdFp6U3dJZk9OVmpPQU9zN2QxMlRWQ2lzeS15bk5HaFJ0S3cwMXNRVmg?oc=5",
    "image": null,
    "price": null,
