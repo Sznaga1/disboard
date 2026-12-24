@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T00:29:39.827Z",
+ "generatedAt": "2026-12-24T11:40:27.408Z",
  "sources": [
   {
    "id": "gnews-en",
@@ -13,14 +13,14 @@
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 7
+   "added": 11
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 51,
-   "added": 37
+   "count": 50,
+   "added": 36
   },
   {
    "id": "gnews-merch-ja",
@@ -44,6 +44,54 @@
   }
  ],
  "items": [
+  {
+   "id": "f653c890ab100db9",
+   "title": "『ノーゲーム・ノーライフ』から「arma bianca」 × 「アニメイト」の共同ブランド「arti-mate」によるオリジナルアパレル、雑貨のアニメイト限定販売が決定！",
+   "date": "2026-12-24T10:15:38.000Z",
+   "summary": "",
+   "source": "ニコニコニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CUkRQQkpyTVZ3Vm56ZWNoWk92aGxJUzhWeXJNVkt1NGpZQXZXYTZKc0FzdmpLX0pIdGVkUGIwNklEN2VrTVNvUTJFaUQ2SzgzQkxFUFNqYUpkUWpSRlN4VzZzLXRfNnZs?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "71dc66439d71849e",
+   "title": "映画『ノーゲーム・ノーライフ ゼロ』より、トレーディング場面写グリッター缶バッジなど4点の新作アイテムが受注スタート！",
+   "date": "2026-12-24T09:06:26.000Z",
+   "summary": "",
+   "source": "ニコニコニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fZVo1RFAxNlliQ0JhbGE4dHVUSFhmRUtuOXZFMTZOLWRtVzVCSTFDRWkwZWxEck1IX3dTdFVjSEpYVWtHS1I4bHRHSUpHVHdSUUdKQnVqZWZYb09HcW1uSkhRRkpvN2dWalBaT0FJVnpBVEE?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "3899471e2fe83457",
+   "title": "『ノーゲーム・ノーライフ』「arti-mate」｜「白」の私服デートコーデを服や雑貨に",
+   "date": "2026-12-24T03:23:45.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzd2tPM1NaeFhPTWg5XzlsSElodXJ1ekpyMG0ySjlZSVdXMkNoOUNuVDM3UF9Xang4a1g2MjZ2TG1YUmhUNkJFd1lyQTNHNU1LUnBKamhuQnhQdC1FbENN?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "d1756120126565e8",
+   "title": "ノーゲーム・ノーライフのarti-mate商品、2027年5月29日から限定販売",
+   "date": "2026-12-24T03:00:02.000Z",
+   "summary": "",
+   "source": "Dellows News",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE55TEFqMW9LVnVYOXF1UVNsbEd2TWpYWV83Mi1TUWJZQmtJUFR6ZFR6ZGNjTWQtV0JMQ0wzZWlGdF9JVlgwNVZN?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
   {
    "id": "59660160d735acdc",
    "title": "No Game No Life Season 2: Release Date and News (2026)",
@@ -465,6 +513,18 @@
    "kind": "news"
   },
   {
+   "id": "7f8adb2bed6473f7",
+   "title": "『ノーゲーム・ノーライフ』のオンラインくじが絶賛販売中！",
+   "date": "2026-12-11T08:00:00.000Z",
+   "summary": "",
+   "source": "ニコニコニュース",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wbmNuQjhENmcyQ3huVTVXZGl0Y2JhUkliZmZ1M1BvNnBHRXJ0OXZCQm1ia0NxQi0td21mcjhwWGlVYmRBTGdwT0gwSm8xM2FOU2RDOA?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
    "id": "590e6c4a7147854f",
    "title": "『ノーゲーム・ノーライフ』より、数量限定の「白」デスクセットをはじめ、オールプリントTシャツ、パスケースが登場！コミケ",
    "date": "2026-12-11T04:51:39.000Z",
@@ -508,18 +568,6 @@
    "source": "ニコニコニュース",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80YzMtYzRQQW40aC1ISnRJdUtDYWxReXJsS1F5ZFJoclV2Q0xlX0tsNzFxd1BzNlVnMDJZU1hfMVI0dXpRNWZHUndRYlBPUVpfXzJTdktlalBDNXJ5dk44SXFtNjNqNllaSkdxZ1N1LUNhNFU?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "7f8adb2bed6473f7",
-   "title": "『ノーゲーム・ノーライフ』のオンラインくじが絶賛販売中！",
-   "date": "2026-12-11T03:09:31.000Z",
-   "summary": "",
-   "source": "ニコニコニュース",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wbmNuQjhENmcyQ3huVTVXZGl0Y2JhUkliZmZ1M1BvNnBHRXJ0OXZCQm1ia0NxQi0td21mcjhwWGlVYmRBTGdwT0gwSm8xM2FOU2RDOA?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -650,7 +698,7 @@
    "date": "2026-12-09T08:00:00.000Z",
    "summary": "",
    "source": "ライブドアニュース",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1SRk85WWJLRVBwMkxqLVlkVlhsb2R2UEZjV2xBb2xwN1lzQzBIMTlGRm14a1lTWktxR21XZ1IzUFFDbXprS2VqUWtCUHNBTUpDYnJfREFrYVVJTWtTSXgzYmU3Q1lJRFBaY09wR2lQdW5Ob0U2UTczS1Z6Nkw?oc=5",
    "image": null,
    "price": null,
@@ -986,7 +1034,7 @@
    "date": "2026-11-27T08:00:00.000Z",
    "summary": "",
    "source": "アニメ！アニメ！",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DRFhxTnhGVmRCY2taYVdTX0dLdGFRVFNfWWN2WjVmTzdLUzVpMHdzMHdIRXhEcVl4c244dVJ2WUNqblVKVUFXVG9ybkU3cE9QMFZPTWNYWUlabVdmVk01TGV3VFlvYUFJZ1g4ZmNXNjc?oc=5",
    "image": null,
    "price": null,
@@ -3069,6 +3117,18 @@
    "kind": "merch"
   },
   {
+   "id": "ce5c2799deba02fb",
+   "title": "Artist Yuu Kamiya of \"No Game No Life\" Fame Declares: \"I'd Rather Quit Than Draw Pubic Hair!\" After Viral Suggestion to Avoid Bans",
+   "date": "2026-06-09T02:50:47.000Z",
+   "summary": "",
+   "source": "玩具人 TOY PEOPLE",
+   "via": "Google News (EN)",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zRTRNaWgzdG1jcEZSMzU5cmRRMzBpa190QU1fc3hpSzNYLXpEczNzTW9zRFF2bFJQR0pJLWFJc0FWdnJPMFJ3aWZBQ2VRcktB?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "f9f2c4d135ded0b2",
    "title": "【スマイルフェス2026】スケールフィギュア編①：『初音ミク』『勝利の女神：NIKKE』『ブルーアーカイブ』など新作アイテムが多数公開！",
    "date": "2026-06-08T07:00:00.000Z",
@@ -3580,66 +3640,6 @@
    "source": "ニコニコニュース",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MNGlHNmNfalNlMmFQc1JiQXBkQWh0aUN2ZURkQ191WVhTemFrZEh6RnpqVi1zZUlVVk1XS05IeFhiMFdhWTZFZ1M4azVHOVk3NzlSag?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "6cb70c7f41d5d523",
-   "title": "『ノーゲーム・ノーライフ』の腕時計の受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
-   "date": "2026-04-09T07:00:00.000Z",
-   "summary": "",
-   "source": "PR TIMES",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vNlp2TzNXcHB3US1xUWFyMVpWcHluS2I0UnJnQW9DbFFLeDBtNUt5MTNXckprUzZYTVhjV3pVejJHUnljcGtMNTcya0lEQzZUTU10V25IZ2lzMXBnNmNkTUxKOGJHTkZRYUE?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "c67aacfa8686a997",
-   "title": "『ノーゲーム・ノーライフ』の腕時計の受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
-   "date": "2026-04-09T07:00:00.000Z",
-   "summary": "",
-   "source": "インサイド",
-   "via": "Google News (JP)",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5aXzM4d1ZaaWZ0eVNJTThHd3VzSzJNWUZORWRiYVNTN055Z09SMWREaHFDdGZkNk0xbkdZSXNrbXpseTh1S2NBZU55MGJDOXVQMjlzVVQ2SmVfai0zTGc0NWJfSVpsaW9qX09jUERPSW9LQQ?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "ba6d663c710e3db4",
-   "title": "『ノーゲーム・ノーライフ』の腕時計の受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
-   "date": "2026-04-09T07:00:00.000Z",
-   "summary": "",
-   "source": "PR TIMES",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rS1djZm40UEUtN2tKNDhCMjAxWkNfNGtkVThtdTlZMUIzRU1BWUJwT21Wa0oweDhxdXg3VHBIMDFaMDY1cTNycUw4T282Wi02UnlzbUhtYXREa2piZVZDOUJSR1c5VmNYMXE0?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "46cbb2dd8c487317",
-   "title": "Ooh la la♥ MAGI ARTS \"Yu-Gi-Oh! Duel Monsters\" Dark Magician Girl & Kuriboh 1/6 Scale Figure Makes a Cute Debut",
-   "date": "2026-04-03T13:27:25.000Z",
-   "summary": "",
-   "source": "玩具人 TOY PEOPLE",
-   "via": "Google News: merch (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaSlZ5YWZCRGN0YXZWbWxwX1V6MHQza0J0cE5CQzdmd0dCR2kwOWJRTmxOOEJZaW1QdE85Tnd4NWQyYzhCa1RxOEMxb0pCTVU?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "fac890aae3741bd1",
-   "title": "No Game No Life Creator Debunks Season 2 Rumors in Disappointing New Update",
-   "date": "2026-04-01T15:16:19.000Z",
-   "summary": "",
-   "source": "IMDb",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sZ1ZTbi02MnBpbEQ0N2F6WGRIWkEtdmtfWk9aMjl5eVlHd2s5TlVBeXdqSmhSUnpGYVFrNkRUTkxKOFgxUWhqclZ6ZGZsUQ?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
