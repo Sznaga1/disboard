@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T19:07:46.233Z",
+ "generatedAt": "2026-12-24T00:29:39.827Z",
  "sources": [
   {
    "id": "gnews-en",
@@ -27,7 +27,7 @@
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 23
+   "added": 24
   },
   {
    "id": "ann",
@@ -278,7 +278,7 @@
    "date": "2026-12-15T01:04:47.000Z",
    "summary": "",
    "source": "インサイド",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xUXV3MkE2U2phRTJYQUdldGxSelJUNUl5bWRvRk9jdUotLUt2amt5S3Rhb0VMb0tGWS10V3dpTjJiMEJ1MzFSYUF2aTlUZ3lvUF9LR0RHNDVkUWROS0cxSWlrbGtqc3hVSE40Sm8zTU9HZw?oc=5",
    "image": null,
    "price": null,
