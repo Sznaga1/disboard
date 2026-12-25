@@ -1,26 +1,26 @@
 {
- "generatedAt": "2026-12-24T18:55:23.467Z",
+ "generatedAt": "2026-12-25T00:21:12.743Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 76
+   "added": 77
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 12
+   "added": 10
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 50,
-   "added": 36
+   "count": 49,
+   "added": 35
   },
   {
    "id": "gnews-merch-ja",
@@ -88,6 +88,18 @@
    "source": "ライブドアニュース",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzd2tPM1NaeFhPTWg5XzlsSElodXJ1ekpyMG0ySjlZSVdXMkNoOUNuVDM3UF9Xang4a1g2MjZ2TG1YUmhUNkJFd1lyQTNHNU1LUnBKamhuQnhQdC1FbENN?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "d82286b47308ad32",
+   "title": "【画像】『ノーゲーム・ノーライフ』「arti-mate」｜「白」の私服デートコーデを服や雑貨に 1/10",
+   "date": "2026-12-24T03:23:45.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0MlJVR0RQVFVhMjNnN3B1LThFNW5QYjVTN3pMVWpnZHZaMDVTa2V4TVhJUnJZdmdVMnViUUF6Yi0yQTd3RVpNbXR6WjlEQ1R3cFRIUlNwTFJ6cV9XZG9WSzFYR1IyRFpfeXc4eHRGM0ZQeWZnSUpOZWlOQmo?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -1070,7 +1082,7 @@
    "date": "2026-11-27T08:00:00.000Z",
    "summary": "",
    "source": "アニメ！アニメ！",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DRFhxTnhGVmRCY2taYVdTX0dLdGFRVFNfWWN2WjVmTzdLUzVpMHdzMHdIRXhEcVl4c244dVJ2WUNqblVKVUFXVG9ybkU3cE9QMFZPTWNYWUlabVdmVk01TGV3VFlvYUFJZ1g4ZmNXNjc?oc=5",
    "image": null,
    "price": null,
@@ -3374,7 +3386,7 @@
    "date": "2026-05-14T07:00:00.000Z",
    "summary": "",
    "source": "PR TIMES",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZVWtjMzVZcWFVa2VxeTgzelFOQmZhNVhWeGI2V00wQk5nTUlvQl9EQjBUTUVER2RZZnU4SDBtTkstWl9UYUlMSVdPSXg0WG94OHhLOVJVT0ZyX0FMU25qbDRoSGN0RUxEc1RF?oc=5",
    "image": null,
    "price": null,
@@ -3628,18 +3640,6 @@
    "source": "アニメイトタイムズ",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HdWplaTVnM0pQODY1T0dVM0tpSHNRQmtPb1NXZ1RfX0UwN2xBcFR4RUFUMW4yc3FyakRlYkFFbFRrbDVzN1F2cEdZbVlRVk43WnBpRF9pd1l2MlNVZHMtcGJvOHhTb3JiaE1z?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "4feafbffc64f3836",
-   "title": "さぁ、ゲームをはじめよう――。TVアニメ『ノーゲーム・ノーライフ』より香水が登場！",
-   "date": "2026-04-10T07:00:00.000Z",
-   "summary": "",
-   "source": "PR TIMES",
-   "via": "Google News (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBieHZsRkppUGtPUXB1VGlCS1NyYjQ1WmUwSWxxUGRGdFpHaV9wbHpQZTZ5WXZNTHBaSGpnd0RxVUpZWm5sM2d3cG9yY0tJUlJVSk9WVmZxazl5QWd2LWlTS0tKNkZoSGNfSXc?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
