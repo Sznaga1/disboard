@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T11:38:18.258Z",
+ "generatedAt": "2026-12-25T18:49:39.371Z",
  "sources": [
   {
    "id": "gnews-en",
@@ -13,21 +13,21 @@
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 10
+   "added": 11
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 51,
-   "added": 37
+   "count": 53,
+   "added": 38
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 25
+   "added": 23
   },
   {
    "id": "ann",
@@ -3177,18 +3177,6 @@
    "kind": "merch"
   },
   {
-   "id": "ce5c2799deba02fb",
-   "title": "Artist Yuu Kamiya of \"No Game No Life\" Fame Declares: \"I'd Rather Quit Than Draw Pubic Hair!\" After Viral Suggestion to Avoid Bans",
-   "date": "2026-06-09T02:50:47.000Z",
-   "summary": "",
-   "source": "玩具人 TOY PEOPLE",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zRTRNaWgzdG1jcEZSMzU5cmRRMzBpa190QU1fc3hpSzNYLXpEczNzTW9zRFF2bFJQR0pJLWFJc0FWdnJPMFJ3aWZBQ2VRcktB?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
    "id": "f9f2c4d135ded0b2",
    "title": "【スマイルフェス2026】スケールフィギュア編①：『初音ミク』『勝利の女神：NIKKE』『ブルーアーカイブ』など新作アイテムが多数公開！",
    "date": "2026-06-08T07:00:00.000Z",
@@ -3640,6 +3628,18 @@
    "source": "ONE Esports",
    "via": "Google News (EN)",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Xbkh1TlJOdGY0dGoxOG85TkV6dmlfY0szb1pDT3FoNUR3ZlpiZThldUc2LXA5aWNPeVB3ekMwWFZHSDZGdk5TSWRZY29lS2E1cUdRTU1PQ3Y1bVRBbFVIWXVVUUdtY2xQTkVhNnBTdjF2SEk?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "da70b5653a8cfdc3",
+   "title": "Official No Game No Life Fragrance Collection Features Shiro and Jibril Perfumes",
+   "date": "2026-04-10T07:00:00.000Z",
+   "summary": "",
+   "source": "Essential Japan",
+   "via": "Google News (EN)",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVUIza29MQjhfZlRwYWZjdkwycl91OVFaWXhPaDBjZlYyVEpiczlBaUJMRGV5V25UVUtVVkZVQnREWEQxMVdrZmI0MnBXQURDX2l1ZUVEMmZWbV9fa19ibjNwcnpueFh5dXZ0WWJ4U2xib2hjLTI5NUhYQVVkLThTRDFLQkx6dm13M2E3OEhKYnZ5bmZ3bTJCN191d29kQ1lHSmNCNWRpY0NTYUpTTnJaWXBxVWI?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
