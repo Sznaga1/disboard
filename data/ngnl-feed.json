@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T00:21:12.743Z",
+ "generatedAt": "2026-12-25T11:38:18.258Z",
  "sources": [
   {
    "id": "gnews-en",
@@ -19,15 +19,15 @@
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 49,
-   "added": 35
+   "count": 51,
+   "added": 37
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 23
+   "added": 25
   },
   {
    "id": "ann",
@@ -44,6 +44,18 @@
   }
  ],
  "items": [
+  {
+   "id": "79b1637bbe0cd07d",
+   "title": "年末年始はラノベ読もう！ 名作アニメの原作ラノベ第1巻が99円＆最大70%OFF「KADOKAWA",
+   "date": "2026-12-25T02:00:36.000Z",
+   "summary": "",
+   "source": "ニコニコニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05WENkYkdwMWluNFdyUXRPUnRLYi1JVS11MDd0OFQxVENoRDNBdXpHZUZqYktOajRBcUNoNlJWN3BNU2RrZHYzTnpneUN3NFA1ZU9XTDFTOWY5OTh3RUJyRVF0cHdRQnZqeTVpZlVBSDFpS1U?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
   {
    "id": "1a67cb9f82890a11",
    "title": "『ノーゲーム・ノーライフ』から「arma bianca」 × 「アニメイト」の共同ブランド「arti-mate」によるオリジナルアパレル、雑貨のアニメイト限定販売が決定！",
@@ -1693,7 +1705,7 @@
    "title": "ノーゲーム・ノーライフ：白の等身大フィギュア ありのままの天才少女 132万円",
    "date": "2026-11-06T08:00:00.000Z",
    "summary": "",
-   "source": "Mantan Web",
+   "source": "MANTAN WEB",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EQXZpdDhRSkMzQnV0UlByMmRyX1hqLW5aaTA1elhQTTZNOUlfbm5palZHR1hJakYxRXRucWU0SG81Sy1Zcklqc1dFS1ZVc3F0dVZUdkE3TUQycVowd2k3LUE4TEpEdndjWUFB?oc=5",
    "image": null,
@@ -3386,7 +3398,7 @@
    "date": "2026-05-14T07:00:00.000Z",
    "summary": "",
    "source": "PR TIMES",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZVWtjMzVZcWFVa2VxeTgzelFOQmZhNVhWeGI2V00wQk5nTUlvQl9EQjBUTUVER2RZZnU4SDBtTkstWl9UYUlMSVdPSXg0WG94OHhLOVJVT0ZyX0FMU25qbDRoSGN0RUxEc1RF?oc=5",
    "image": null,
    "price": null,
@@ -3628,18 +3640,6 @@
    "source": "ONE Esports",
    "via": "Google News (EN)",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Xbkh1TlJOdGY0dGoxOG85TkV6dmlfY0szb1pDT3FoNUR3ZlpiZThldUc2LXA5aWNPeVB3ekMwWFZHSDZGdk5TSWRZY29lS2E1cUdRTU1PQ3Y1bVRBbFVIWXVVUUdtY2xQTkVhNnBTdjF2SEk?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "cd27847f5cf77a62",
-   "title": "『ノーゲーム・ノーライフ』第3話より先行場面カット到着",
-   "date": "2026-04-14T21:23:21.000Z",
-   "summary": "",
-   "source": "アニメイトタイムズ",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HdWplaTVnM0pQODY1T0dVM0tpSHNRQmtPb1NXZ1RfX0UwN2xBcFR4RUFUMW4yc3FyakRlYkFFbFRrbDVzN1F2cEdZbVlRVk43WnBpRF9pd1l2MlNVZHMtcGJvOHhTb3JiaE1z?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
