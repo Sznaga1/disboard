@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T18:49:39.371Z",
+ "generatedAt": "2026-12-26T00:12:28.057Z",
  "sources": [
   {
    "id": "gnews-en",
@@ -13,7 +13,7 @@
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 11
+   "added": 13
   },
   {
    "id": "gnews-merch-en",
@@ -27,7 +27,7 @@
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 23
+   "added": 24
   },
   {
    "id": "ann",
@@ -44,6 +44,18 @@
   }
  ],
  "items": [
+  {
+   "id": "d8e75ce3352c0ad9",
+   "title": "No Game No Life: Zero",
+   "date": "2026-12-25T16:19:58.000Z",
+   "summary": "",
+   "source": "Box Office Mojo",
+   "via": "Google News (EN)",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZUwxU21HSGEzaTJBa1YwdUJjczcyaGNDSnJEYzk5Ui0zdURRUjd0T0Z3WUR5TmcyOWVTdHNwdXB6WGlKX3UxSGwwUW1iaHFWLVdQYU92Qy1EODRQRE5qUjg3M2ZVMVpUM2xleGV5bndFRTE0Y1gydVVTeDZfOXlQOGp0MkhMSjFqS1llVFBoOWxIcDJfcmJz?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
   {
    "id": "79b1637bbe0cd07d",
    "title": "年末年始はラノベ読もう！ 名作アニメの原作ラノベ第1巻が99円＆最大70%OFF「KADOKAWA",
@@ -873,6 +885,18 @@
    "kind": "merch"
   },
   {
+   "id": "b9c9c8dade399f07",
+   "title": "『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！",
+   "date": "2026-12-09T08:00:00.000Z",
+   "summary": "",
+   "source": "インサイド",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94cXQ2dzNndnBRSlNCazA1VHVzalk1dkFRcEJnVWxraGJuU1ktdnZZaHQ1ZEVkUHNGMkxJbG1jYXhxWTlQWUVOZ0lRWVIyZzFkQS00UllEVEZ2alAzS2VNVnpaQW5LZ09kSHFFLTMtRnJTUQ?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
    "id": "eefe45e8f6f717e1",
    "title": "『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！",
    "date": "2026-12-09T03:16:18.000Z",
@@ -940,18 +964,6 @@
    "source": "アニメ！アニメ！",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oRFFwNkI2QkFZN0JyY1hkWlhvX2EwQnFUOXRCSmI4bC15SUItMHBTeU5EbTNFN1B4U1h2Y0VTVWsycHNicjMwWlhLTjFxblZmZVBFd0tkX2E5aWtmcTE4bmNraFBRZ2VUeUE?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "b9c9c8dade399f07",
-   "title": "『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！",
-   "date": "2026-12-09T01:25:59.000Z",
-   "summary": "",
-   "source": "インサイド",
-   "via": "Google News (JP)",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94cXQ2dzNndnBRSlNCazA1VHVzalk1dkFRcEJnVWxraGJuU1ktdnZZaHQ1ZEVkUHNGMkxJbG1jYXhxWTlQWUVOZ0lRWVIyZzFkQS00UllEVEZ2alAzS2VNVnpaQW5LZ09kSHFFLTMtRnJTUQ?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -2409,6 +2421,18 @@
    "kind": "news"
   },
   {
+   "id": "3aa7ef98eccc9504",
+   "title": "「『ノーゲーム・ノーライフ ゼロ』 POP UP SHOP in AMNIBUS STORE -white-」が開催決定！",
+   "date": "2026-10-09T07:00:00.000Z",
+   "summary": "",
+   "source": "インサイド",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41d1RvRXVhcUhHVlhFSExwbXZhTFZmS2VUN292UldfT2JFT1FZTkhyTndYc0pQWlZHeEI4OUp3OTQ3RzRnVENGaEo3XzJib0ZFZ3lNUU5nenVSTzVKbHcyZm50UTJkWWhVTVJzUUNvaUp4QQ?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "109443669d3c202f",
    "title": "ノゲノラ チア POP UP SHOP in 渋谷モディ 10月30日より開催!",
    "date": "2026-10-07T07:00:00.000Z",
@@ -3266,7 +3290,7 @@
    "date": "2026-05-29T07:00:00.000Z",
    "summary": "",
    "source": "コラボカフェ",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNc3dvb2w1eFVMWk9pLUJfSGFUaHpFM1FaaHVsSlA0M2VhQTJMT29lVkRpRENaUEkwWHdoTTNyRzlWbmpHcTdDNHhjMmRMSXEwczlQUzQzWHQ4RFlhRkRWRnJJcTJsbUlCS24tT3NXM2lLZGpKdTZFUkpJaS1RU0VHSElKa2lVeGNmY21R?oc=5",
    "image": null,
    "price": null,
@@ -3619,30 +3643,6 @@
    "image": null,
    "price": null,
    "kind": "merch"
-  },
-  {
-   "id": "b301d3e1b6435870",
-   "title": "The 5 best anime on Netflix for gamers",
-   "date": "2026-04-16T07:00:00.000Z",
-   "summary": "",
-   "source": "ONE Esports",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Xbkh1TlJOdGY0dGoxOG85TkV6dmlfY0szb1pDT3FoNUR3ZlpiZThldUc2LXA5aWNPeVB3ekMwWFZHSDZGdk5TSWRZY29lS2E1cUdRTU1PQ3Y1bVRBbFVIWXVVUUdtY2xQTkVhNnBTdjF2SEk?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "da70b5653a8cfdc3",
-   "title": "Official No Game No Life Fragrance Collection Features Shiro and Jibril Perfumes",
-   "date": "2026-04-10T07:00:00.000Z",
-   "summary": "",
-   "source": "Essential Japan",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVUIza29MQjhfZlRwYWZjdkwycl91OVFaWXhPaDBjZlYyVEpiczlBaUJMRGV5V25UVUtVVkZVQnREWEQxMVdrZmI0MnBXQURDX2l1ZUVEMmZWbV9fa19ibjNwcnpueFh5dXZ0WWJ4U2xib2hjLTI5NUhYQVVkLThTRDFLQkx6dm13M2E3OEhKYnZ5bmZ3bTJCN191d29kQ1lHSmNCNWRpY0NTYUpTTnJaWXBxVWI?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
   }
  ]
 }
