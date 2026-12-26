@@ -38,6 +38,37 @@ test('rewatch dolicza odcinki i minuty do tego samego anime', async () => {
   assert.equal(Lib.entryMinutes(e), 24 * 24);
 });
 
+test('„Obejrzane” cofnięte na „Planuję” przy nieznanej liczbie odcinków nie liczy się jako obejrzane', async () => {
+  for (const backfill of [false, true]) {
+    const { Lib, fn } = await loadApp();
+    fn('S').settings.backfill = backfill;
+    Lib.add(media(198966, { episodes: null, status: 'NOT_YET_RELEASED' }), 'completed');
+    assert.equal(Lib.finishedCount(Lib.get(198966)), 1);
+    Lib.setStatus(198966, 'planning');
+    const e = Lib.get(198966);
+    assert.equal(e.status, 'planning');
+    assert.equal(Lib.finishedCount(e), 0);
+    assert.ok(!Lib.cur(e).nodate, 'późniejszy start dostanie datę');
+  }
+});
+
+test('komplet odcinków zostaje ukończony po zmianie statusu na „Planuję”', async () => {
+  const { Lib } = await loadApp();
+  Lib.add(media(7, { episodes: 12 }), 'completed');
+  Lib.setStatus(7, 'planning');
+  assert.equal(Lib.finishedCount(Lib.get(7)), 1);
+});
+
+test('wczytanie listy naprawia „Planuję” z ukończoną sesją bez odcinków', async () => {
+  const { fn } = await loadApp();
+  const e = (id, status, progress) => ({ id, status, sessions: [{ n: 0, startedAt: null, finishedAt: null, progress, done: true, nodate: true }], media: media(id, { episodes: null }) });
+  const st = fn('normalizeState')({ entries: { 1: e(1, 'planning', 0), 2: e(2, 'completed', 0), 3: e(3, 'planning', 5) } });
+  assert.equal(st.entries[1].sessions[0].done, false);
+  assert.ok(!st.entries[1].sessions[0].nodate);
+  assert.equal(st.entries[2].sessions[0].done, true);
+  assert.equal(st.entries[3].sessions[0].done, true);
+});
+
 test('ręczna długość odcinka zastępuje tę z AniList', async () => {
   const { Lib } = await loadApp();
   Lib.add(media(3, { episodes: 10, duration: 24 }), 'watching');

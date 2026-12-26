@@ -228,8 +228,13 @@ const Lib = (() => {
       markFinished(e, s, now());
     } else {
       e.status = status;
+      // cofnięte „Obejrzane”: ukończenie zostaje tylko przy komplecie odcinków
+      // (zapowiedzi i trwające serie często nie mają jeszcze znanej liczby odcinków)
+      if ((s.finishedAt || s.done) && !(epTotal(e) && s.progress >= epTotal(e))) {
+        unmarkFinished(s);
+        if (!s.progress) delete s.nodate; // nic nie obejrzane, więc prawdziwy start ma dostać datę
+      }
       if (status === 'watching') markStarted(e, s, now());
-      if ((s.finishedAt || s.done) && epTotal(e) && s.progress < epTotal(e)) unmarkFinished(s);
     }
     touch(e);
   }

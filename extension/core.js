@@ -651,6 +651,14 @@ function normalizeState(s) {
       else delete x.ranges;
     });
     if (!LIST_STATUSES.includes(e.status)) e.status = 'planning';
+    // naprawa starszych zapisów: „Obejrzane” cofnięte na „Planuję” przy nieznanej liczbie
+    // odcinków zostawiało ukończoną sesję bez odcinków i anime dalej wyglądało na obejrzane
+    const last = e.sessions[e.sessions.length - 1];
+    if (e.status === 'planning' && last.done && !last.progress) {
+      last.done = false;
+      last.finishedAt = null;
+      delete last.nodate;
+    }
     if (!Array.isArray(e.tags)) e.tags = [];
     e.notes = e.notes || '';
     e.favorite = !!e.favorite;
@@ -1333,8 +1341,13 @@ const Lib = (() => {
       markFinished(e, s, now());
     } else {
       e.status = status;
+      // cofnięte „Obejrzane”: ukończenie zostaje tylko przy komplecie odcinków
+      // (zapowiedzi i trwające serie często nie mają jeszcze znanej liczby odcinków)
+      if ((s.finishedAt || s.done) && !(epTotal(e) && s.progress >= epTotal(e))) {
+        unmarkFinished(s);
+        if (!s.progress) delete s.nodate; // nic nie obejrzane, więc prawdziwy start ma dostać datę
+      }
       if (status === 'watching') markStarted(e, s, now());
-      if ((s.finishedAt || s.done) && epTotal(e) && s.progress < epTotal(e)) unmarkFinished(s);
     }
     touch(e);
   }
