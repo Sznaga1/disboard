@@ -96,6 +96,10 @@ async function aniPost(query, variables, attempt = 0) {
       body: JSON.stringify({ query, variables: vars }),
     });
   } catch (e) {
+    if (attempt < 1) { // krótka przerwa w sieci: jedna cicha próba więcej
+      await sleep(1500);
+      return aniPost(query, variables, attempt + 1);
+    }
     throw new ApiError('network', 'Brak połączenia z AniList.');
   }
   if (res.status === 429) {

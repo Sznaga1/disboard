@@ -109,6 +109,45 @@ const UI = (() => {
     return `<div class="pbar ${cls}${total ? '' : ' unknown'}" role="progressbar" aria-valuemin="0" aria-valuemax="${total || p || 1}" aria-valuenow="${p}"><i style="width:${pct}%"></i></div>`;
   }
 
+  /* tor odcinków z pionkiem: jedno pole = jeden odcinek (w długich seriach kilka) */
+  const pawnAt = {}; // gdzie pionek stał przed zmianą: stamtąd rusza po „+1”
+  function epTrack(e, max = 25) {
+    const last = Lib.lastEp(e), total = Lib.epTotal(e), aired = Lib.airedEpisodes(e.media);
+    const n = total || Math.max(aired || 0, last, 1);
+    const k = Math.min(n, max);
+    const done = last ? clamp(Math.floor((last / n) * k), 1, k) : 0;
+    const out = freshEps(e) ? Math.floor((aired / n) * k) : 0;
+    const at = `${((done ? done - 0.5 : 0) / k * 100).toFixed(2)}%`;
+    return `<div class="trk" data-trk="${e.id}" data-at="${at}" role="img" aria-label="Obejrzane ${last} z ${total || '?'}">${Array.from({ length: k }, (_, i) => `<i${i < done ? ' class="done"' : i < out ? ' class="nxt"' : ''}></i>`).join('')}<span class="trk-p" style="--at:${pawnAt[e.id] || at}"></span></div>`;
+  }
+  // po wstawieniu na stronę: pionki przechodzą na nowe pola
+  function movePawns(root) {
+    requestAnimationFrame(() => requestAnimationFrame(() => root.querySelectorAll('.trk').forEach((t) => {
+      pawnAt[t.dataset.trk] = t.dataset.at;
+      t.querySelector('.trk-p').style.setProperty('--at', t.dataset.at);
+    })));
+  }
+  // nowe odcinki emitowanej serii (1–3); większe zaległości to nadrabianie
+  function freshEps(e) {
+    if (e.media.status !== 'RELEASING' || e.media.isAdult) return 0;
+    const n = (Lib.airedEpisodes(e.media) ?? 0) - Lib.lastEp(e);
+    return n >= 1 && n <= 3 ? n : 0;
+  }
+  const bigCover = (m) => cover({ ...m, coverImage: { ...m.coverImage, large: m.coverImage.extraLarge || m.coverImage.large } });
+
+  // duża okładka z torem odcinków („Oglądam” na stronie głównej)
+  function shelfCard(e) {
+    const m = e.media, c = Lib.cur(e), total = Lib.epTotal(e), last = Lib.lastEp(e), fresh = freshEps(e);
+    const note = fresh ? `nowe: ${fresh}` : c.n ? `rewatch #${c.n}` : total ? `${plural(total - last, 'został', 'zostały', 'zostało')} ${total - last}` : '';
+    return `<article class="shc" data-id="${e.id}">
+      <div class="shc-m"><a class="ecard-cover"${rarAttr(e)} href="${animeHref(e.id)}" aria-label="${esc(titleOf(m))}">${bigCover(m)}${e.favorite ? `<span class="ecard-fav" title="Ulubione">${ICON.star}</span>` : ''}</a>
+        ${!total || last < total ? `<button class="btn-inc" type="button" data-inc="${e.id}" aria-label="Obejrzałem kolejny odcinek">${ICON.plus}<span>1</span></button>` : ''}</div>
+      <a class="shc-t" href="${animeHref(e.id)}">${esc(titleOf(m))}</a>
+      <div class="shc-r"><span class="num">${progressText(e)}</span><span>${note}</span></div>
+      ${epTrack(e)}
+    </article>`;
+  }
+
   function progressText(e) {
     const c = Lib.cur(e);
     const total = Lib.epTotal(e);
@@ -229,7 +268,7 @@ const UI = (() => {
   return {
     quickStatus, quickAddTitle, cardMedia, refreshCards,
     remember, media, cover, statusChip, airingChip, metaLine, countdown, countdownTo, premiereLine,
-    animeCard, entryCard, entryRow, progressBar, progressText, nextEpBadge, section,
+    animeCard, entryCard, entryRow, shelfCard, epTrack, movePawns, bigCover, progressBar, progressText, nextEpBadge, section,
     skeletonCards, skeletonRows, empty, staleNote, errorBox, newsItem, safeColor, yearOf,
   };
 })();

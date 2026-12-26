@@ -19,14 +19,6 @@ function upcomingEpisodes() {
     .sort((a, b) => a.n.airingAt - b.n.airingAt);
 }
 
-function backlogEntries() {
-  return entriesAll().filter((e) => {
-    if (e.status !== 'watching' || e.media.isAdult) return false;
-    const aired = Lib.airedEpisodes(e.media);
-    return aired != null && aired > Lib.lastEp(e) && !(Lib.epTotal(e) && Lib.lastEp(e) >= Lib.epTotal(e));
-  });
-}
-
 // scala zdarzenia 'ep' w zakresy („odc. 1–12”)
 function groupEpisodeEvents(evs) {
   const out = [];
@@ -43,10 +35,30 @@ function groupEpisodeEvents(evs) {
   return out;
 }
 
+// strona główna: jeden wiersz na serię (od najnowszej) z odcinkami z ostatniego tygodnia oglądania;
+// `evs` od najnowszych, dokładne wpisy dzień po dniu są w Historii
+function recentSeries(evs) {
+  const by = new Map();
+  for (const h of evs) {
+    const k = `${h.m}|${h.s || 0}|${h.past ? 1 : 0}`;
+    const g = by.get(k);
+    if (!g) by.set(k, { ...h, eps: new Set([h.ep]) });
+    else if (g.t - h.t < 7 * 864e5) g.eps.add(h.ep);
+  }
+  return [...by.values()].map(({ eps, ...h }) => {
+    const parts = [];
+    for (const n of [...eps].sort((a, b) => a - b)) {
+      const l = parts[parts.length - 1];
+      if (l && n === l[1] + 1) l[1] = n; else parts.push([n, n]);
+    }
+    return { ...h, from: parts[0][0], to: parts[parts.length - 1][1], list: parts.map(([a, b]) => (a === b ? `${a}` : `${a}–${b}`)).join(', ') };
+  });
+}
+
 function historyText(h) {
   const rw = h.s > 0 ? ` (rewatch #${h.s})` : '';
   switch (h.k) {
-    case 'ep': return `Obejrzano ${h.from === h.to ? `odc. ${h.from}` : `odc. ${h.from}–${h.to}`}${rw}${h.past ? ' · obejrzenie z przeszłości' : ''}`;
+    case 'ep': return `Obejrzano ${h.list ? `odc. ${h.list}` : h.from === h.to ? `odc. ${h.from}` : `odc. ${h.from}–${h.to}`}${rw}${h.past ? ' · obejrzenie z przeszłości' : ''}`;
     case 'add': return `Dodano do listy${h.to && h.to !== 'planning' ? ` jako „${LSTATUS_PL[h.to]}”` : ''}`;
     case 'remove': return 'Usunięto z listy';
     case 'status': return `Status: ${LSTATUS_PL[h.from] || '—'} → ${LSTATUS_PL[h.to] || '—'}${rw}`;
@@ -222,7 +234,11 @@ function ngnlHeroHtml(s, { full = false, error = null } = {}) {
   </section>`;
 }
 
-async function loadNgnlModule(ctx, host, { full = false, onSeries, onNews, onPartial, onTranslated } = {}) {
+// błąd pobierania znika sam: ponawiamy po 20 s, dopóki ta strona jest otwarta
+const retryLater = (ctx, fn) => setTimeout(() => { if (ctx.alive()) fn(); }, 20e3);
+
+async function loadNgnlModule(ctx, host, opts = {}) {
+  const { full = false, onSeries, onNews, onPartial, onTranslated } = opts;
   let s;
   try {
     s = await NGNL.series();
@@ -230,6 +246,7 @@ async function loadNgnlModule(ctx, host, { full = false, onSeries, onNews, onPar
     if (!ctx.alive()) return null;
     host.innerHTML = ngnlHeroHtml(null, { full, error: err });
     $('#ngnl-news-mini', host).innerHTML = UI.errorBox(err);
+    retryLater(ctx, () => loadNgnlModule(ctx, host, opts));
     return null;
   }
   if (!ctx.alive()) return null;

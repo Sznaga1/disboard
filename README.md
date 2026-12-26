@@ -58,7 +58,9 @@ Import obsługuje JSON z tej aplikacji, eksport XML z MyAnimeList oraz CSV z kol
 
 ## Rozszerzenie do przeglądarki (Brave, Chrome, Edge)
 
-Lista „Oglądam” pod ikoną obok paska adresu, bez otwierania strony. Kliknięcie **+1** zapisuje obejrzany odcinek, a **−1** cofa pomyłkę. Pole wyszukiwania znajduje dowolny tytuł z listy, a zakładki (Oglądam, Planuję, Wstrzymane, Obejrzane, Porzucone) pokazują listę w dwóch kolumnach kart jak na stronie. Kolory biorą się z motywu wybranego w Disboard (`extension/themes.css` to kopia `css/themes.css`). Liczba na ikonce mówi, w ilu oglądanych seriach wyszły nowe odcinki (do 3; większe zaległości to „do nadrobienia”). Skrót: **Alt+Shift+D**.
+Lista „Oglądam” pod ikoną obok paska adresu, bez otwierania strony. Kliknięcie **+1** zapisuje obejrzany odcinek, a **−1** cofa pomyłkę. Pole wyszukiwania znajduje dowolny tytuł z listy, a zakładki (Oglądam, Planuję, Wstrzymane, Obejrzane, Porzucone) pokazują listę w dwóch kolumnach kart jak na stronie. Kolory biorą się z motywu wybranego w Disboard (`extension/themes.css` to kopia `css/themes.css`). Skrót: **Alt+Shift+D**.
+
+- **Powiadomienia:** dzwonek w okienku pokazuje te same powiadomienia co strona, a liczba na ikonce mówi, ile jest nieprzeczytanych. Otwarcie dzwonka (w okienku albo na stronie) oznacza je jako przeczytane wszędzie. Nowe pojawiają się też na pulpicie; wyłącza to „Pokazuj też na pulpicie” w okienku. Gdy strona jest zamknięta, a przeglądarka działa, rozszerzenie samo wykrywa nowe odcinki i premiery z listy (sprawdza co 15 minut) i dopisuje powiadomienie do listy w chmurze. Newsy NGNL i kontynuacje nadal wykrywa tylko strona.
 
 - **Instalacja:** `brave://extensions` → włącz „Tryb dewelopera” → „Załaduj rozpakowane” → wskaż folder `extension`. Potem kliknij ikonę Disboard i „Zaloguj przez Google” (to samo konto co na stronie).
 - **Skąd ma listę:** loguje się do tego samego Firebase co strona i czyta listę z chmury, a co 15 minut sprawdza zmiany. Emisję odcinków bierze z AniList.
@@ -277,7 +279,7 @@ Dane odświeżają się same. Emitowane i zapowiedziane tytuły z listy aktualiz
 - **Gdy coś się wysypie.** Pojawia się dymek „Coś poszło nie tak” z przyciskiem *Pokaż*. W *Ustawienia i kopie → Dziennik błędów* widać ostatnie 50 błędów (także komunikaty o błędach z dymków), a *Kopiuj raport* kopiuje je razem z wersją przeglądarki i sposobem zapisu, do wklejenia w rozmowie z Claude. Raport nie zawiera e-maila ani notatek z listy. Dziennik leży osobno w localStorage tej przeglądarki: nie trafia do kopii ani do synchronizacji. Kod: `js/errlog.js`.
 - **Gdy AniList ma awarię.** Na górze pojawia się baner z opisem błędu, a aplikacja pokazuje zapisane dane. Najpierw próbuje lżejszej wersji zapytania, a wyszukiwarka przełącza się na wyniki z MyAnimeList. W *Ustawienia i kopie → Test połączenia* sprawdzisz, które zapytania przechodzą, i skopiujesz wynik.
 - **Limit AniList.** API działa obecnie w trybie ograniczonym do 30 zapytań na minutę. Aplikacja grupuje zapytania, trzyma wyniki w pamięci podręcznej i sama ponawia po przekroczeniu limitu. Przy bardzo szybkim klikaniu możesz zobaczyć komunikat o chwilowym ograniczeniu.
-- **Powiadomienia** działają, gdy aplikacja jest otwarta, także na karcie w tle. Powiadomienia przy zamkniętej aplikacji wymagają serwera push, a tego ten projekt celowo nie ma.
+- **Powiadomienia** strona wykrywa, gdy jest otwarta, także na karcie w tle. Otwarcie dzwonka oznacza je jako przeczytane. Przy zamkniętej stronie nowe odcinki zgłasza rozszerzenie (przeglądarka musi działać). Na telefonie przy zamkniętej aplikacji wymagałoby to serwera push, a tego ten projekt celowo nie ma.
 - **Jikan (MyAnimeList) bywa przeciążony.** Newsy, wideo i grafiki z MyAnimeList Jikan pobiera na bieżąco i czasem odpowiada błędem 504. Wtedy wiadomości przychodzą z Google News, a aplikacja sama ponawia Jikan co 3 minuty.
 - **Merch.** Żaden sklep nie udostępnia publicznego API z produktami NGNL. Sekcja merchu pokazuje więc ogłoszenia wykryte w newsach i RSS oraz linki do wyszukiwania w sklepach (Allegro, AmiAmi, eBay, Yen Press). Aplikacja nie wymyśla produktów ani cen: gdy źródło nie podaje ceny, widzisz „brak w źródle”.
 - **Kategorie newsów** (merch, Blu-ray, light novel, wydarzenia) przypisuje automat na podstawie słów kluczowych, więc zdarzają się pomyłki.
@@ -285,6 +287,27 @@ Dane odświeżają się same. Emitowane i zapowiedziane tytuły z listy aktualiz
 - GitHub wyłącza zaplanowane workflow w repozytoriach bez aktywności przez 60 dni. Commity samego feedu zwykle to wystarczają, ale jeśli feed przestanie się aktualizować, uruchom go ręcznie w zakładce *Actions*.
 
 ---
+
+## „Twój ruch” na stronie głównej
+
+Na górze strony głównej jest jedna seria z „Oglądam”, którą warto teraz włączyć, z powodem i przyciskiem „Obejrzałem odcinek”. Wybiera ją `js/next-move.js`, lokalnie, z listy i historii. Każda seria dostaje punkty:
+
+| Co | Punkty |
+|---|---|
+| 1–3 nowe odcinki emitowanej serii | +32 |
+| zakończona seria, do końca najwyżej 3 odcinki (dalej: mniej, zależnie od postępu) | do +28 |
+| Twoje klimaty: gatunki częstsze wśród ulubionych, ocenionych na 8+ i oglądanych ponownie niż na całej liście | do +30 |
+| Twoja ocena, a gdy jej nie ma, średnia z AniList | do +24 |
+| przerwa 10–60 dni | +12 |
+| oglądane w ostatnich 2 dniach / 6 dniach | −30 / −12 |
+| rewatch; ponad 60 odcinków zaległości | po −14 |
+| los, zmienia się raz dziennie | do +14 |
+
+Pomijane są serie bez kolejnego wyemitowanego odcinka i pozycje 18+. Po „+1” seria zostaje na ekranie do wyjścia ze strony głównej. „Inny ruch” pokazuje następną, a pominięta wraca jutro (zapis tylko w tej przeglądarce).
+
+Postęp pokazuje tor z pionkiem: jedno pole to jeden odcinek, w długich seriach kilka. Turkusowe pola to nowe odcinki.
+
+Na telefonie „Oglądam” i premiery to rzędy przewijane palcem. „Ostatnio obejrzane odcinki” pokazują jeden wiersz na serię; dokładny zapis dzień po dniu jest w Historii.
 
 ## W planach: podpowiedzi oglądania
 
@@ -339,6 +362,7 @@ js/watch-order.js        kolejność oglądania serii z relacji AniList
 js/episodes.js           odcinki: kadry, fillery, zaznaczanie zakresów, skan fillerów
 js/radar.js              radar kontynuacji
 js/fx.js                 motywy i bajery: przełączniki, przejścia, efekty, easter eggi
+js/next-move.js          „Twój ruch”: wybór serii na stronę główną
 js/ui.js                 komponenty (karty, sekcje, menu statusów)
 js/pages/                ekrany: common.js (wspólne), home, list, search, anime,
                          upcoming, ngnl, lulu, stats (z historią), settings, lightbox
