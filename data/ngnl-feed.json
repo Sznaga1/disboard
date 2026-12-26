@@ -1,33 +1,33 @@
 {
- "generatedAt": "2026-12-26T00:12:28.057Z",
+ "generatedAt": "2026-12-26T06:11:45.743Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 77
+   "added": 78
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 13
+   "added": 15
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 53,
-   "added": 38
+   "count": 51,
+   "added": 35
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 24
+   "added": 22
   },
   {
    "id": "ann",
@@ -194,7 +194,7 @@
    "date": "2026-12-18T13:20:27.000Z",
    "summary": "",
    "source": "Dellows News",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAtdUQwYVAtbDJsVDQwUnFsWHZOSlBpTFl5Z05oU0VPN3piM2F3YV9HU1BxMFRuM1lERTROSUpMV1FuOFZDZ1A4?oc=5",
    "image": null,
    "price": null,
@@ -1017,6 +1017,18 @@
    "kind": "merch"
   },
   {
+   "id": "a26995bded4c6d2f",
+   "title": "Ai Anime F (@AIAnimeF2) on X",
+   "date": "2026-12-01T08:00:00.000Z",
+   "summary": "",
+   "source": "Howl.link",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9MZnBhTHZXSEN5Y1ZiU2NnY3VfNWhVTDBRNkFBWS1UV2VvbXAzbjRsa2NmeVNDcTdiQ3hF?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "eb9290d3362b9579",
    "title": "Nogenora: Shibuya Moddy Pre-sale—Newly Illustrated Cheerleading Outfit Merchandise Now Available to the General Public!",
    "date": "2026-11-29T08:09:18.000Z",
@@ -1106,7 +1118,7 @@
    "date": "2026-11-27T08:00:00.000Z",
    "summary": "",
    "source": "アニメ！アニメ！",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DRFhxTnhGVmRCY2taYVdTX0dLdGFRVFNfWWN2WjVmTzdLUzVpMHdzMHdIRXhEcVl4c244dVJ2WUNqblVKVUFXVG9ybkU3cE9QMFZPTWNYWUlabVdmVk01TGV3VFlvYUFJZ1g4ZmNXNjc?oc=5",
    "image": null,
    "price": null,
@@ -3201,6 +3213,18 @@
    "kind": "merch"
   },
   {
+   "id": "ce5c2799deba02fb",
+   "title": "Artist Yuu Kamiya of \"No Game No Life\" Fame Declares: \"I'd Rather Quit Than Draw Pubic Hair!\" After Viral Suggestion to Avoid Bans",
+   "date": "2026-06-09T02:50:47.000Z",
+   "summary": "",
+   "source": "玩具人 TOY PEOPLE",
+   "via": "Google News (EN)",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zRTRNaWgzdG1jcEZSMzU5cmRRMzBpa190QU1fc3hpSzNYLXpEczNzTW9zRFF2bFJQR0pJLWFJc0FWdnJPMFJ3aWZBQ2VRcktB?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "f9f2c4d135ded0b2",
    "title": "【スマイルフェス2026】スケールフィギュア編①：『初音ミク』『勝利の女神：NIKKE』『ブルーアーカイブ』など新作アイテムが多数公開！",
    "date": "2026-06-08T07:00:00.000Z",
@@ -3616,30 +3640,6 @@
    "source": "コラボカフェ",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVGpTNERxdGFxWFh5WXJTOUVYaXVmOHYxVldzU1VKRTM3bUMzYl9oM1pxc0JlSTJtdDIzbkRrS0lFa2ZIaHhnRmxMcTQ1MUNncVM4bURsVlFEZkpJTTVpNUNwaHdvd0FTQlFhYUZpVTF6bUVkNFBLRWpUQ0hMQVNYYzZXVTFDTjJnWTNmU3cwTk5Pa1ptT0lnanh3eUZFLTdPdFJv?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "481120cd9136f9ad",
-   "title": "ノーゲーム・ノーライフ 白 & くうはくをイメージ「腕時計」発売!",
-   "date": "2026-04-20T07:00:00.000Z",
-   "summary": "",
-   "source": "コラボカフェ",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQmRxdVJvbVloekNMa0tFQXJCQktIcEJ6NlVGZ1RlMDMtRWd2c3VhTWw0VWt5SlJVTEpJSWV5UDR0eEV2NnBGM3ROYk10VzE2UHJ0Y1VYYkNiTUVzUXNINlhuSHJCUzlLd1oxWkxpbHVyT0VLNGgwS1hEcXplV3lFMXc2U252b3doYTJNTHY1LV9xSVFEUUpPQlJBUHJuSUw1?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "0e3044bf943d98a1",
-   "title": "GSC The Quintessential Quintuplets∬ Nino Nakano Date Style Ver. 1/6 Scale Figure Recreates a Cute Date Outfit♥",
-   "date": "2026-04-17T15:02:37.000Z",
-   "summary": "",
-   "source": "玩具人 TOY PEOPLE",
-   "via": "Google News: merch (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lOWxXV2JyWkl0VVE0ejBKTjVmRkk3OVJOOUNrdC11SkRNSV9tRFo2QUxsSXBmMms3RXlqdG8xVnhHUXIwSU1tN0NLQmszekk?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
