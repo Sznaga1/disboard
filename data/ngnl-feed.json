@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T20:11:36.963Z",
+ "generatedAt": "2026-12-26T23:44:57.597Z",
  "sources": [
   {
    "id": "gnews-en",
@@ -13,7 +13,7 @@
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 13
+   "added": 21
   },
   {
    "id": "gnews-merch-en",
@@ -27,7 +27,7 @@
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 26
+   "added": 23
   },
   {
    "id": "ann",
@@ -251,11 +251,23 @@
   {
    "id": "43873f4c6877f325",
    "title": "『ノーゲーム・ノーライフ』より、数量限定デスクセットとTシャツ、パスケースが登場！ コミケにて先行販売と通販を実施！",
-   "date": "2026-12-17T09:06:31.000Z",
+   "date": "2026-12-17T08:00:00.000Z",
    "summary": "",
    "source": "ニコニコニュース",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84LVZXZVdrSGVEckctdGdyNGtCTGlPSmtxYlBfTGluZV9uQ0c5Z2kyb1dtSnhfUnl0bnd2clFnRWdPMG9SbFA3dmZEU01mWFR5Njcwdw?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "e5e484332e1d5bb2",
+   "title": "TOM’s 2026 Last Minute Gift Guide",
+   "date": "2026-12-17T03:07:53.000Z",
+   "summary": "",
+   "source": "Tokyo Otaku Mode",
+   "via": "Google News: merch (EN)",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUFlwVjZyNW1lRVFxTHJDSXNqd1ZuWk1oUVJvTlFZMXJDQ1ZGaDgzcmtLa2F4SFRSSzVtb0NBWG5Jejl4Q2VYcVZ0YnRBd2E4OU54d2lsWlpOX3JHYWdSeVZMdnhKa2QxcXU0bE5zZGx2ZVhNdTg3aDRTRjc5Tk9xb1RocEVtTm1jM0hpVzNZMVM4eFFUd3QyUg?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -770,7 +782,7 @@
    "date": "2026-12-09T08:00:00.000Z",
    "summary": "",
    "source": "ライブドアニュース",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1SRk85WWJLRVBwMkxqLVlkVlhsb2R2UEZjV2xBb2xwN1lzQzBIMTlGRm14a1lTWktxR21XZ1IzUFFDbXprS2VqUWtCUHNBTUpDYnJfREFrYVVJTWtTSXgzYmU3Q1lJRFBaY09wR2lQdW5Ob0U2UTczS1Z6Nkw?oc=5",
    "image": null,
    "price": null,
@@ -904,6 +916,18 @@
    "source": "インサイド",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94cXQ2dzNndnBRSlNCazA1VHVzalk1dkFRcEJnVWxraGJuU1ktdnZZaHQ1ZEVkUHNGMkxJbG1jYXhxWTlQWUVOZ0lRWVIyZzFkQS00UllEVEZ2alAzS2VNVnpaQW5LZ09kSHFFLTMtRnJTUQ?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "70be0f1aa6b93aca",
+   "title": "『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！",
+   "date": "2026-12-09T08:00:00.000Z",
+   "summary": "",
+   "source": "ニコニコニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85Z2txV0NqQ2ZoOHMybFBVUjRXMlBvMjVsbW5hTWpKb1dia21XdThQZ2lBZmM0bU5mU3RyQkpkQVc5YjhpNFQ4el95VjhnRUJJZEd2SXg3aEN0NWF0Y3lJb0xSUEJPUnY5T2VMNkptdw?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -3619,30 +3643,6 @@
    "image": null,
    "price": null,
    "kind": "news"
-  },
-  {
-   "id": "5c0a11dd792817fe",
-   "title": "【『魔王の塔』攻略は後半戦へ！】小説『ノーゲーム・ノーライフ』待望の第13巻は4月24日（金）発売！",
-   "date": "2026-04-24T07:00:00.000Z",
-   "summary": "",
-   "source": "PR TIMES",
-   "via": "Google News (JP)",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BTnVSdzlQbTdUZ1Z4WWFteWVjRFczYThtN3hjWU5mQUlXUTNkMTNfckFDWmtJQjFuMHhsbnhSeEdzN0lLWnBGOXRRdVVNdjJGRU9HR010U0lyUElndzdFdHNYbGhDdF9CREh3?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "fc555dbe1e7f30c3",
-   "title": "『ノーゲーム・ノーライフ』の描き下ろし 踊り子ver. トレーディングアクリルカードなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
-   "date": "2026-04-23T07:00:00.000Z",
-   "summary": "",
-   "source": "PR TIMES",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50dWJUV0RjYXFIaVFhbmxQOVhYUjd3ZlktbklTZUtUQVBzdE9QNThkcm5GRVJYbW5wQktQNTg2bGVNMlhmdExiMTZCRG16M1lSY2RxV09FNWV5cFVpZFZpTzJlUWJvbVMwV0E?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
   }
  ]
 }
