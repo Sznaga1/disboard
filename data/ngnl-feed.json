@@ -1,33 +1,33 @@
 {
- "generatedAt": "2026-12-26T06:11:45.743Z",
+ "generatedAt": "2026-12-26T14:57:48.484Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 78
+   "added": 76
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 15
+   "added": 18
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 51,
-   "added": 35
+   "count": 53,
+   "added": 38
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 22
+   "added": 24
   },
   {
    "id": "ann",
@@ -1118,7 +1118,7 @@
    "date": "2026-11-27T08:00:00.000Z",
    "summary": "",
    "source": "アニメ！アニメ！",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DRFhxTnhGVmRCY2taYVdTX0dLdGFRVFNfWWN2WjVmTzdLUzVpMHdzMHdIRXhEcVl4c244dVJ2WUNqblVKVUFXVG9ybkU3cE9QMFZPTWNYWUlabVdmVk01TGV3VFlvYUFJZ1g4ZmNXNjc?oc=5",
    "image": null,
    "price": null,
@@ -2171,7 +2171,7 @@
   {
    "id": "b8baeefae94823ca",
    "title": "『ノーゲーム・ノーライフ』水着ドレス姿の白のノンスケールフィギュアが2027年6月発売",
-   "date": "2026-11-04T23:01:10.000Z",
+   "date": "2026-11-05T08:00:00.000Z",
    "summary": "",
    "source": "ラノベニュースオンライン",
    "via": "Google News: グッズ (JP)",
@@ -3189,6 +3189,18 @@
    "kind": "merch"
   },
   {
+   "id": "1bd9c3b2dc234acd",
+   "title": "『ノーゲーム・ノーライフ ゼロ』の描き下ろし ギャル制服ver. トレーディンググリッター缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+   "date": "2026-06-15T07:00:00.000Z",
+   "summary": "",
+   "source": "インサイド",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE44ZWE2WG9pTzlZNGxLWDAwMkpKSGJqdXp2OHdVYUNfdUdGOFpRN0NpcGRCbDdLaEYxNzV1UUlnbC1fZVZUUlhvSGxfbHdhdGI1OWV1SzlSSm1GMk4zdkFQTEpNYzA5Q2p3czY0endPUlM2QQ?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
    "id": "7eff16f0a4b69be5",
    "title": "「成人向けイラストはアンダーヘアを描くとBANされにくい」説が話題に。『ノゲノラ』作者・榎宮祐先生は「描くくらいなら筆を折る」と断固拒否！",
    "date": "2026-06-11T23:55:05.000Z",
@@ -3628,18 +3640,6 @@
    "source": "PR TIMES",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHXzZMSjdIeklrZ0xRbVBRS1NTQ2xjOGNDaEdTazBMM0VYUWJMRGE1UktFWGhGUU9vS1VtUkc0ZDA5cF9nTDFUSGNfYll4bjRaLVR0aGdSbXk0TFQ0ZERBOWZ6SktTQ2lhV3Zn?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "5439c6e39370db62",
-   "title": "ノーゲーム・ノーライフ サイバーメイドの描き下ろしグッズ 発売!",
-   "date": "2026-04-21T07:00:00.000Z",
-   "summary": "",
-   "source": "コラボカフェ",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVGpTNERxdGFxWFh5WXJTOUVYaXVmOHYxVldzU1VKRTM3bUMzYl9oM1pxc0JlSTJtdDIzbkRrS0lFa2ZIaHhnRmxMcTQ1MUNncVM4bURsVlFEZkpJTTVpNUNwaHdvd0FTQlFhYUZpVTF6bUVkNFBLRWpUQ0hMQVNYYzZXVTFDTjJnWTNmU3cwTk5Pa1ptT0lnanh3eUZFLTdPdFJv?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
