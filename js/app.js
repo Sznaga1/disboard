@@ -403,16 +403,25 @@ function renderBell() {
   b.textContent = n > 99 ? '99+' : String(n);
   $('#bell').setAttribute('aria-label', n ? `Powiadomienia: ${n} nowych` : 'Powiadomienia');
 }
+// otwarcie panelu = przeczytane: licznik na dzwonku znika od razu (na każdym urządzeniu),
+// a to, co było nowe, zostaje podświetlone do zamknięcia panelu
+let drawerNew = new Set();
+function seeNotifs() {
+  S.notifs.forEach((n) => { if (!n.read) drawerNew.add(n.id); });
+  Lib.markRead();
+}
 function renderDrawer() {
   const list = S.notifs.filter((n) => S.settings.notifyKinds[n.kind] !== false).slice(0, 80);
   $('#drawer-list').innerHTML = list.length ? list.map((n) => `
-    <li class="${n.read ? '' : 'unread'} k-${n.kind}"><a href="${escUrl(n.link || '#/')}">
+    <li class="${drawerNew.has(n.id) ? 'unread' : ''} k-${n.kind}"><a href="${escUrl(n.link || '#/')}">
       <span class="dn-kind">${esc(KIND_PL[n.kind] || n.kind)}</span><b>${esc(n.title)}</b>${n.body ? `<span>${esc(n.body)}</span>` : ''}<time>${esc(relTime(n.t))}</time></a></li>`).join('')
     : `<li class="dn-empty">${UI.empty('Brak powiadomień', 'Aplikacja sama sprawdza nowe odcinki, premiery i wiadomości o No Game No Life.')}</li>`;
 }
 function openDrawer() {
-  renderDrawer();
+  drawerNew = new Set();
   $('#drawer').hidden = false;
+  seeNotifs();
+  renderDrawer();
   $('#scrim').hidden = false;
   $('#drawer-close').focus();
 }
@@ -468,10 +477,15 @@ function start() {
   $('#bell').addEventListener('click', openDrawer);
   $('#drawer-close').addEventListener('click', closeSheets);
   $('#scrim').addEventListener('click', closeSheets);
-  $('#drawer-readall').addEventListener('click', () => { Lib.markAllRead(); renderDrawer(); });
   $('#more-btn').addEventListener('click', () => { $('#more-sheet').hidden = false; $('#scrim').hidden = false; });
   document.addEventListener('keydown', (ev) => { if (ev.key === 'Escape') closeSheets(); });
-  on('notifs', () => { renderBell(); if (!$('#drawer').hidden) renderDrawer(); });
+  // powiadomienie, które przyszło przy otwartym panelu, też jest od razu przeczytane
+  on('notifs', () => {
+    renderBell();
+    if ($('#drawer').hidden) return;
+    if (Lib.unreadCount()) seeNotifs();
+    renderDrawer();
+  });
   on('library', renderBell);
   // karty z plusem odświeżają się same po każdej zmianie na liście
   on('library', (d) => {

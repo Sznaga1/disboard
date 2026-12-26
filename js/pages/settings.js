@@ -184,7 +184,7 @@ Pages.settings = (ctx) => {
 
       <section class="card">
         <h2 class="card-h">Powiadomienia</h2>
-        <p class="card-sub">Zawsze trafiają na dzwonek w aplikacji. Powiadomienia systemowe działają, gdy aplikacja jest otwarta, także w tle na karcie.</p>
+        <p class="card-sub">Zawsze trafiają na dzwonek w aplikacji i do rozszerzenia; otwarcie dzwonka oznacza je jako przeczytane. Powiadomienia systemowe z tej strony działają, gdy jest otwarta, także w tle na karcie. Przy zamkniętej stronie pokazuje je rozszerzenie.</p>
         <label class="switch"><input type="checkbox" id="n-sys" ${S.settings.sysNotify && perm === 'granted' ? 'checked' : ''} ${perm === 'unsupported' || perm === 'denied' ? 'disabled' : ''}><span>Powiadomienia systemowe ${perm === 'denied' ? '(zablokowane w przeglądarce)' : perm === 'unsupported' ? '(niedostępne w tej przeglądarce)' : ''}</span></label>
         <fieldset class="checks"><legend class="lbl">Rodzaje</legend>${kinds.map(([k, l]) => `<label class="check"><input type="checkbox" data-kind="${k}" ${S.settings.notifyKinds[k] !== false ? 'checked' : ''}> ${l}</label>`).join('')}</fieldset>
         <button class="btn ghost sm" type="button" id="n-test">Wyślij powiadomienie testowe</button>

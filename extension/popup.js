@@ -8,7 +8,8 @@ const SITE = 'https://sznaga1.github.io/disboard/';
 const ANIME_ID_TO_URL = { 19815: 1, 1: 2 };
 const animeLink = (id) => `${SITE}#/anime/${ANIME_ID_TO_URL[id] ?? id}`;
 const $ = (s) => document.querySelector(s);
-const KEYS = ['auth', 'view', 'airing', 'pending', 'error', 'lastSync'];
+const KEYS = ['auth', 'view', 'airing', 'pending', 'error', 'lastSync', 'deskOff'];
+const KIND_PL = { episode: 'Nowy odcinek', premiere: 'Premiera', news: 'NGNL', merch: 'Merch NGNL', change: 'Zmiana', sequel: 'Kontynuacja' };
 const TABS = [['watching', 'Oglądam'], ['planning', 'Planuję'], ['paused', 'Wstrzymane'], ['completed', 'Obejrzane'], ['dropped', 'Porzucone']];
 const STATUS_PL = Object.fromEntries(TABS);
 const STATUS_ORDER = ['watching', 'paused', 'planning', 'completed', 'dropped'];
@@ -16,6 +17,9 @@ let st = {};
 const busy = new Set();
 let msgTimer = null;
 let refreshing = false;
+let bellOpen = false;
+let bellNew = new Set();      // podświetlone do zamknięcia panelu
+const sentRead = new Set();   // oznaczone w tym okienku, zanim chmura potwierdzi
 let tab = 'watching';
 try { tab = localStorage.getItem('disboard.tab') || 'watching'; } catch { /* bez pamięci */ }
 
@@ -80,7 +84,11 @@ function render() {
   const signedIn = !!st.auth;
   if (st.view && st.view.theme) applyTheme(st.view.theme);
   $('#signin').hidden = signedIn;
-  $('#main').hidden = !signedIn;
+  if (!signedIn) bellOpen = false;
+  $('#main').hidden = !signedIn || bellOpen;
+  $('#notifs').hidden = !bellOpen;
+  $('#bell').hidden = !signedIn;
+  $('#bell').setAttribute('aria-expanded', String(bellOpen));
   $('#search').hidden = !signedIn;
   $('#refresh').hidden = !signedIn;
   $('#account').hidden = !signedIn;
@@ -94,8 +102,48 @@ function render() {
     if (st.auth.photo) { img.src = st.auth.photo; img.hidden = false; $('#acct-icon').hidden = true; }
   }
   renderSync();
-  if (signedIn) renderList();
+  if (signedIn) { renderBell(); renderList(); }
   if (st.error && !$('#msg').dataset.sticky) showError(st.error);
+}
+
+/* ---------- dzwonek (jak na stronie: otwarcie = przeczytane) ---------- */
+function unreadNotifs() {
+  const done = new Set((st.pending || []).filter((p) => p.k === 'read').flatMap((p) => p.ids));
+  return ((st.view && st.view.notifs) || []).filter((n) => !n.read && !done.has(n.id) && !sentRead.has(n.id));
+}
+function ago(ts) {
+  const min = Math.round((Date.now() - ts) / 60e3);
+  if (min < 1) return 'przed chwilą';
+  if (min < 60) return `${min} min temu`;
+  if (min < 24 * 60) return `${Math.round(min / 60)} godz. temu`;
+  const d = Math.round(min / 1440);
+  return d === 1 ? 'wczoraj' : d < 30 ? `${d} dni temu` : clock(ts);
+}
+function renderBell() {
+  if (bellOpen) {
+    const ids = unreadNotifs().map((n) => n.id);
+    if (ids.length) {
+      ids.forEach((id) => { bellNew.add(id); sentRead.add(id); });
+      send({ type: 'read', ids });
+    }
+    const list = ((st.view && st.view.notifs) || []).slice(0, 80);
+    $('#desk').checked = !st.deskOff;
+    $('#notifs-list').innerHTML = list.length ? list.map((n) => `
+      <li class="k-${esc(n.kind)}${bellNew.has(n.id) ? ' unread' : ''}"><a href="${SITE}${/^#\//.test(n.link || '') ? esc(n.link) : ''}" target="_blank" rel="noopener">
+        <span class="n-kind">${esc(KIND_PL[n.kind] || n.kind)}</span><time>${esc(ago(n.t))}</time>
+        <b>${esc(n.title)}</b>${n.body ? `<span class="n-body">${esc(n.body)}</span>` : ''}</a></li>`).join('')
+      : '<li class="empty">Brak powiadomień. Nowe odcinki i premiery pojawią się tutaj same.</li>';
+  }
+  const n = unreadNotifs().length;
+  $('#bell-count').hidden = !n;
+  $('#bell-count').textContent = n > 99 ? '99+' : String(n);
+  $('#bell').setAttribute('aria-label', n ? `Powiadomienia: ${n} nowych` : 'Powiadomienia');
+}
+function toggleBell(open) {
+  bellOpen = open;
+  if (open) bellNew = new Set();
+  render();
+  if (open) $('#notifs-list').scrollTop = 0;
 }
 
 function renderSync() {
@@ -294,7 +342,7 @@ $('#tabs').addEventListener('click', (ev) => {
   $('#list').scrollTop = 0;
   renderList();
 });
-$('#q').addEventListener('input', () => { $('#list').scrollTop = 0; renderList(); });
+$('#q').addEventListener('input', () => { if (bellOpen) toggleBell(false); $('#list').scrollTop = 0; renderList(); });
 $('#q').addEventListener('keydown', (ev) => {
   if (ev.key === 'Escape' && ev.target.value) { ev.preventDefault(); ev.target.value = ''; renderList(); }
 });
@@ -305,6 +353,9 @@ $('#account').addEventListener('click', () => {
   p.hidden = !p.hidden;
   $('#account').setAttribute('aria-expanded', String(!p.hidden));
 });
+$('#bell').addEventListener('click', () => toggleBell(!bellOpen));
+$('#notifs-close').addEventListener('click', () => toggleBell(false));
+$('#desk').addEventListener('change', (ev) => chrome.storage.local.set({ deskOff: !ev.target.checked }));
 $('#signout').addEventListener('click', async () => {
   await send({ type: 'signout' });
   $('#account-panel').hidden = true;

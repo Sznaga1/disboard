@@ -868,7 +868,20 @@ function mergeNotifs(b = [], m = [], t = []) {
   const out = t.map((n) => { const x = mine.get(n.id); return x && x.read && !n.read ? { ...n, read: true } : n; });
   const theirs = new Set(t.map((n) => n.id));
   for (const n of m) if (!theirs.has(n.id) && !inBase.has(n.id)) out.push(n);
-  return out.sort((x, y) => y.t - x.t).slice(0, 200);
+  return dedupeNotifs(out).sort((x, y) => y.t - x.t).slice(0, 200);
+}
+// telefon, komputer i rozszerzenie potrafią wykryć to samo zdarzenie, zanim się zsynchronizują.
+// Zostaje najstarsze (na każdym urządzeniu to samo), przeczytane, jeśli przeczytano którekolwiek.
+// Powiadomienia sprzed dodania pola key porównujemy po treści.
+function dedupeNotifs(list) {
+  const byWhat = new Map();
+  for (const n of [...list].sort((x, y) => (x.t - y.t) || (String(x.id) < String(y.id) ? -1 : 1))) {
+    const what = n.key || [n.kind, n.title, n.body, n.link].join('|');
+    const had = byWhat.get(what);
+    if (!had) byWhat.set(what, n);
+    else if (n.read && !had.read) byWhat.set(what, { ...had, read: true });
+  }
+  return [...byWhat.values()];
 }
 function mergeStates(b, m, t) {
   b = b || {};
@@ -1710,19 +1723,24 @@ const Lib = (() => {
       const n = e.media && e.media.nextAiringEpisode;
       if (!n || n.airingAt * 1000 > now()) continue;
       due = true;
-      if (e.media.isAdult) continue;
-      if ((e.status === 'watching' || e.status === 'planning') && n.episode > (e.lastAiredNotified ?? 0) && n.episode > cur(e).progress) {
-        const name = titleOf(e.media);
-        if (n.episode === 1 && e.status === 'planning') {
-          notify({ kind: 'premiere', key: `prem:${e.id}`, title: `Premiera: ${name}`, body: 'Pierwszy odcinek jest już po emisji.', link: `${animeHref(e.id)}` });
-        } else {
-          notify({ kind: 'episode', key: `ep:${e.id}:${n.episode}`, title: `Nowy odcinek: ${name}`, body: `Odcinek ${n.episode} jest już po emisji.`, link: `${animeHref(e.id)}` });
-        }
-        e.lastAiredNotified = n.episode;
-        save();
-      }
+      if (noteAired(e, n.episode)) save();
     }
     if (due) refresh().catch(() => {});
+  }
+
+  // powiadomienie o wyemitowanym odcinku; używa go też rozszerzenie, gdy strona jest zamknięta
+  function noteAired(e, ep) {
+    if (!e || e.media.isAdult || (e.status !== 'watching' && e.status !== 'planning')) return false;
+    if (ep <= (e.lastAiredNotified ?? 0) || ep <= cur(e).progress) return false;
+    const name = titleOf(e.media);
+    const link = `${animeHref(e.id)}`;
+    if (ep === 1 && e.status === 'planning') {
+      notify({ kind: 'premiere', key: `prem:${e.id}`, title: `Premiera: ${name}`, body: 'Pierwszy odcinek jest już po emisji.', link });
+    } else {
+      notify({ kind: 'episode', key: `ep:${e.id}:${ep}`, title: `Nowy odcinek: ${name}`, body: `Odcinek ${ep} jest już po emisji.`, link });
+    }
+    e.lastAiredNotified = ep;
+    return true;
   }
 
   /* ---------- przeniesienie obejrzeń do przeszłości (soft reset) ---------- */
@@ -1831,6 +1849,7 @@ const Lib = (() => {
     if (key && S.meta.notifKeys[key]) return false;
     if (key) S.meta.notifKeys[key] = now();
     const n = { id: uid(), t: now(), kind, title, body, link, read: false };
+    if (key) n.key = key; // to samo zdarzenie wykryte na dwóch urządzeniach scala mergeNotifs
     S.notifs.unshift(n);
     if (S.notifs.length > 200) S.notifs.length = 200;
     const keys = Object.entries(S.meta.notifKeys);
@@ -1848,7 +1867,14 @@ const Lib = (() => {
     return true;
   }
   const unreadCount = () => S.notifs.filter((n) => !n.read && S.settings.notifyKinds[n.kind] !== false).length;
-  function markAllRead() { S.notifs.forEach((n) => { n.read = true; }); save(); emit('notifs'); }
+  // ids: tylko te powiadomienia (rozszerzenie oznacza to, co pokazało); bez ids: wszystkie
+  function markRead(ids = null) {
+    const only = ids && new Set(ids);
+    let changed = 0;
+    for (const n of S.notifs) if (!n.read && (!only || only.has(n.id))) { n.read = true; changed++; }
+    if (changed) { save(); emit('notifs'); }
+    return changed;
+  }
 
   return {
     snapshot, get, cur, epDur, totalEps, entryMinutes, sessionDone, finishedCount, isRewatch, epTotal, airedEpisodes,
@@ -1857,7 +1883,7 @@ const Lib = (() => {
     removeSession, updateSession, setField, updateMedia, applyMediaUpdate,
     resetScan, resetToPast, undoReset,
     ratingMean, ratedCount, setRating, setScoreManual, setScoreAuto, toggleFavChar,
-    stats, thisMonthMinutes, refresh, checkAiring, notify, unreadCount, markAllRead,
+    stats, thisMonthMinutes, refresh, checkAiring, noteAired, notify, unreadCount, markRead,
   };
 })();
 

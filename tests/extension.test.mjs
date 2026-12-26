@@ -111,6 +111,7 @@ async function gunzip(bytes) {
 /* ---------- rozszerzenie (część w tle) w osobnym kontekście ---------- */
 async function extension(db) {
   const mem = new Map([['auth', { uid: UID, idToken: 'tok', refreshToken: 'r', exp: Date.now() + 3600e3, email: 'x@y' }]]);
+  const shown = [], badge = { text: '' };
   const clone = (v) => (v === undefined ? undefined : structuredClone(v));
   const chrome = {
     storage: {
@@ -123,7 +124,8 @@ async function extension(db) {
         async remove(keys) { for (const k of [].concat(keys)) mem.delete(k); },
       },
     },
-    action: { setBadgeText: async () => {}, setBadgeBackgroundColor: async () => {}, setBadgeTextColor: async () => {}, setTitle: async () => {} },
+    notifications: { create: async (id, o) => { shown.push({ id, ...o }); } },
+    action: { setBadgeText: async ({ text }) => { badge.text = text; }, setBadgeBackgroundColor: async () => {}, setBadgeTextColor: async () => {}, setTitle: async () => {} },
     identity: {},
   };
   const ctx = vm.createContext({
@@ -134,7 +136,7 @@ async function extension(db) {
   for (const f of ['extension/core.js', 'extension/sync.js']) vm.runInContext(fs.readFileSync(path.join(ROOT, f), 'utf8'), ctx, { filename: f });
   const Sync = vm.runInContext('Sync', ctx);
   return {
-    Sync, mem,
+    Sync, mem, shown, badge,
     view: () => mem.get('view'),
     item: (id) => mem.get('view').items.find((i) => i.id === id),
     async step(id, d, from) {
@@ -170,7 +172,7 @@ test('manifest: stały numer rozszerzenia i tylko potrzebne uprawnienia', () => 
   const m = JSON.parse(fs.readFileSync(path.join(ROOT, 'extension/manifest.json'), 'utf8'));
   assert.equal(m.manifest_version, 3);
   assert.ok(m.key && m.key.length > 300);
-  assert.deepEqual([...m.permissions].sort(), ['alarms', 'identity', 'storage', 'unlimitedStorage']);
+  assert.deepEqual([...m.permissions].sort(), ['alarms', 'identity', 'notifications', 'storage', 'unlimitedStorage']);
   for (const f of ['popup.html', 'popup.js', 'popup.css', 'background.js', 'core.js', 'sync.js', 'icons/icon-192.png', 'icons/icon.svg', 'theme.js', 'themes.css']) {
     assert.ok(fs.existsSync(path.join(ROOT, 'extension', f)), f);
   }
@@ -315,4 +317,93 @@ test('pomijanie fillerów działa tak jak na stronie', async () => {
   await A.idle();
   assert.equal(A.Lib.lastEp(A.Lib.get(1)), 5);
   assert.equal(A.Lib.cur(A.Lib.get(1)).progress, 3); // 1, 2 i 5
+});
+
+/* ---------- powiadomienia ---------- */
+const later = (h) => Math.floor(Date.now() / 1000) + h * 3600;
+
+test('dzwonek: rozszerzenie widzi powiadomienia strony, a przeczytane tu są przeczytane wszędzie', async () => {
+  const db = fakeFirestore();
+  const A = await site(db);
+  A.Lib.add(media(1), 'watching');
+  A.Lib.notify({ kind: 'episode', key: 'ep:1:3', title: 'Nowy odcinek', link: '#/anime/1' });
+  A.Lib.notify({ kind: 'merch', key: 'news:x', title: 'Merch' });
+  A.S.settings.notifyKinds.merch = false; // wyłączony rodzaj nie trafia do rozszerzenia
+  await A.C.sync();
+  const X = await extension(db);
+  await X.Sync.sync();
+  assert.equal(X.view().notifs.length, 1);
+  await X.Sync.badge();
+  assert.equal(X.badge.text, '1');
+  X.mem.set('pending', [{ k: 'read', ids: X.view().notifs.map((n) => n.id), key: 'r1', t: Date.now() }]);
+  await X.Sync.badge();
+  assert.notEqual(X.badge.text, '1'); // znika od razu, zanim chmura potwierdzi
+  await X.Sync.applyPending();
+  await X.Sync.badge();
+  assert.equal(X.badge.text, '');
+  await A.idle();
+  assert.equal(A.Lib.unreadCount(), 0);
+});
+
+test('strona zamknięta: rozszerzenie zgłasza nowy odcinek raz, a strona go nie powtarza', async () => {
+  const db = fakeFirestore();
+  const A = await site(db);
+  A.Lib.add({ ...media(1, { status: 'RELEASING' }), nextAiringEpisode: { episode: 5, airingAt: later(1) } }, 'watching');
+  A.Lib.setProgress(1, 4);
+  await A.C.sync();
+  const X = await extension(db);
+  await X.Sync.sync();
+  await X.Sync.announce();
+  assert.equal(await X.Sync.queueAired(), 0); // jeszcze przed emisją
+  // godzinę później AniList podaje już odcinek 6 jako następny
+  X.mem.set('airing', { at: Date.now(), map: { 1: { episodes: 12, status: 'RELEASING', next: { episode: 6, airingAt: later(168) } } } });
+  assert.equal(await X.Sync.queueAired(), 1);
+  assert.equal(await X.Sync.queueAired(), 0); // ta sama zmiana już czeka w kolejce
+  await X.Sync.applyPending();
+  await X.Sync.announce();
+  await X.Sync.announce();
+  assert.equal(X.shown.length, 1);
+  assert.match(X.shown[0].title, /Nowy odcinek/);
+  assert.equal(await X.Sync.queueAired(), 0);
+  await A.idle();
+  assert.equal(A.S.notifs.length, 1);
+  assert.equal(A.Lib.noteAired(A.Lib.get(1), 5), false);
+});
+
+test('pulpit: stare powiadomienia nie wyskakują, dużo naraz to jedno zbiorcze, wyłącznik działa', async () => {
+  const db = fakeFirestore();
+  const A = await site(db);
+  A.Lib.add(media(1), 'watching');
+  for (let i = 0; i < 8; i++) A.Lib.notify({ kind: 'news', key: `old:${i}`, title: `Stare ${i}` });
+  await A.C.sync();
+  const X = await extension(db);
+  await X.Sync.sync(); await X.Sync.announce();
+  assert.equal(X.shown.length, 0);
+  for (let i = 0; i < 5; i++) A.Lib.notify({ kind: 'news', key: `new:${i}`, title: `Nowe ${i}` });
+  await A.C.sync();
+  await X.Sync.sync(); await X.Sync.announce();
+  assert.equal(X.shown.length, 1);
+  assert.match(X.shown[0].title, /5/);
+  X.mem.set('deskOff', true);
+  A.Lib.notify({ kind: 'news', key: 'new:9', title: 'Ciche' });
+  await A.C.sync();
+  await X.Sync.sync(); await X.Sync.announce();
+  assert.equal(X.shown.length, 1);
+});
+
+test('to samo zdarzenie z dwóch urządzeń: jedno powiadomienie, przeczytane gdziekolwiek', async () => {
+  const db = fakeFirestore();
+  const A = await site(db);
+  A.Lib.add(media(1), 'watching');
+  await A.C.sync();
+  const B = await site(db);
+  await B.C.sync();
+  A.Lib.notify({ kind: 'episode', key: 'ep:1:2', title: 'Nowy odcinek' });
+  B.Lib.notify({ kind: 'episode', key: 'ep:1:2', title: 'Nowy odcinek' });
+  B.Lib.markRead();
+  await A.C.sync(); await B.C.sync();
+  await A.idle(); await B.idle();
+  assert.equal(A.S.notifs.length, 1);
+  assert.equal(B.S.notifs.length, 1);
+  assert.equal(A.Lib.unreadCount(), 0);
 });

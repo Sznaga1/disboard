@@ -142,6 +142,36 @@ main { display: flex; flex-direction: column; flex: 1 1 auto; min-height: 0; }
 .sync { color: var(--faint); font-size: 11px; white-space: nowrap; padding-bottom: 12px; flex: none; }
 .sync.err { color: var(--bad); }
 
+/* ---------- powiadomienia ---------- */
+.bell { position: relative; }
+.bell[aria-expanded="true"] { background: var(--surface-3); color: var(--text); }
+.bell-count {
+  position: absolute; top: -1px; right: -3px; min-width: 17px; height: 17px; padding: 0 4px; border-radius: 9px;
+  background: var(--sora); color: var(--sora-ink); font: 700 .625rem/17px var(--f-data); text-align: center;
+}
+.notifs { display: flex; flex-direction: column; flex: 1 1 auto; min-height: 0; }
+.notifs-head { display: flex; align-items: center; gap: 14px; padding: 10px 14px; border-bottom: 1px solid var(--line); flex: none; }
+.notifs-head h1 { flex: 1; margin: 0; font: 700 1rem/1.2 var(--f-body); }
+.desk { display: inline-flex; align-items: center; gap: 7px; color: var(--text-2); font-size: var(--fs-xs); cursor: pointer; }
+.desk input { accent-color: var(--sora); width: 15px; height: 15px; margin: 0; }
+.notifs-list {
+  list-style: none; margin: 0; padding: 8px; overflow-y: auto; min-height: 0; flex: 1 1 auto;
+  scrollbar-width: thin; scrollbar-color: var(--line-2) transparent;
+}
+.notifs-list a {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1px 12px; padding: 9px 12px;
+  border-radius: var(--r-sm); text-decoration: none; font-size: var(--fs-sm);
+}
+.notifs-list a:hover { background: var(--surface-2); }
+.notifs-list .unread a { background: color-mix(in srgb, var(--sora) 12%, transparent); }
+.notifs-list b { grid-column: 1 / -1; line-height: 1.35; }
+.n-kind { font-size: .6875rem; font-weight: 700; color: var(--muted); }
+.k-episode .n-kind { color: var(--shiro); }
+.k-premiere .n-kind { color: var(--crown); }
+.k-news .n-kind, .k-merch .n-kind { color: var(--sora); }
+.n-body { grid-column: 1 / -1; color: var(--text-2); font-size: var(--fs-xs); }
+.notifs-list time { font: 500 .6875rem var(--f-data); color: var(--muted); }
+
 /* ---------- karty ---------- */
 .grid {
   display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px;

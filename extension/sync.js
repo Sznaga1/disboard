@@ -1,7 +1,7 @@
 'use strict';
 /* ==========================================================================
    Disboard — rozszerzenie: logowanie Google, lista w chmurze (Firestore REST),
-   zmiany „+1 / −1”, dane o emisji z AniList i liczba na ikonce.
+   zmiany „+1 / −1”, powiadomienia, dane o emisji z AniList i liczba na ikonce.
 
    Zasady bezpieczeństwa listy (takie same jak w js/cloud.js na stronie):
    • lista w chmurze: users/{uid}/data/state (opis: rev, parts) +
@@ -69,12 +69,12 @@ const Sync = (() => {
       uid: d.localId, email: d.email || '', name: d.displayName || d.fullName || '', photo: d.photoUrl || '',
       idToken: d.idToken, refreshToken: d.refreshToken, exp: Date.now() + Number(d.expiresIn || 3600) * 1000,
     };
-    await set({ auth, cache: null, view: null, lastSync: 0, error: null });
+    await set({ auth, cache: null, view: null, lastSync: 0, error: null, notifSeen: null });
     return auth;
   }
 
   async function signOut() {
-    await store.remove(['auth', 'cache', 'view', 'pending', 'lastSync', 'error']);
+    await store.remove(['auth', 'cache', 'view', 'pending', 'lastSync', 'error', 'notifSeen']);
   }
 
   async function token(force = false) {
@@ -213,8 +213,10 @@ const Sync = (() => {
     await set({ view: viewOf(JSON.parse(canon), meta.rev), lastSync: Date.now(), error: null });
   }
 
-  /* ---------- zmiany „+1 / −1” ---------- */
+  /* ---------- zmiany: „+1 / −1”, przeczytane powiadomienia, nowe odcinki ---------- */
   function applyOne(op) {
+    if (op.k === 'read') return { op, result: C.Lib.markRead(op.ids) ? 'ok' : 'nochange' };
+    if (op.k === 'aired') return { op, result: C.Lib.noteAired(C.Lib.get(op.m), op.ep) ? 'ok' : 'nochange' };
     const e = C.Lib.get(op.id);
     if (!e) return { op, result: 'missing' };
     const last = C.Lib.lastEp(e);
@@ -364,9 +366,12 @@ const Sync = (() => {
         next: m.nextAiringEpisode || null,
         format: m.format || null,
         upd: e.updatedAt || 0,
+        adult: !!m.isAdult,
+        noted: e.lastAiredNotified ?? null,
       };
     });
-    return { rev, at: Date.now(), skipFiller: !!S.settings.skipFiller, theme: S.settings.theme || 'disboard', items };
+    const notifs = S.notifs.filter((n) => S.settings.notifyKinds[n.kind] !== false);
+    return { rev, at: Date.now(), skipFiller: !!S.settings.skipFiller, theme: S.settings.theme || 'disboard', items, notifs };
   }
 
   /* ---------- emisja z AniList (świeższa niż zapisana na liście) ---------- */
@@ -374,7 +379,8 @@ const Sync = (() => {
     const view = await get('view');
     const old = (await get('airing')) || { at: 0, map: {} };
     if (!view || (!force && Date.now() - old.at < AIRING_EVERY)) return old;
-    const ids = view.items.filter((i) => i.status === 'watching' || i.status === 'paused').map((i) => i.id);
+    const ids = view.items.filter((i) => i.status === 'watching' || i.status === 'paused'
+      || (i.status === 'planning' && (i.mstatus === 'RELEASING' || i.mstatus === 'NOT_YET_RELEASED'))).map((i) => i.id);
     const map = {};
     for (let i = 0; i < ids.length; i += 50) {
       const res = await call('https://graphql.anilist.co', {
@@ -395,7 +401,7 @@ const Sync = (() => {
     return airing;
   }
 
-  /* ---------- liczby do okienka i ikonki (te same co w popup.js) ---------- */
+  /* ---------- liczby do okienka (te same co w popup.js) ---------- */
   function airInfo(item, airing) {
     const a = (airing && airing.map && airing.map[item.id]) || null;
     const status = (a && a.status) || item.mstatus;
@@ -411,23 +417,58 @@ const Sync = (() => {
     return { status, next, total, aired, fresh, behind };
   }
 
-  async function badge() {
-    const [view, airing, pending, auth] = await Promise.all([get('view'), get('airing'), get('pending'), get('auth')]);
-    let text = '';
-    if (!auth) text = '';
-    else if (view) {
-      const n = view.items.filter((i) => i.status === 'watching' && airInfo(i, airing).fresh > 0).length;
-      text = n ? String(n) : '';
+  /* ---------- powiadomienia ---------- */
+  // odcinki, które wyszły przy zamkniętej stronie: powiadomienie dopisujemy do listy
+  // w chmurze (ten sam kod i klucz co na stronie), więc strona i telefon go nie powtórzą
+  async function queueAired() {
+    const [view, airing, pending = []] = await Promise.all([get('view'), get('airing'), get('pending')]);
+    if (!view) return 0;
+    const add = [];
+    for (const i of view.items) {
+      if ((i.status !== 'watching' && i.status !== 'planning') || i.adult || i.noted == null) continue;
+      const { aired } = airInfo(i, airing);
+      if (aired == null || aired <= i.noted || aired <= i.progress) continue;
+      if (pending.some((p) => p.k === 'aired' && p.m === i.id && p.ep === aired)) continue;
+      add.push({ k: 'aired', m: i.id, ep: aired, key: crypto.randomUUID(), t: Date.now() });
     }
+    if (add.length) await set({ pending: [...pending, ...add] });
+    return add.length;
+  }
+
+  const unread = (view, pending) => {
+    const done = new Set((pending || []).filter((p) => p.k === 'read').flatMap((p) => p.ids));
+    return ((view && view.notifs) || []).filter((n) => !n.read && !done.has(n.id));
+  };
+
+  // dymki na pulpicie: każde zdarzenie najwyżej raz (po kluczu zdarzenia, bo przy łączeniu
+  // urządzeń może zostać kopia z innym id); przy pierwszym uruchomieniu nic nie wyskakuje
+  async function announce() {
+    const [view, seen, pending, off] = await Promise.all([get('view'), get('notifSeen'), get('pending'), get('deskOff')]);
+    if (!view || !view.notifs) return;
+    const mark = (n) => n.key || n.id;
+    const known = new Set(seen || []);
+    const fresh = seen ? unread(view, pending).filter((n) => !known.has(mark(n))) : [];
+    await set({ notifSeen: [...new Set([...view.notifs.map(mark), ...known])].slice(0, 600) });
+    if (off || !fresh.length) return;
+    const show = (id, title, message) => chrome.notifications.create(id, { type: 'basic', iconUrl: 'icons/icon-192.png', title, message });
+    if (fresh.length <= 3) for (const n of fresh) await show(`n:${n.id}`, n.title, n.body || '');
+    else await show('n:many', `Nowe powiadomienia: ${fresh.length}`, fresh.slice(0, 3).map((n) => n.title).join('\n'));
+  }
+
+  // liczba na ikonce = nieprzeczytane powiadomienia, tak jak na dzwonku strony
+  async function badge() {
+    const [view, pending, auth] = await Promise.all([get('view'), get('pending'), get('auth')]);
+    const n = auth ? unread(view, pending).length : 0;
+    let text = n > 99 ? '99+' : n ? String(n) : '';
     if (pending && pending.length) text = text || '…';
     await chrome.action.setBadgeText({ text });
     await chrome.action.setBadgeBackgroundColor({ color: '#ff4f8b' });
     if (chrome.action.setBadgeTextColor) await chrome.action.setBadgeTextColor({ color: '#ffffff' });
-    await chrome.action.setTitle({ title: text && text !== '…' ? `Disboard — nowe odcinki w ${text} ${Number(text) === 1 ? 'serii' : 'seriach'}` : 'Disboard' });
+    await chrome.action.setTitle({ title: n ? `Disboard — nieprzeczytane powiadomienia: ${n}` : 'Disboard' });
   }
 
   return {
-    SITE, signIn, signOut, sync, applyPending, refreshAiring, badge, airInfo, SYNC_EVERY,
+    SITE, signIn, signOut, sync, applyPending, refreshAiring, queueAired, announce, badge, airInfo, SYNC_EVERY,
     _test: { readMeta, readList, writeList, applyOne, viewOf, CFG },
   };
 })();

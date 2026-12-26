@@ -411,7 +411,20 @@ function mergeNotifs(b = [], m = [], t = []) {
   const out = t.map((n) => { const x = mine.get(n.id); return x && x.read && !n.read ? { ...n, read: true } : n; });
   const theirs = new Set(t.map((n) => n.id));
   for (const n of m) if (!theirs.has(n.id) && !inBase.has(n.id)) out.push(n);
-  return out.sort((x, y) => y.t - x.t).slice(0, 200);
+  return dedupeNotifs(out).sort((x, y) => y.t - x.t).slice(0, 200);
+}
+// telefon, komputer i rozszerzenie potrafią wykryć to samo zdarzenie, zanim się zsynchronizują.
+// Zostaje najstarsze (na każdym urządzeniu to samo), przeczytane, jeśli przeczytano którekolwiek.
+// Powiadomienia sprzed dodania pola key porównujemy po treści.
+function dedupeNotifs(list) {
+  const byWhat = new Map();
+  for (const n of [...list].sort((x, y) => (x.t - y.t) || (String(x.id) < String(y.id) ? -1 : 1))) {
+    const what = n.key || [n.kind, n.title, n.body, n.link].join('|');
+    const had = byWhat.get(what);
+    if (!had) byWhat.set(what, n);
+    else if (n.read && !had.read) byWhat.set(what, { ...had, read: true });
+  }
+  return [...byWhat.values()];
 }
 function mergeStates(b, m, t) {
   b = b || {};

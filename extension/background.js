@@ -1,7 +1,7 @@
 'use strict';
 /* Disboard — rozszerzenie, część działająca w tle: zapisuje zmiany z okienka
    (okienko może się zamknąć zaraz po kliknięciu „+1”), co 15 minut sprawdza
-   listę i emisję odcinków, ustawia liczbę na ikonce. */
+   listę i emisję odcinków, pokazuje powiadomienia i ustawia liczbę na ikonce. */
 importScripts('core.js', 'sync.js');
 
 let chain = Promise.resolve();
@@ -20,6 +20,8 @@ async function refresh({ force = false } = {}) {
     if (pending.length) await Sync.applyPending();
     else if (force || Date.now() - lastSync > Sync.SYNC_EVERY) await Sync.sync();
     await Sync.refreshAiring(force).catch(() => {});
+    if (await Sync.queueAired()) await Sync.applyPending();
+    await Sync.announce();
     await remember(null);
   } catch (e) {
     await remember(e);
@@ -56,6 +58,7 @@ chrome.runtime.onMessage.addListener((msg, _sender, reply) => {
   const run = {
     refresh: () => queue(() => refresh({ force: !!msg.force })),
     step: () => step({ id: msg.id, from: msg.from, d: msg.d }),
+    read: () => step({ k: 'read', ids: msg.ids }),
     signin: () => queue(async () => {
       try {
         await Sync.signIn();
@@ -69,6 +72,15 @@ chrome.runtime.onMessage.addListener((msg, _sender, reply) => {
   if (!run) return false;
   run().then(reply, (e) => reply({ ok: false, error: e.message }));
   return true; // odpowiedź przyjdzie później
+});
+
+// klik w powiadomienie otwiera to, czego dotyczy, i oznacza je jako przeczytane
+chrome.notifications.onClicked.addListener(async (id) => {
+  chrome.notifications.clear(id);
+  const { view } = await chrome.storage.local.get('view');
+  const n = ((view && view.notifs) || []).find((x) => `n:${x.id}` === id);
+  await chrome.tabs.create({ url: Sync.SITE + (n && /^#\//.test(n.link || '') ? n.link : '') });
+  if (n && !n.read) await step({ k: 'read', ids: [n.id] });
 });
 
 chrome.alarms.onAlarm.addListener((a) => { if (a.name === 'tick') queue(() => refresh()); });

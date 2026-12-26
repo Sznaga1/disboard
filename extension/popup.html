@@ -27,6 +27,10 @@
       <a class="icon-btn" id="open" title="Otwórz Disboard" aria-label="Otwórz Disboard" target="_blank" rel="noopener">
         <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a>
+      <button class="icon-btn bell" id="bell" title="Powiadomienia" aria-label="Powiadomienia" aria-expanded="false" aria-controls="notifs" hidden>
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 1 1 12 0v5l1.5 2h-15zM10 20.5a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="bell-count" id="bell-count" hidden></span>
+      </button>
       <button class="acct" id="account" title="Konto" aria-label="Konto" aria-expanded="false" hidden>
         <img id="acct-photo" alt="" referrerpolicy="no-referrer" hidden>
         <svg id="acct-icon" class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21a8 8 0 0 1 16 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
@@ -46,6 +50,15 @@
     <p>Zaloguj się tym samym kontem Google, co w Disboard. Rozszerzenie pokaże, co oglądasz, i zapisze kolejne odcinki prosto na Twojej liście.</p>
     <button class="btn" id="signin-btn">Zaloguj przez Google</button>
     <p class="hint">Otworzy się okno Google. Po zalogowaniu kliknij ikonę Disboard jeszcze raz.</p>
+  </section>
+
+  <section class="notifs" id="notifs" aria-labelledby="notifs-h" hidden>
+    <header class="notifs-head">
+      <h1 id="notifs-h">Powiadomienia</h1>
+      <label class="desk"><input type="checkbox" id="desk"> Pokazuj też na pulpicie</label>
+      <button class="btn ghost sm" id="notifs-close" type="button">Wróć do listy</button>
+    </header>
+    <ul class="notifs-list" id="notifs-list"></ul>
   </section>
 
   <main id="main" hidden>
