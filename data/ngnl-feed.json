@@ -1,29 +1,33 @@
 {
- "generatedAt": "2026-12-27T05:59:17.595Z",
+ "generatedAt": "2026-12-27T15:26:45.428Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 100,
+   "added": 77
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 100,
+   "added": 26
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 48,
+   "added": 33
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 100,
+   "added": 21
   },
   {
    "id": "ann",
@@ -605,6 +609,18 @@
    "kind": "news"
   },
   {
+   "id": "1ca4a71bdadfe02d",
+   "title": "【ラノベ名作タイトルをチェック】『ノゲノラ』＝『ノーゲーム・ノーライフ』、『ささピー』＝『佐々木とピーちゃん』、『まおリト』＝『魔王様、リトライ！』など、ライトノベルがKindle+で読み放題！ 2枚目/全5枚 1466682",
+   "date": "2026-12-11T08:00:00.000Z",
+   "summary": "",
+   "source": "ダ・ヴィンチWeb",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mUEJhQk9KNVVraVNZRGZTdk5GYklOZkVvTUZ6bkp3VnREblpxZ21jMkNaZVJZUmN0OTdmZlJJblRrekhzRFJTblY1elQ0RXVMRnJ1bThlUlgwZlcwY2Rj?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "590e6c4a7147854f",
    "title": "『ノーゲーム・ノーライフ』より、数量限定の「白」デスクセットをはじめ、オールプリントTシャツ、パスケースが登場！コミケ",
    "date": "2026-12-11T04:51:39.000Z",
@@ -922,7 +938,7 @@
    "date": "2026-12-09T08:00:00.000Z",
    "summary": "",
    "source": "ニコニコニュース",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85Z2txV0NqQ2ZoOHMybFBVUjRXMlBvMjVsbW5hTWpKb1dia21XdThQZ2lBZmM0bU5mU3RyQkpkQVc5YjhpNFQ4el95VjhnRUJJZEd2SXg3aEN0NWF0Y3lJb0xSUEJPUnY5T2VMNkptdw?oc=5",
    "image": null,
    "price": null,
@@ -1620,6 +1636,18 @@
    "source": "ライブドアニュース",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CdFUyekpyUlE3dXB6RUZ3WjZ4TkhObDliTXBkMGNkNGNKaUF0T3lKOTUycUJTQTFyX21zR3pxWVlpaldnNENSS2toVjh1MS1TVExjNXpib19WYUJHOENWMEpLZU9jTGs4QzVsY2w5WHF1bGFtMlYzbERVYzk?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "ca5768b776f44e5f",
+   "title": "【画像】カラフルな髪をなびかせ、宙を舞う！「ノーゲーム・ノーライフ ジブリール バニーVer.」【あみあみ展示撮り下ろし】MF文庫J「夏の学園祭2023」の描き下ろしイラストを立体化 8/15",
+   "date": "2026-11-08T08:00:00.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBxZWxCczkxQWxpRmZOeVRKVVFfb1lYX052ZEQtU1QxeldQVkszSHZsOUVNQkE1LXQyM2Z1cG1fREI1anlnQWdhYTF2QnE5S0JkbVJYNTZLb25TdzlRSTM3TlFvMkUyX0ZNTVNRamVvM0lMbkgwdzZ0dVFLRlQ?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -3612,30 +3640,6 @@
    "source": "PR TIMES",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aZTZ5ZlZONlZIZFpnYUpSanFUaC1GOXhwb09telNlTXZCUWxYdXRuLWozTjNOVVdZdklpODhORDdnQUZsWVcxNkc3T25HRG13WHdQcmJ3Rkl5bXN3Z1Z1d0hnMzcwWEx4U3c?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "0aab2de05aade56a",
-   "title": "【『魔王の塔』攻略は後半戦へ！】小説『ノーゲーム・ノーライフ』待望の第13巻は4月24日（金）発売！",
-   "date": "2026-04-24T07:00:00.000Z",
-   "summary": "",
-   "source": "KADOKAWAグループ ポータルサイト",
-   "via": "Google News (JP)",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdjZnSWw3VTBhY29nMzFQUS13ZjYwcGFhZkdzcjZwaWYzbUs5cmhoSlNNbjFKU1dGLXRiNF9PcndiSG5JS0t4aExVMy0yQUZWb0dnbzBkM2ljWWVWSmxDOVdfLTJtU1VvTFBsaTdGUW05bF9wb04tN2N2WExfd0FXdm8ycmY?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "af1363d0aef1bfb5",
-   "title": "3年ぶりの最新刊！「ノーゲーム・ノーライフ13 ゲーマー兄妹たちは『魔王』を討つ（すくう）ようです」が本日発売",
-   "date": "2026-04-24T07:00:00.000Z",
-   "summary": "",
-   "source": "ライブドアニュース",
-   "via": "Google News (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BVm55VlQ4eUtBeTVNSGt0ZzRta3JCTlN0YUVEQnlPWFpBbEFnRndZX001VjEyUDZaM3pCUjdNTHF6WHVUbUoweVNrOW1wMXQ3ZDJOYUFwVXdKR0xfSG93?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
