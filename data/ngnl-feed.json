@@ -1,33 +1,29 @@
 {
- "generatedAt": "2026-12-26T23:44:57.597Z",
+ "generatedAt": "2026-12-27T05:59:17.595Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
-   "ok": true,
-   "count": 100,
-   "added": 77
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
-   "ok": true,
-   "count": 100,
-   "added": 21
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
-   "ok": true,
-   "count": 48,
-   "added": 33
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
-   "ok": true,
-   "count": 100,
-   "added": 23
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "id": "ann",
