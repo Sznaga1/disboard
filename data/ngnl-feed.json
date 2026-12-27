@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T15:26:45.428Z",
+ "generatedAt": "2026-12-27T20:45:35.162Z",
  "sources": [
   {
    "id": "gnews-en",
@@ -13,13 +13,13 @@
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 26
+   "added": 20
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 48,
+   "count": 49,
    "added": 33
   },
   {
@@ -27,7 +27,7 @@
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 21
+   "added": 24
   },
   {
    "id": "ann",
@@ -148,6 +148,18 @@
    "source": "Dellows News",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE55TEFqMW9LVnVYOXF1UVNsbEd2TWpYWV83Mi1TUWJZQmtJUFR6ZFR6ZGNjTWQtV0JMQ0wzZWlGdF9JVlgwNVZN?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "eaeba6f4dc6ad818",
+   "title": "『ノーゲーム・ノーライフ』から「arma bianca」 × 「アニメイト」の共同ブランド「arti-mate」によるオリジナルアパレル、雑貨のアニメイト限定販売が決定！",
+   "date": "2026-12-24T03:00:00.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0QlpmejZINTZnSmd1blBMLWtta0JYMy1EanBWX29kZmptTWhhM0U4OGpGNjNKc1c1TFdqYUJ6V2poQVBDbmt6dEZ5YkNCRVI1WFB3d0MxN09EaGpKT2pjd0JQQVd3VEtoMDhka1cwQ25iODB6SVNFSzZqN0o?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -333,6 +345,30 @@
    "kind": "merch"
   },
   {
+   "id": "f6a6e61875512875",
+   "title": "『ノーゲーム・ノーライフ ゼロ』のトレーディング場面写グリッター缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+   "date": "2026-12-15T08:00:00.000Z",
+   "summary": "",
+   "source": "インサイド",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xUXV3MkE2U2phRTJYQUdldGxSelJUNUl5bWRvRk9jdUotLUt2amt5S3Rhb0VMb0tGWS10V3dpTjJiMEJ1MzFSYUF2aTlUZ3lvUF9LR0RHNDVkUWROS0cxSWlrbGtqc3hVSE40Sm8zTU9HZw?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "31790b25b5bc129d",
+   "title": "『ノーゲーム・ノーライフ』のトレーディング 『 』 場面写メタリック缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+   "date": "2026-12-15T08:00:00.000Z",
+   "summary": "",
+   "source": "インサイド",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Qb1pKcF9GLU1wVDAzN2VGWll0VVlIMFZzNWp5LUhHckhFUlJYcnEwdEVlMFV5ZlRVa2hjUkZhWjFIYkF5VmRkZzg5Sk82U3dueFVRbjRNblpGaG9ybDg1Y3dxNnpfbjd3dXhvZ0NaV0RvZw?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
    "id": "792e6dfc149340c6",
    "title": "『ノーゲーム・ノーライフ ゼロ』のトレーディング場面写グリッター缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
    "date": "2026-12-15T06:00:30.000Z",
@@ -393,18 +429,6 @@
    "kind": "merch"
   },
   {
-   "id": "f6a6e61875512875",
-   "title": "『ノーゲーム・ノーライフ ゼロ』のトレーディング場面写グリッター缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
-   "date": "2026-12-15T01:04:47.000Z",
-   "summary": "",
-   "source": "インサイド",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xUXV3MkE2U2phRTJYQUdldGxSelJUNUl5bWRvRk9jdUotLUt2amt5S3Rhb0VMb0tGWS10V3dpTjJiMEJ1MzFSYUF2aTlUZ3lvUF9LR0RHNDVkUWROS0cxSWlrbGtqc3hVSE40Sm8zTU9HZw?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
    "id": "c9fd1f639bbd0f44",
    "title": "『ノーゲーム・ノーライフ』のトレーディング 『 』 場面写メタリック缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
    "date": "2026-12-15T01:00:51.000Z",
@@ -424,18 +448,6 @@
    "source": "Dellows News",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1SZnVLeU5CUHI3TVdhV0NtdUZWWXUtZjM3eDhuOWJvdFB0VEdlOHZJUVlIemdhdzNOYnVZYTFiWEI4dXdtWG1v?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "31790b25b5bc129d",
-   "title": "『ノーゲーム・ノーライフ』のトレーディング 『 』 場面写メタリック缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
-   "date": "2026-12-15T01:00:51.000Z",
-   "summary": "",
-   "source": "インサイド",
-   "via": "Google News (JP)",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Qb1pKcF9GLU1wVDAzN2VGWll0VVlIMFZzNWp5LUhHckhFUlJYcnEwdEVlMFV5ZlRVa2hjUkZhWjFIYkF5VmRkZzg5Sk82U3dueFVRbjRNblpGaG9ybDg1Y3dxNnpfbjd3dXhvZ0NaV0RvZw?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -3628,18 +3640,6 @@
    "source": "Anime Corner",
    "via": "Google News (EN)",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1MVEFWODVjRUh1UlNOdXdhM01tNDNnTDIyUDk5cXhmbVl4YjZaQ3V3Q1A0d0pmWHRoZnkzbEFfZXR5d1JQZDZ5MFE2Sl9EWjRDMHZXb3k1OHJna2NudUpYekhKOEpCYk5sNEV2WDlnOW44Rkxwcm0tMlNvZi1NUQ?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "ac7d080f19bd0874",
-   "title": "【『魔王の塔』攻略は後半戦へ！】小説『ノーゲーム・ノーライフ』待望の第13巻は4月24日（金）発売！",
-   "date": "2026-04-24T07:00:00.000Z",
-   "summary": "",
-   "source": "PR TIMES",
-   "via": "Google News (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aZTZ5ZlZONlZIZFpnYUpSanFUaC1GOXhwb09telNlTXZCUWxYdXRuLWozTjNOVVdZdklpODhORDdnQUZsWVcxNkc3T25HRG13WHdQcmJ3Rkl5bXN3Z1Z1d0hnMzcwWEx4U3c?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
