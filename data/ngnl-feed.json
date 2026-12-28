@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T20:45:35.162Z",
+ "generatedAt": "2026-12-28T06:55:03.851Z",
  "sources": [
   {
    "id": "gnews-en",
@@ -13,21 +13,21 @@
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 20
+   "added": 26
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 49,
-   "added": 33
+   "count": 50,
+   "added": 34
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 24
+   "added": 22
   },
   {
    "id": "ann",
@@ -208,18 +208,6 @@
    "source": "PR TIMES",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lZFZsRlpjRUR6VHdoaUgtdzdNNkF1VGIyZkpVbmxNdUNaak91WHA2YmtxSFpUSEprekRncUp2bERlTFRtTGoxX1lTMTA2dEhVZ3BDdXZvdTlnS21PWVJ5RzB2S2xYTkl6VFVj?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "264278facf8cf22a",
-   "title": "「ノーゲーム・ノーライフ」白のデスクセット、12月17日予約開始",
-   "date": "2026-12-18T13:20:27.000Z",
-   "summary": "",
-   "source": "Dellows News",
-   "via": "Google News (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAtdUQwYVAtbDJsVDQwUnFsWHZOSlBpTFl5Z05oU0VPN3piM2F3YV9HU1BxMFRuM1lERTROSUpMV1FuOFZDZ1A4?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -664,6 +652,18 @@
    "source": "ニコニコニュース",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qVHpMaE9sbUtwZXREUm1tNE9rX1NKWGRGenk1YmZwTEhuQjZqd1pPT09SWVVsYUkzblQySk5PZkhySDREMWZyWTdSc1ZNaHMtSmstRg?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "264278facf8cf22a",
+   "title": "「ノーゲーム・ノーライフ」白のデスクセット、12月17日予約開始",
+   "date": "2026-12-11T03:24:41.000Z",
+   "summary": "",
+   "source": "Dellows News",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAtdUQwYVAtbDJsVDQwUnFsWHZOSlBpTFl5Z05oU0VPN3piM2F3YV9HU1BxMFRuM1lERTROSUpMV1FuOFZDZ1A4?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -1348,6 +1348,18 @@
    "source": "オリコンニュース",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzendGYkJyWUZZZldfeERCR2UwMXNvbDVuNHp3a3BIM2VMYlRYR0pDSXhFLWN5U29FNWNpRjRxbHFvMFhzSVNnOE1wVmpPc1ZxUEg0c0tfRmdVQQ?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "8a742accedd86549",
+   "title": "『ノーゲーム・ノーライフ』の描き下ろし 白 F3号キャンバスボード、描き下ろし 白 ミニのぼりの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて | 株式会社arma biancaのプレスリリース",
+   "date": "2026-11-24T08:00:00.000Z",
+   "summary": "",
+   "source": "PR TIMES",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxbC1aYWNTeDNKbFFfUkNaTjgybWp1aTQtVmpzUlV5QlZSbW9PS2lhTkdOcDg0RHFtWm5vaVJDMHlweExVck1WaVZYeFQ1MlFhY19tN2JZNVhzbW5scVZ3UlFDdktMRkVTcHI0?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -3628,18 +3640,6 @@
    "source": "IMDb",
    "via": "Google News (EN)",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94X3l2cDFzdHE1OUx5MGdZV1owajhwU3YwY1BWWUQ2ajhoUFd3MGh2VWtzUVN2QWFrSmU3dzRaR0YtQV9nNG1SeHQ4WEMzdmxRS0VGa3laOWJua29ySHFZSzdESmVoRUk?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "0c46af30a36bf27a",
-   "title": "No Game No Life Reveals New Trailer for Volume 13",
-   "date": "2026-04-24T07:00:00.000Z",
-   "summary": "",
-   "source": "Anime Corner",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1MVEFWODVjRUh1UlNOdXdhM01tNDNnTDIyUDk5cXhmbVl4YjZaQ3V3Q1A0d0pmWHRoZnkzbEFfZXR5d1JQZDZ5MFE2Sl9EWjRDMHZXb3k1OHJna2NudUpYekhKOEpCYk5sNEV2WDlnOW44Rkxwcm0tMlNvZi1NUQ?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
