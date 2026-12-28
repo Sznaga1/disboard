@@ -1,33 +1,33 @@
 {
- "generatedAt": "2026-12-28T06:55:03.851Z",
+ "generatedAt": "2026-12-28T19:13:02.074Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 77
+   "added": 76
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 26
+   "added": 27
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 50,
-   "added": 34
+   "count": 49,
+   "added": 33
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 22
+   "added": 23
   },
   {
    "id": "ann",
@@ -160,6 +160,30 @@
    "source": "ライブドアニュース",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0QlpmejZINTZnSmd1blBMLWtta0JYMy1EanBWX29kZmptTWhhM0U4OGpGNjNKc1c1TFdqYUJ6V2poQVBDbmt6dEZ5YkNCRVI1WFB3d0MxN09EaGpKT2pjd0JQQVd3VEtoMDhka1cwQ25iODB6SVNFSzZqN0o?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "4ee3324f99b6acd3",
+   "title": "『ノーゲーム・ノーライフ』から「arma bianca」 × 「アニメイト」の共同ブランド「arti-mate」によるオリジナルアパレル、雑貨のアニメイト限定販売が決定！",
+   "date": "2026-12-24T03:00:00.000Z",
+   "summary": "",
+   "source": "イザ！",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pTm1LZElXdTF4V0JKbnlvekhTVmJHRjVyUElHSy1HNU5RVUsycWJYVnZxSWR6VURJZ1BlQUhJdGI1ckJHSk1VMXFSMGhfTFQ0eFF6a09nREhicG1EMzlNNWlwa3l5c0JvQkF3VjdYekN6NF9IUFBMN3NR?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "ad8bc9fa878a368f",
+   "title": "【画像】『ノーゲーム・ノーライフ』から「arma bianca」 × 「アニメイト」の共同ブランド「arti-mate」によるオリジナルアパレル、雑貨のアニメイト限定販売が決定！ 8/11 - ライブドアニュース",
+   "date": "2026-12-24T03:00:00.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5xY2V4NDZEcUItNVVZOWpDSVJablNlNWRtR2NMaFBfM0Y3dUU0ZlczcTNoVl9qRXMxYUZGcm5GRVlaT3FqU2xydzEwTlIySVZCdEx0T0R1QjBObWhQcThORUl1ZzBPNmNoME01LVRZZGpRNmhIYVFv?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -1346,7 +1370,7 @@
    "date": "2026-11-24T08:00:00.000Z",
    "summary": "",
    "source": "オリコンニュース",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzendGYkJyWUZZZldfeERCR2UwMXNvbDVuNHp3a3BIM2VMYlRYR0pDSXhFLWN5U29FNWNpRjRxbHFvMFhzSVNnOE1wVmpPc1ZxUEg0c0tfRmdVQQ?oc=5",
    "image": null,
    "price": null,
@@ -1358,7 +1382,7 @@
    "date": "2026-11-24T08:00:00.000Z",
    "summary": "",
    "source": "PR TIMES",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxbC1aYWNTeDNKbFFfUkNaTjgybWp1aTQtVmpzUlV5QlZSbW9PS2lhTkdOcDg0RHFtWm5vaVJDMHlweExVck1WaVZYeFQ1MlFhY19tN2JZNVhzbW5scVZ3UlFDdktMRkVTcHI0?oc=5",
    "image": null,
    "price": null,
@@ -3616,30 +3640,6 @@
    "source": "アニメイトタイムズ",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCUGZDV0pDYm5FWTEyTVpkXy1oVG9vREhyTl9qZjZMa1JoT0R0bW90N2ZKSWloMzBXT2pPM2k3SFI4OWZoOHcxcWdwcGtVSTNWNTRfOGlhaUhQQkRjcXFmMXlHbnVjcW8zMkpB?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "f7597ef9c8de67fc",
-   "title": "No Game, No Life Chapter 2: Eastern Union Manga Resumes After 16 Months",
-   "date": "2026-04-27T07:00:00.000Z",
-   "summary": "",
-   "source": "Anime News Network",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcmJzQ3g3NDNVZW9IWjg2bEhTbEtaVEgybzdnVUdUeWQwVFgxNE16Zjh0RHJpdnRwUW1Ld2JpSUdSSW5yenY3Umw0Z01LejJMa25XOWVKTW1QU3JrWDZUd29lem9ORUV4YTR6MlhiQTFhWmpJQ3NnR1p6eS1VTURSSjN6anUzY0FNb3NhMVVlamxocF96ODVwRDNmWHpyTUpBTGE0bXZEZmNKQnpWUjFvS0RqeGRINTBrTURiR2hKVkhrMXg4?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "cd18f653bbf826d4",
-   "title": "No Game No Life Fans Call Out Claims Over Season 2 Announcement 'Leak'",
-   "date": "2026-04-26T02:57:51.000Z",
-   "summary": "",
-   "source": "IMDb",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94X3l2cDFzdHE1OUx5MGdZV1owajhwU3YwY1BWWUQ2ajhoUFd3MGh2VWtzUVN2QWFrSmU3dzRaR0YtQV9nNG1SeHQ4WEMzdmxRS0VGa3laOWJua29ySHFZSzdESmVoRUk?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
