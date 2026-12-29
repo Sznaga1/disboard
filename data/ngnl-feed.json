@@ -1,33 +1,33 @@
 {
- "generatedAt": "2026-12-28T19:13:02.074Z",
+ "generatedAt": "2026-12-29T03:02:54.238Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 76
+   "added": 77
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 27
+   "added": 19
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 49,
-   "added": 33
+   "count": 50,
+   "added": 35
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 23
+   "added": 28
   },
   {
    "id": "ann",
@@ -148,6 +148,18 @@
    "source": "Dellows News",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE55TEFqMW9LVnVYOXF1UVNsbEd2TWpYWV83Mi1TUWJZQmtJUFR6ZFR6ZGNjTWQtV0JMQ0wzZWlGdF9JVlgwNVZN?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "f66ce613c909e9d7",
+   "title": "『ノーゲーム・ノーライフ』から「arma bianca」 × 「アニメイト」の共同ブランド「arti-mate」によるオリジナルアパレル、雑貨のアニメイト限定販売が決定！",
+   "date": "2026-12-24T03:00:02.000Z",
+   "summary": "",
+   "source": "PR TIMES",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55dmVUYlFhYkN5dE1td0czcFpuTzVOWkFRTGhEY3FCYWtMUi1mX1lzdkE3OXVqNjhmanJlUF9tT19CTHRnajAtaEZtOUhBYlBfZklvaXY3eFg3WmJVNlFrZGV5bk85alBqLVFj?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -362,7 +374,7 @@
    "date": "2026-12-15T08:00:00.000Z",
    "summary": "",
    "source": "インサイド",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xUXV3MkE2U2phRTJYQUdldGxSelJUNUl5bWRvRk9jdUotLUt2amt5S3Rhb0VMb0tGWS10V3dpTjJiMEJ1MzFSYUF2aTlUZ3lvUF9LR0RHNDVkUWROS0cxSWlrbGtqc3hVSE40Sm8zTU9HZw?oc=5",
    "image": null,
    "price": null,
@@ -1994,7 +2006,7 @@
    "date": "2026-11-06T08:00:00.000Z",
    "summary": "",
    "source": "玩具人 TOY PEOPLE",
-   "via": "Google News: merch (EN)",
+   "via": "Google News (EN)",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9veE5CU2dXQ002ZWRzU21ralNEOE9ocXRwcnBzWTgtNzh4OGtDZkEwUFhEZVpfVWZQb0FBekhuLXVnZUlkeV9Qb0FFVElwV2xC?oc=5",
    "image": null,
    "price": null,
@@ -3628,18 +3640,6 @@
    "source": "アニメイトタイムズ",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZUkxScTk5Nm0tQzFzT3ZZTkstOEZtaE50em54emRKaGtMblVOX3ZLbHAtbmZWcDFFamRDR090M3B0SE5wWGNRUnB4bEtkNktxRV92b25oWWIxSEM2RTg4WVIzZkZ2THBIQ19mbEtVTVM2dw?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "db8c178ebd5fb114",
-   "title": "「「ノーゲーム・ノーライフ」PALE TONE series ポップアップストア」が開催中［今日のアニメイト池袋本店］",
-   "date": "2026-05-01T07:00:00.000Z",
-   "summary": "",
-   "source": "アニメイトタイムズ",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCUGZDV0pDYm5FWTEyTVpkXy1oVG9vREhyTl9qZjZMa1JoT0R0bW90N2ZKSWloMzBXT2pPM2k3SFI4OWZoOHcxcWdwcGtVSTNWNTRfOGlhaUhQQkRjcXFmMXlHbnVjcW8zMkpB?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
