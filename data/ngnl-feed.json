@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T03:02:54.238Z",
+ "generatedAt": "2026-12-29T12:46:05.876Z",
  "sources": [
   {
    "id": "gnews-en",
@@ -13,21 +13,21 @@
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 19
+   "added": 28
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
    "count": 50,
-   "added": 35
+   "added": 34
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 28
+   "added": 24
   },
   {
    "id": "ann",
@@ -2229,6 +2229,18 @@
    "kind": "news"
   },
   {
+   "id": "aec75cb8d44299ee",
+   "title": "【画像】全高72cm、全幅110cmの等身大サイズ！「ノーゲーム・ノーライフ」より「白」が1/1スケールスタチューで登場価格は132万円 18/18",
+   "date": "2026-11-06T08:00:00.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zSHdGQVVscmFGZXhzd08tRlB5Q09TaE9XUXBONDRyZjJkTVJualktakE1ZVlEem1lWEZwbFFhaFBMcDd4OE5UZ004Rm5sT3g5WnBPeDhPd29qSTVVQ1hVNkJjR0Utck5sNTBOV0J2YkppQnd0eDYxa1dWVmY?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "f61b81d905b9407b",
    "title": "全高72cm、全幅110cmの等身大サイズ！「ノーゲーム・ノーライフ」より「白」が1/1スケールスタチューで登場 (HOBBY Watch)",
    "date": "2026-11-06T07:51:00.000Z",
@@ -2721,18 +2733,6 @@
    "kind": "news"
   },
   {
-   "id": "8a5fe157e93cc7f4",
-   "title": "ノーゲーム・ノーライフ #1【試し見#1 続きはABEMAビデオへ】",
-   "date": "2026-09-19T07:00:00.000Z",
-   "summary": "",
-   "source": "ABEMA",
-   "via": "Google News (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xRmktXy1OTWhROGZyWHdOYTl1ZjRRUFpoQUJFdXNveFF2Q01YbzdUSG9CVVJUWnRINUZ1NjM1b0lIdFdHQlhnZjg5MGFFVGhYM2VDTTNaQnEwOHVSUkRieDlPeE9DSjE0?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
    "id": "0d7b5047d9d56388",
    "title": "Prime 1 Studio Unveils Stunning 1:1 Scale Marin Kitagawa Statue from My Dress-Up Darling",
    "date": "2026-09-18T07:00:00.000Z",
@@ -2872,18 +2872,6 @@
    "source": "ABEMA",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Sa0dqYjdkQUx3OGZOYmtnSkZwck90cXRTZy0yeFB4dTlKQWluVndWYkNWZ1NYOHFvczRKRk5GYnV6dWt1MUhaa0M5X2xKT1VvZGRBOFNud3BIWE1ISjFOanJTR0dmWGNK?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "3d126d6f64adbfd1",
-   "title": "ノーゲーム・ノーライフ #1〜12【無料ビデオ2週間】",
-   "date": "2026-09-07T07:00:00.000Z",
-   "summary": "",
-   "source": "ABEMA",
-   "via": "Google News (JP)",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ub3MtVWxtTFllbV9TeDVhWnFkenJDdGdQak02U21Zb01oNnRSb196WnJSVDB6ZVpRTnpZcTM0VXZkelFTaVZjUmw3VXNVWkFxWG9EZmFuVGlhYWM4bEF4NzZFR2k4aTVjbUUySUc5MEs?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -3640,6 +3628,18 @@
    "source": "アニメイトタイムズ",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZUkxScTk5Nm0tQzFzT3ZZTkstOEZtaE50em54emRKaGtMblVOX3ZLbHAtbmZWcDFFamRDR090M3B0SE5wWGNRUnB4bEtkNktxRV92b25oWWIxSEM2RTg4WVIzZkZ2THBIQ19mbEtVTVM2dw?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "db8c178ebd5fb114",
+   "title": "「「ノーゲーム・ノーライフ」PALE TONE series ポップアップストア」が開催中［今日のアニメイト池袋本店］",
+   "date": "2026-05-01T07:00:00.000Z",
+   "summary": "",
+   "source": "アニメイトタイムズ",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCUGZDV0pDYm5FWTEyTVpkXy1oVG9vREhyTl9qZjZMa1JoT0R0bW90N2ZKSWloMzBXT2pPM2k3SFI4OWZoOHcxcWdwcGtVSTNWNTRfOGlhaUhQQkRjcXFmMXlHbnVjcW8zMkpB?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
