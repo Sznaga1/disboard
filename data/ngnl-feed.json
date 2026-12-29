@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T12:46:05.876Z",
+ "generatedAt": "2026-12-29T22:15:58.785Z",
  "sources": [
   {
    "id": "gnews-en",
@@ -13,7 +13,7 @@
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 28
+   "added": 23
   },
   {
    "id": "gnews-merch-en",
@@ -27,7 +27,7 @@
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 24
+   "added": 28
   },
   {
    "id": "ann",
@@ -232,6 +232,18 @@
    "source": "ニコニコニュース",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UOVZrbHFXU0E3TlhfSm5xODMxY3BtRjI2U1M5ZTNNbmd5UHJVNzM4VzROZnRyTXkxakZvRGFoUTZoZHBUVkFiM2M3a1Q4OVhnNmR5MlhoMWRWX2pxQmU1dDNYX0p1WGZESU12MFJJNHJxQTg?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "7f4ee931dd76eb6c",
+   "title": "「『ノーゲーム・ノーライフ』アニメイト先行予約キャンペーン」が開催決定！",
+   "date": "2026-12-19T20:25:47.000Z",
+   "summary": "",
+   "source": "PR TIMES",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQRkZ5ZHdfWC0zMVJueEF1eFU1YkpNdUtMNHhCWUE5RWV3elB3bjQybl9Ec1h0bjFWR28zcFhDRUJRYVVjc3RuVl9BVl9va1JrSUVrWjNubVdFcDF0TXdEbUpNbXdIYzlPdzZF?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -2006,7 +2018,7 @@
    "date": "2026-11-06T08:00:00.000Z",
    "summary": "",
    "source": "玩具人 TOY PEOPLE",
-   "via": "Google News (EN)",
+   "via": "Google News: merch (EN)",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9veE5CU2dXQ002ZWRzU21ralNEOE9ocXRwcnBzWTgtNzh4OGtDZkEwUFhEZVpfVWZQb0FBekhuLXVnZUlkeV9Qb0FFVElwV2xC?oc=5",
    "image": null,
    "price": null,
@@ -2733,6 +2745,18 @@
    "kind": "news"
   },
   {
+   "id": "8a5fe157e93cc7f4",
+   "title": "ノーゲーム・ノーライフ #1【試し見#1 続きはABEMAビデオへ】",
+   "date": "2026-09-19T07:00:00.000Z",
+   "summary": "",
+   "source": "ABEMA",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xRmktXy1OTWhROGZyWHdOYTl1ZjRRUFpoQUJFdXNveFF2Q01YbzdUSG9CVVJUWnRINUZ1NjM1b0lIdFdHQlhnZjg5MGFFVGhYM2VDTTNaQnEwOHVSUkRieDlPeE9DSjE0?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "0d7b5047d9d56388",
    "title": "Prime 1 Studio Unveils Stunning 1:1 Scale Marin Kitagawa Statue from My Dress-Up Darling",
    "date": "2026-09-18T07:00:00.000Z",
@@ -2872,6 +2896,18 @@
    "source": "ABEMA",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Sa0dqYjdkQUx3OGZOYmtnSkZwck90cXRTZy0yeFB4dTlKQWluVndWYkNWZ1NYOHFvczRKRk5GYnV6dWt1MUhaa0M5X2xKT1VvZGRBOFNud3BIWE1ISjFOanJTR0dmWGNK?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "3d126d6f64adbfd1",
+   "title": "ノーゲーム・ノーライフ #1〜12【無料ビデオ2週間】",
+   "date": "2026-09-07T07:00:00.000Z",
+   "summary": "",
+   "source": "ABEMA",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ub3MtVWxtTFllbV9TeDVhWnFkenJDdGdQak02U21Zb01oNnRSb196WnJSVDB6ZVpRTnpZcTM0VXZkelFTaVZjUmw3VXNVWkFxWG9EZmFuVGlhYWM4bEF4NzZFR2k4aTVjbUUySUc5MEs?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -3081,6 +3117,18 @@
    "kind": "merch"
   },
   {
+   "id": "fd71d0e655038988",
+   "title": "Prime 1 Studio's New \"PRISMA WING\" Brand Unveils Massive ACG Figure Lineup!",
+   "date": "2026-07-03T07:12:59.000Z",
+   "summary": "",
+   "source": "玩具人 TOY PEOPLE",
+   "via": "Google News: merch (EN)",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ydmNaZjdGUHVGZGY3d2s4X0NxVnUzVW4tVW9jVVlMS2tZM1ZvZ3BpSnJBaWZObzdmYlZjMk41RHVzejl4aXNfekxBZGdEY3M?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
    "id": "f9e2a44e2db1bf96",
    "title": "10 Classic 2010s Anime Series That Are Unwatchable Today",
    "date": "2026-07-03T07:00:00.000Z",
@@ -3218,7 +3266,7 @@
    "date": "2026-06-23T07:00:00.000Z",
    "summary": "",
    "source": "電撃オンライン",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlWGVsYjNEamU1Rk1BamFudkJDdTd0ODhKVGhPRHVjclhZOWpNRFAybnZkS3NLNjNoSzBDNWNlXzQzeUFldF9TT0pJTjVVdXNQRllTejRQZ2FPTDRTOTRoVXpEVmVHSndqUDRmMQ?oc=5",
    "image": null,
    "price": null,
@@ -3592,54 +3640,6 @@
    "source": "電撃ホビーウェブ",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4taUl1TkhJWFM1U1U3dXJqUC1lUXo5SUxkWi0ycTBnVmJSV1pjNVhaQUNqMFAtYnFMazlHbTZTcWUtanlaRUZUM1NyWmpqUkZD?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "17bfcde3bdc29def",
-   "title": "アニメ『ノーゲーム・ノーライフ』より白、ステフ、いづな、ジブリールをイメージした香水と『 』の香水セットが登場",
-   "date": "2026-05-08T04:01:34.000Z",
-   "summary": "",
-   "source": "ラノベニュースオンライン",
-   "via": "Google News (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tekdVSk1DZmw3WXdHZllQY09hbG1BTXNmVmN5ZTVfNy1QLVk3ODM1RTlzTTJ2TjFleFV1OGJpOWhPbmNKRDJ2NjQtVQ?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "7f51cefe4907f29f",
-   "title": "12 Years Later, Major Isekai Anime Confirms Disappointing Streaming Update Without Ever Getting a Sequel",
-   "date": "2026-05-02T07:00:00.000Z",
-   "summary": "",
-   "source": "ComicBook.com",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVWJId3hqVnhKV3d5Z1BMYzFCNjRBRTU0WllGa05TTnV4SkRUczZpdW1wNERmci1tdkJJZF9pNlYtQmFndWRHUDhRdWdJZ0FIRm1GTWNxYzVZUU5QZWUtY1RiYjhIVl8xUHE2YnZlcGM5TU9EMG13VHdleWUtbklGbHZTeFJvb0ZQaEIxTm14clRGbE9Fa3pDY3ltM2RsT0lLeVV2RHlfcDdQMm9vb2NrRkRhUUI1TUY2Vlo2NjdiTVlWVFhmbExRRm1UalBqNDZJSlpN?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "4a11d1ba09161c39",
-   "title": "「「ノーゲーム・ノーライフ」PALE TONE series ポップアップストア」が開催中［今日のアニメイト池袋本店］",
-   "date": "2026-05-01T08:10:07.000Z",
-   "summary": "",
-   "source": "アニメイトタイムズ",
-   "via": "Google News (JP)",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZUkxScTk5Nm0tQzFzT3ZZTkstOEZtaE50em54emRKaGtMblVOX3ZLbHAtbmZWcDFFamRDR090M3B0SE5wWGNRUnB4bEtkNktxRV92b25oWWIxSEM2RTg4WVIzZkZ2THBIQ19mbEtVTVM2dw?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "db8c178ebd5fb114",
-   "title": "「「ノーゲーム・ノーライフ」PALE TONE series ポップアップストア」が開催中［今日のアニメイト池袋本店］",
-   "date": "2026-05-01T07:00:00.000Z",
-   "summary": "",
-   "source": "アニメイトタイムズ",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCUGZDV0pDYm5FWTEyTVpkXy1oVG9vREhyTl9qZjZMa1JoT0R0bW90N2ZKSWloMzBXT2pPM2k3SFI4OWZoOHcxcWdwcGtVSTNWNTRfOGlhaUhQQkRjcXFmMXlHbnVjcW8zMkpB?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
