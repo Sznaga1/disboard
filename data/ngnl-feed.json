@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-29T22:15:58.785Z",
+ "generatedAt": "2026-12-30T06:48:04.753Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 77
+   "added": 78
   },
   {
    "id": "gnews-ja",
@@ -19,15 +19,15 @@
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 50,
-   "added": 34
+   "count": 49,
+   "added": 33
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 28
+   "added": 26
   },
   {
    "id": "ann",
@@ -386,7 +386,7 @@
    "date": "2026-12-15T08:00:00.000Z",
    "summary": "",
    "source": "インサイド",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xUXV3MkE2U2phRTJYQUdldGxSelJUNUl5bWRvRk9jdUotLUt2amt5S3Rhb0VMb0tGWS10V3dpTjJiMEJ1MzFSYUF2aTlUZ3lvUF9LR0RHNDVkUWROS0cxSWlrbGtqc3hVSE40Sm8zTU9HZw?oc=5",
    "image": null,
    "price": null,
@@ -806,7 +806,7 @@
    "date": "2026-12-09T08:00:00.000Z",
    "summary": "",
    "source": "朝日新聞",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56U0N4eG1DbHZBZmszU3VTRDAtcHNNSU5rQk8ybVpVUDZ1czQ4eU1EZEJNNDBCWkE0Q2tZSm9GQzB4SjkzZDczNVNGN2tvNGJKOGNiOVBzVXY0THc?oc=5",
    "image": null,
    "price": null,
@@ -1408,6 +1408,18 @@
    "source": "PR TIMES",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxbC1aYWNTeDNKbFFfUkNaTjgybWp1aTQtVmpzUlV5QlZSbW9PS2lhTkdOcDg0RHFtWm5vaVJDMHlweExVck1WaVZYeFQ1MlFhY19tN2JZNVhzbW5scVZ3UlFDdktMRkVTcHI0?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "4633cf1f8aef1deb",
+   "title": "『ノーゲーム・ノーライフ』の描き下ろし 白 F3号キャンバスボード、描き下ろし 白 ミニのぼりの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+   "date": "2026-11-24T08:00:00.000Z",
+   "summary": "",
+   "source": "インサイド",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OM2ZhcS1VYzBHd09pMWtaanBwaHoxNndEZk9JWHlSem9uaUk0OUxCbmVRVGN5TUZLczdhWWQwd21yaUdPYTE1T29yd0ExQXEyOGE3V1ZXcTB6bG14c29BcHhWSWtPWE1yd0s5M05nb1FwZw?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -2589,6 +2601,18 @@
    "kind": "news"
   },
   {
+   "id": "49388605f087b795",
+   "title": "「『ノーゲーム・ノーライフ ゼロ』 POP UP SHOP in AMNIBUS STORE -white-」が開催決定！",
+   "date": "2026-10-09T07:00:00.000Z",
+   "summary": "",
+   "source": "PR TIMES",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLZWZJVzlyeDdHU3RSSTV6YWhONS14UGJNUVZPUUJlTXdRVDZrZ0tqcWgwMmxKekFWVzZLVjZ0ZjE4WU9ZLVVWYldoY3pxc2UwSktTV2VxZWFqQWd4cERaVDlTOXBDVEJGcE5yUFlB?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "109443669d3c202f",
    "title": "ノゲノラ チア POP UP SHOP in 渋谷モディ 10月30日より開催!",
    "date": "2026-10-07T07:00:00.000Z",
@@ -3616,30 +3640,6 @@
    "source": "Comic Book Resources",
    "via": "Google News (EN)",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRYWxVUlZ6NG1vMVlLMFdzQ2xBT0hfblhuUUlsOUtUa1dqUzk3OTJFZ2Fmblk1eXl5bEc2bHFQa3RQbkl0amVqRTI2S0lPbTNoTnlrSWFnSV9rSFBMYkR2RDJXVWRiQnc?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "ec6e76fe803d21d6",
-   "title": "No Game, No Life (2014)",
-   "date": "2026-05-09T08:21:03.000Z",
-   "summary": "",
-   "source": "IMDb",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11aGdMeGtHa1lvclhOMzlrSUtnSHdqZDhRTWRQdEpmNjR6UVIwdTJtRkhQZDZGclZ5ZVhUbjhuanR4aVNhQW1qWVRGRHcyV09NOUowMV9oVjdyUDhwRTRLQWl5TFVVT3h0dWs0bnkwbw?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "3147d0b492ead558",
-   "title": "『ノーゲーム・ノーライフ』13巻発売記念！美麗なイラストを使用したB2タペストリーやアクリルブックエンド、歴代口絵イラストのアクスタなどがカドストで予約受付中！",
-   "date": "2026-05-08T07:00:00.000Z",
-   "summary": "",
-   "source": "電撃ホビーウェブ",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4taUl1TkhJWFM1U1U3dXJqUC1lUXo5SUxkWi0ycTBnVmJSV1pjNVhaQUNqMFAtYnFMazlHbTZTcWUtanlaRUZUM1NyWmpqUkZD?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
