@@ -1,33 +1,33 @@
 {
- "generatedAt": "2026-12-30T17:39:58.119Z",
+ "generatedAt": "2026-12-30T22:15:01.814Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 79
+   "added": 80
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 24
+   "added": 23
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
    "count": 48,
-   "added": 31
+   "added": 33
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 28
+   "added": 29
   },
   {
    "id": "ann",
@@ -88,6 +88,18 @@
    "source": "Infoseek",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GWWZiYmx1UHdEcUZLTW11cmI2b2Z3a01CcktkaEd6eEZ4elFKVjdTdW9kc29oaVlkbXdsQjdGZDhULXEyenNJaEotay01OGRGU1JteUFTU3BveF9tUDhRV2JFYnJlemlDNHZUSUpQdEhLQQ?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "e45a75face91fdb9",
+   "title": "『ノーゲーム・ノーライフ』から「arma bianca」 × 「アニメイト」の共同ブランド「arti-mate」によるオリジナルアパレル、雑貨のアニメイト限定販売が決定！",
+   "date": "2026-12-24T15:15:00.000Z",
+   "summary": "",
+   "source": "Excite エキサイト",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSlFCTld6czVUZzMyVE9PZHBSMG1KVXpXZTdHajJmbWRwSmNDOWxuT0RMeThXYWdmLUpZTC1JQlB4MVZ0UGtnZlpsQzNMcU5RalNrMjBYTFlaOV85S1BaUXl2Zk5XY1pGZXh5V3VyWVNTZGVMazJHODZSR0xQOWZSZTNn?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -1240,6 +1252,18 @@
    "source": "アニメ！アニメ！",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DRFhxTnhGVmRCY2taYVdTX0dLdGFRVFNfWWN2WjVmTzdLUzVpMHdzMHdIRXhEcVl4c244dVJ2WUNqblVKVUFXVG9ybkU3cE9QMFZPTWNYWUlabVdmVk01TGV3VFlvYUFJZ1g4ZmNXNjc?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "a16ff8f67545452f",
+   "title": "お値段なんと132万円！ 「ノゲノラ」白の等身大フィギュアが登場♪ 華奢なシルエット、脱げかけの靴下…クオリティの高さに震える！ 1枚目の写真・画像",
+   "date": "2026-11-27T08:00:00.000Z",
+   "summary": "",
+   "source": "超！アニメディア",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPbmRWcjFRenVobUs4NVd6aFc4Ym10WEMzb2hqQTk3R3VWTGh0VEJmck4zVkt5UXdYVDNSTklyRTIxRk8wTlJDeW5NLWJPUE1sbjZzdnFDa21ndVVoWWtKN2FqN2lTZjBUdERJQVlNXzlLQ3c?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -3616,30 +3640,6 @@
    "source": "PR TIMES",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LYzUyVWNwcUF3WmVyMWJwT0N3SUV1alJMcGFpQzNpS0IyVVRoWHhxeGVFbHJFOEVLcUZhZUtoXzFpcDJJek52eENlS0FqQTgyVDlhYVo3WlpPQ0FzdWFYNG1keHJIbG5vbnc?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "2f4c3d6e988f1a2d",
-   "title": "No Game No Life",
-   "date": "2026-05-14T07:00:00.000Z",
-   "summary": "",
-   "source": "YouTube",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rVFFBZkZNZUxDWXg4MG8xcFozWkZfY0FoVkR4eHk3Y3JSTktkV3JFcllFamhkbWRUVE5ZN2x4S1Nsb3dGV25JV0Nkcjd4MGdf?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "c11cfb3b75934a68",
-   "title": "「『ノーゲーム・ノーライフ ゼロ』POP UP SHOP in マルイ」の開催が決定！",
-   "date": "2026-05-14T07:00:00.000Z",
-   "summary": "",
-   "source": "PR TIMES",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZVWtjMzVZcWFVa2VxeTgzelFOQmZhNVhWeGI2V00wQk5nTUlvQl9EQjBUTUVER2RZZnU4SDBtTkstWl9UYUlMSVdPSXg0WG94OHhLOVJVT0ZyX0FMU25qbDRoSGN0RUxEc1RF?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
