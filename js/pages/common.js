@@ -24,7 +24,7 @@ function groupEpisodeEvents(evs) {
   const out = [];
   for (const h of evs) {
     const last = out[out.length - 1];
-    if (last && last.m === h.m && last.s === h.s && Math.abs(last.t - h.t) < 90000 && (h.ep === last.from - 1 || h.ep === last.to + 1)) {
+    if (last && last.m === h.m && last.s === h.s && !last.x === !h.x && Math.abs(last.t - h.t) < 90000 && (h.ep === last.from - 1 || h.ep === last.to + 1)) {
       last.from = Math.min(last.from, h.ep);
       last.to = Math.max(last.to, h.ep);
       last.past = last.past || h.past;
@@ -40,7 +40,7 @@ function groupEpisodeEvents(evs) {
 function recentSeries(evs) {
   const by = new Map();
   for (const h of evs) {
-    const k = `${h.m}|${h.s || 0}|${h.past ? 1 : 0}`;
+    const k = `${h.m}|${h.x ? 'x' : h.s || 0}|${h.past ? 1 : 0}`;
     const g = by.get(k);
     if (!g) by.set(k, { ...h, eps: new Set([h.ep]) });
     else if (g.t - h.t < 7 * 864e5) g.eps.add(h.ep);
@@ -58,7 +58,7 @@ function recentSeries(evs) {
 function historyText(h) {
   const rw = h.s > 0 ? ` (rewatch #${h.s})` : '';
   switch (h.k) {
-    case 'ep': return `Obejrzano ${h.list ? `odc. ${h.list}` : h.from === h.to ? `odc. ${h.from}` : `odc. ${h.from}–${h.to}`}${rw}${h.past ? ' · obejrzenie z przeszłości' : ''}`;
+    case 'ep': return `${h.x ? 'Powtórzono' : 'Obejrzano'} ${h.list ? `odc. ${h.list}` : h.from === h.to ? `odc. ${h.from}` : `odc. ${h.from}–${h.to}`}${rw}${h.past ? ' · obejrzenie z przeszłości' : ''}`;
     case 'add': return `Dodano do listy${h.to && h.to !== 'planning' ? ` jako „${LSTATUS_PL[h.to]}”` : ''}`;
     case 'remove': return 'Usunięto z listy';
     case 'status': return `Status: ${LSTATUS_PL[h.from] || '—'} → ${LSTATUS_PL[h.to] || '—'}${rw}`;
@@ -69,7 +69,8 @@ function historyText(h) {
     case 'fav': return h.to ? 'Dodano do ulubionych' : 'Usunięto z ulubionych';
     case 'past': return `Dopisano wcześniejsze obejrzenie${h.at ? ` (ukończone ${fmtDate(h.at)})` : ''}`;
     case 'import': return `Zaimportowano z ${h.src || 'pliku'}`;
-    case 'backfill': return h.rw
+    case 'backfill': if (h.x) return `Dopisano powtórkę: odc. ${h.from === h.to ? h.from : `${h.from}–${h.to}`} (bez daty)`;
+      return h.rw
       ? `Dopisano rewatch #${h.s} jako obejrzany kiedyś (bez daty)`
       : `Dopisano jako obejrzane kiedyś: ${h.from === h.to ? `odc. ${h.from}` : `odc. ${h.from}–${h.to}`}${rw} (bez daty)`;
     case 'archived': return h.n

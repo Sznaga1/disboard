@@ -711,6 +711,7 @@ fieldset { border: 0; padding: 0; margin: 0; }
 .tr-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .tr-past { padding: 14px; border-radius: var(--r-sm); border: 1px dashed var(--line-2); display: grid; gap: 12px; font-size: var(--fs-sm); color: var(--text-2); }
 .tr-past .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; }
+.tr-past .row .switch { min-height: 40px; }
 .tr-meta { display: grid; gap: 14px; }
 @container tracker (min-width: 560px) { .tr-meta { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); } }
 .tr-danger { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; font-size: var(--fs-sm); color: var(--text-2); padding-top: 12px; border-top: 1px solid var(--line); }
@@ -1616,7 +1617,7 @@ body.backfill-on .bf-card { border-color: color-mix(in srgb, var(--crown) 50%, v
 .eps-legend span { display: inline-flex; align-items: center; gap: 5px; }
 .eps-legend i { width: 10px; height: 10px; border-radius: 2px; }
 .eps-fl { flex-basis: 100%; color: var(--text-2); }
-.eps-panel { display: grid; gap: 10px; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
+.eps-panel { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
 .eps-tools { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; }
 .eps-go { display: inline-flex; align-items: center; gap: 6px; font-size: var(--fs-sm); color: var(--muted); }
 .eps-go input, .eps-range input[type=number] { width: 78px; min-height: 34px; padding: 4px 8px; }
@@ -1653,6 +1654,16 @@ body.backfill-on .bf-card { border-color: color-mix(in srgb, var(--crown) 50%, v
 .ep-link { display: inline-flex; align-items: center; gap: 4px; padding: 1px 8px; border-radius: 999px; color: var(--text-2); background: var(--surface-2); border: 1px solid var(--line); text-decoration: none; transition: color .15s, border-color .15s; }
 .ep-link .ic { width: 12px; height: 12px; }
 @media (hover: hover) { .ep-link:hover { color: var(--text); border-color: var(--line-2, var(--line)); } }
+/* powtórki odcinka: ↻ dolicza obejrzenie, licznik „3×” rozwija − / + */
+.ep-rep { display: inline-flex; align-items: center; border: 1px solid var(--line); border-radius: 999px; background: var(--surface-2); }
+.ep-rep button { display: inline-grid; place-items: center; min-width: 30px; height: 28px; padding: 0 6px; border: 0; border-radius: 999px; background: none; color: var(--muted); cursor: pointer; font-size: var(--fs-xs); }
+.ep-rep .ic { width: 15px; height: 15px; }
+.ep-rep .ep-cnt { font-weight: 600; }
+.ep-rep.on, .ep-rep.open { border-color: color-mix(in srgb, var(--sora) 45%, transparent); }
+.ep-rep.on .ep-cnt, .ep-rep.open button { color: var(--text); }
+.ep-rep button:disabled { opacity: .35; cursor: not-allowed; }
+@media (hover: hover) { .ep-rep button:hover:not(:disabled) { color: var(--text); background: var(--surface-3); } }
+@media (pointer: coarse) { .ep-rep button { min-width: 38px; height: 34px; } }
 .ep-tag { padding: 1px 7px; border-radius: 999px; font-size: .625rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
 .ep-tag.f { background: color-mix(in srgb, var(--crown) 18%, var(--surface-2)); color: var(--crown); }
 .ep-tag.r { background: color-mix(in srgb, var(--st-paused) 22%, var(--surface-2)); color: var(--st-paused); }
@@ -1660,10 +1671,16 @@ body.backfill-on .bf-card { border-color: color-mix(in srgb, var(--crown) 50%, v
   .ep { grid-template-columns: 28px 72px minmax(0, 1fr); gap: 8px; }
   .ep-img { width: 72px; }
   .ep-meta { grid-column: 3; }
+  .ep-rep { margin-left: auto; }
+  .eps-range .lbl { flex-basis: 100%; }
+  .eps-tools .seg { flex-wrap: wrap; border-radius: 20px; }
   .eps-pages { margin-left: 0; }
 }
 .tr-ranges { display: block; margin-top: 4px; font-size: var(--fs-xs); color: var(--text-2); }
 .tr-ranges b { color: var(--text); }
+.tr-time .tr-reps { color: var(--text-2); }
+.tr-reps .ic { width: 13px; height: 13px; margin-right: 5px; vertical-align: -2px; color: var(--sora); }
+.tr-reps b { font-size: inherit; color: var(--text); }
 .sf-pill .bf-dot, .sf-note .bf-dot { background: var(--shiro); box-shadow: 0 0 0 3px color-mix(in srgb, var(--shiro) 30%, transparent); }
 .sf-note { background: color-mix(in srgb, var(--shiro) 10%, var(--surface-2)); border-color: color-mix(in srgb, var(--shiro) 35%, transparent); }
 

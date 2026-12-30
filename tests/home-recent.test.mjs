@@ -23,3 +23,7 @@ test('przerwy w numerach są widoczne, a powtórzony odcinek liczy się raz', ()
 test('odcinki sprzed ponad tygodnia nie wydłużają zakresu, a rewatch ma własny wiersz', () => {
   assert.deepEqual(rows([ev(1, 2, 0, { s: 1 }), ev(1, 12, 1), ev(1, 11, 20)]), ['1: 2', '1: 12']);
 });
+
+test('powtórka odcinka ma własny wiersz', () => {
+  assert.deepEqual(rows([ev(1, 5, 0, { s: undefined, x: 1 }), ev(1, 12, 1), ev(1, 11, 1)]), ['1: 5', '1: 11–12']);
+});

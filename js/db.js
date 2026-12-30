@@ -202,6 +202,11 @@ function normalizeState(s) {
       last.finishedAt = null;
       delete last.nodate;
     }
+    // powtórki odcinków: numer → liczba dodatkowych obejrzeń
+    if (e.again !== undefined) {
+      const ok = isPlain(e.again) ? Object.entries(e.again).map(([k, n]) => [Number(k), Math.floor(Number(n))]).filter(([k, n]) => Number.isInteger(k) && k > 0 && n > 0) : [];
+      if (ok.length) e.again = Object.fromEntries(ok); else delete e.again;
+    }
     if (!Array.isArray(e.tags)) e.tags = [];
     e.notes = e.notes || '';
     e.favorite = !!e.favorite;

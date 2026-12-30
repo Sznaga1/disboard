@@ -336,7 +336,7 @@ const Nerd = (() => {
       }
       const nF = f.f.reduce((a, [x, y]) => a + y - x + 1, 0);
       fW += fw; rW += rw; fMin += fw * d; rMin += rw * d; sk += skipped; skMin += skipped * d;
-      epsInF += Lib.totalEps(e);
+      epsInF += Lib.totalEps(e) - Lib.repeatCount(e); // fillery liczymy z obejrzeń serii, bez powtórek odcinków
       if (nF && f.n) perSeries.push({ e, share: nF / f.n, nF, fw, n: f.n });
     }
     perSeries.sort((a, b) => b.share - a.share || b.nF - a.nF);

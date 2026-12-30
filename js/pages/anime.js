@@ -258,6 +258,9 @@ function trackerHtml(e, m = null, rateOpen = false) {
   const canInc = !total || Lib.lastEp(e) < total;
   const eps = Lib.totalEps(e);
   const done = Lib.finishedCount(e);
+  const repeats = Object.entries(e.again || {});
+  const topRep = repeats.map(([n]) => [Number(n), Lib.views(e, Number(n))]).sort((a, b) => b[1] - a[1] || a[0] - b[0])[0];
+  const canRepeat = total !== 1 && e.sessions.some((s) => s.progress > 0);
   const sessions = e.sessions.map((s) => {
     const label = s.n === 0 ? 'Pierwsze obejrzenie' : `Rewatch #${s.n}`;
     const isCur = s === c;
@@ -298,15 +301,25 @@ function trackerHtml(e, m = null, rateOpen = false) {
       <div><span class="lbl">Czas oglądania tego anime</span>
         <b class="num">${dur ? esc(fmtDuration(eps * dur)) : 'nie da się policzyć'}</b>
         <small>${dur ? `${NF.format(eps)} odc. × ${dur} min = ${NF.format(eps * dur)} min` : 'Brak długości odcinka w AniList — ustaw ją obok.'} · obejrzane ${nUnit(done, 'time')}</small>
+        ${topRep ? `<small class="tr-reps">${ICON.repeat}Powtórki odcinków: <b class="num">${NF.format(Lib.repeatCount(e))}</b> · najczęściej odc. ${topRep[0]} (widziany ${topRep[1]}×)</small>` : ''}
       </div>
       <label class="field dur${dur ? '' : ' need'}"><span class="lbl">Długość odcinka (min)</span>
         <input id="tr-dur" type="number" inputmode="numeric" min="1" max="600" value="${e.durationOverride || ''}" placeholder="${e.media.duration ? `${e.media.duration} (AniList)` : 'wpisz'}"></label>
     </div>
     <div class="tr-actions">
       ${e.status === 'completed' ? `<button class="btn" type="button" data-rewatch="${e.id}">${ICON.repeat}Rozpocznij rewatch</button>` : ''}
+      ${canRepeat ? `<button class="btn ghost" type="button" id="tr-repeat" aria-expanded="false" aria-controls="tr-repeat-form">${ICON.repeat}Powtórz odcinek</button>` : ''}
       ${Lib.isRewatch(e) && c.progress === 0 ? `<button class="btn ghost" type="button" id="tr-cancel-rw">Anuluj rewatch #${c.n}</button>` : ''}
       <button class="btn ghost" type="button" id="tr-past">${ICON.history}Dopisz wcześniejsze obejrzenie</button>
     </div>
+    ${canRepeat ? `<div class="tr-past" id="tr-repeat-form" hidden>
+      <p>Obejrzałeś jeszcze raz kilka odcinków, ale nie całą serię? Dopisz je tutaj. Status, postęp i liczba rewatchy zostają bez zmian, rośnie tylko czas oglądania.</p>
+      <div class="row">
+        <label class="field"><span class="lbl">Odcinki</span><input type="text" id="rep-eps" placeholder="np. 5 albo 5-8, 12" autocomplete="off"></label>
+        <label class="switch sm"><input type="checkbox" id="rep-dated"${S.settings.backfill ? '' : ' checked'}><span>z dzisiejszą datą</span></label>
+        <button class="btn" type="button" id="rep-save">Dopisz powtórkę</button>
+      </div>
+    </div>` : ''}
     <div class="tr-past" id="tr-past-form" hidden>
       <p>Obejrzałeś to anime, zanim zacząłeś korzystać z aplikacji? Dopisz tamto obejrzenie. Czas się doliczy, a z datą zakończenia trafi też do statystyk miesięcznych.</p>
       <div class="row">
@@ -352,6 +365,9 @@ function bindTracker(ctx, root, m) {
     const o = document.getElementById(`${t.id}-o`);
     if (o) o.textContent = v ? NF1.format(v) : '—';
   });
+  root.addEventListener('keydown', (ev) => {
+    if (ev.target.id === 'rep-eps' && ev.key === 'Enter') { ev.preventDefault(); $('#rep-save', root).click(); }
+  });
   root.addEventListener('click', (ev) => {
     const t = ev.target.closest('button');
     if (!t || !Lib.get(id)) return;
@@ -370,6 +386,18 @@ function bindTracker(ctx, root, m) {
     else if (t.id === 'tr-dec') Lib.increment(id, -1);
     else if (t.id === 'tr-fav') Lib.setField(id, 'favorite', !Lib.get(id).favorite);
     else if (t.id === 'tr-cancel-rw') Lib.cancelRewatch(id);
+    else if (t.id === 'tr-repeat') {
+      const f = $('#tr-repeat-form', root);
+      f.hidden = !f.hidden;
+      t.setAttribute('aria-expanded', String(!f.hidden));
+      if (!f.hidden) $('#rep-eps', root).focus();
+    } else if (t.id === 'rep-save') {
+      const inp = $('#rep-eps', root);
+      const eps = Lib.parseEps(inp.value);
+      if (!eps) { toast('Wpisz numery odcinków, np. 5 albo 5-8, 12.', { kind: 'warn' }); inp.focus(); return; }
+      if (document.activeElement === inp) inp.blur(); // inaczej panel czekałby z odświeżeniem na koniec pisania
+      Episodes.repeat(id, eps, { nodate: !$('#rep-dated', root).checked });
+    }
     else if (t.id === 'tr-past') { const f = $('#tr-past-form', root); f.hidden = !f.hidden; }
     else if (t.id === 'past-save') {
       Lib.addPastWatch(id, { startedAt: fromInputDate($('#past-start', root).value), finishedAt: fromInputDate($('#past-end', root).value) });

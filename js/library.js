@@ -29,7 +29,9 @@ const Lib = (() => {
   const get = (id) => S.entries[id] || null;
   const cur = (e) => e.sessions[e.sessions.length - 1];
   const epDur = (e) => Number(e.durationOverride) || (e.media && e.media.duration) || null;
-  const totalEps = (e) => e.sessions.reduce((a, s) => a + (s.progress || 0), 0);
+  // powtórki pojedynczych odcinków (e.again: numer → ile dodatkowych obejrzeń), poza rewatchami
+  const repeatCount = (e) => Object.values(e.again || {}).reduce((a, n) => a + n, 0);
+  const totalEps = (e) => e.sessions.reduce((a, s) => a + (s.progress || 0), 0) + repeatCount(e);
   const entryMinutes = (e) => { const d = epDur(e); return d ? totalEps(e) * d : 0; };
   // ukończone obejrzenie: z datą, bez daty (done) albo po pełnej liczbie odcinków
   const sessionDone = (e, s) => !!(s.finishedAt || s.done || (e.media.episodes && s.progress >= e.media.episodes));
@@ -171,6 +173,78 @@ const Lib = (() => {
     }
     touch(e);
     return changed;
+  }
+
+  /* ---------- powtórki odcinków ----------
+     Obejrzany jeszcze raz pojedynczy odcinek, bez zaczynania rewatcha. Status, postęp
+     i liczba obejrzeń serii się nie zmieniają, rośnie tylko czas i liczba odcinków.
+     e.again trzyma wszystkie powtórki, a te z datą są też w historii: k 'ep', x: 1,
+     bez numeru sesji (s), więc cofanie odcinków i usuwanie rewatchy ich nie rusza. */
+  const views = (e, n) => e.sessions.reduce((a, s) => a + (hasEp(s, n) ? 1 : 0), 0) + ((e.again && e.again[n]) || 0);
+  function setAgain(e, ep, n) {
+    const again = { ...(e.again || {}) };
+    if (n > 0) again[ep] = n; else delete again[ep];
+    if (Object.keys(again).length) e.again = again; else delete e.again;
+  }
+  // „5”, „5-8, 12”, „5–8 12” → [[5, 8], [12, 12]]; null, gdy nie da się odczytać
+  function parseEps(text) {
+    const parts = String(text || '').replace(/\s*[-–—]\s*/g, '-').split(/[\s,;]+/).filter(Boolean);
+    const out = [];
+    for (const p of parts) {
+      const x = p.match(/^(\d{1,5})(?:-(\d{1,5}))?$/);
+      if (!x) return null;
+      const a = Number(x[1]), b = Number(x[2] || x[1]);
+      if (!a || !b) return null;
+      out.push([Math.min(a, b), Math.max(a, b)]);
+    }
+    return out.length ? normRanges(out) : null;
+  }
+
+  // dolicza po jednym obejrzeniu; odcinki jeszcze nieobejrzane pomija (te zaznacza się zwykle)
+  function repeatEpisodes(id, ranges, { nodate = backfill() } = {}) {
+    const e = get(id);
+    if (!e) return null;
+    const want = normRanges(ranges);
+    const max = Math.max(0, ...e.sessions.map(lastEpOf), ...Object.keys(e.again || {}).map(Number));
+    const eps = [];
+    for (const [a, b] of want) for (let ep = a; ep <= Math.min(b, max); ep++) if (views(e, ep)) eps.push(ep);
+    const done = normRanges(eps.map((ep) => [ep, ep]));
+    const skipped = done.reduce((r, [a, b]) => subtractRange(r, a, b), want);
+    const ids = [];
+    if (eps.length) {
+      const t = now(), ti = titleOf(e.media, 'romaji');
+      const log = (h) => { const x = { id: uid(), t, m: id, x: 1, ti, ...h }; S.history.push(x); ids.push(x.id); };
+      for (const ep of eps) {
+        setAgain(e, ep, ((e.again && e.again[ep]) || 0) + 1);
+        if (!nodate) log({ k: 'ep', ep, bulk: eps.length > 1 });
+      }
+      if (nodate) done.forEach(([from, to]) => log({ k: 'backfill', from, to }));
+      touch(e);
+    }
+    return { id, eps, ids, done, skipped, nodate };
+  }
+  function undoRepeat(r) {
+    const e = r && get(r.id);
+    if (!e) return;
+    const drop = new Set(r.ids);
+    S.history = S.history.filter((h) => !drop.has(h.id));
+    for (const ep of r.eps) setAgain(e, ep, ((e.again && e.again[ep]) || 0) - 1);
+    touch(e);
+  }
+  // ręczna poprawka licznika: +1 bez daty, −1 zdejmuje powtórkę
+  function adjustRepeat(id, ep, d) {
+    const e = get(id);
+    if (!e) return;
+    const old = (e.again && e.again[ep]) || 0;
+    const n = Math.max(0, old + d);
+    if (n === old || (d > 0 && !views(e, ep))) return;
+    setAgain(e, ep, n);
+    if (d < 0) {
+      // najpierw znika dzisiejsza (zwykle pomyłka), dalej te bez daty, a na końcu starsze z datą
+      const dated = S.history.filter((h) => h.k === 'ep' && h.x && h.m === id && h.ep === ep).sort((a, b) => b.t - a.t);
+      if (dated.length && (dated.length > n || dayKey(dated[0].t) === dayKey(now()))) S.history = S.history.filter((h) => h !== dated[0]);
+    }
+    touch(e);
   }
 
   /* ---------- operacje na liście ---------- */
@@ -634,7 +708,7 @@ const Lib = (() => {
       if (!S.entries[h.m] || !inRange(h.t, from, to)) continue;
       if (h.k === 'ep' && !h.past) {
         const x = row(h.m);
-        x.eps++; x.sess.add(h.s); x.last = Math.max(x.last, h.t);
+        x.eps++; if (!h.x) x.sess.add(h.s); x.last = Math.max(x.last, h.t);
         x.epMin = Math.min(x.epMin, h.ep); x.epMax = Math.max(x.epMax, h.ep);
       } else if (RESET_KINDS.has(h.k)) {
         const x = row(h.m); x.last = Math.max(x.last, h.t);
@@ -667,7 +741,7 @@ const Lib = (() => {
         removed.push(h);
         if (h.k === 'ep') {
           const p = per.get(h.m) || { n: 0, sess: new Set() };
-          p.n++; p.sess.add(h.s); per.set(h.m, p);
+          p.n++; if (!h.x) p.sess.add(h.s); per.set(h.m, p);
         }
         return false;
       }
@@ -753,6 +827,7 @@ const Lib = (() => {
   return {
     snapshot, get, cur, epDur, totalEps, entryMinutes, sessionDone, finishedCount, isRewatch, epTotal, airedEpisodes,
     rangesOf, rangesText, hasEp, lastEpOf, lastEp: (e) => lastEpOf(cur(e)), setEpisodes,
+    views, repeatCount, parseEps, repeatEpisodes, undoRepeat, adjustRepeat,
     add, remove, restore, setStatus, setProgress, increment, startRewatch, cancelRewatch, addPastWatch,
     removeSession, updateSession, setField, updateMedia, applyMediaUpdate,
     resetScan, resetToPast, undoReset,

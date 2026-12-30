@@ -56,7 +56,8 @@ const YearRecap = (() => {
     let minutes = 0, eps = 0, pastEps = 0, noDur = 0;
     const finished = [];
     for (const h of S.history) {
-      if (h.k === 'ep' && h.t && (!firstEver.has(h.m) || h.t < firstEver.get(h.m))) firstEver.set(h.m, h.t);
+      // powtórka odcinka znaczy, że anime było już znane, więc nie robi z niego nowego tytułu
+      if (h.k === 'ep' && !h.x && h.t && (!firstEver.has(h.m) || h.t < firstEver.get(h.m))) firstEver.set(h.m, h.t);
       if (!h.t || h.t < from || h.t >= to) continue;
       const e = S.entries[h.m];
       if (!e) continue;

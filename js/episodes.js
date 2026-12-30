@@ -263,14 +263,28 @@ const Episodes = (() => {
   /* ==========================================================================
      SEKCJA „ODCINKI” NA STRONIE ANIME
      ========================================================================== */
-  const EFILTERS = [['all', 'Wszystkie'], ['todo', 'Nieobejrzane'], ['filler', 'Fillery'], ['canon', 'Fabularne']];
+  const EFILTERS = [['all', 'Wszystkie'], ['todo', 'Nieobejrzane'], ['filler', 'Fillery'], ['canon', 'Fabularne'], ['again', 'Powtarzane']];
   let datedPref = false; // „z dzisiejszą datą” — domyślnie wyłączone (zaznaczanie to zwykle dawne oglądanie)
+
+  // powtórka odcinków z dymkiem i cofnięciem (lista odcinków i panel „Twój wpis”)
+  function repeat(id, ranges, opts) {
+    const r = Lib.repeatEpisodes(id, ranges, opts);
+    if (!r) return 0;
+    const total = Lib.epTotal(Lib.get(id));
+    if (!r.eps.length && total && r.skipped[0][0] > total) { toast(`Ta seria ma ${nUnit(total, 'episode')}.`, { kind: 'warn' }); return 0; }
+    if (!r.eps.length) { toast(`Odc. ${rText(r.skipped)}: najpierw zaznacz jako obejrzane, potem możesz dopisać powtórkę.`, { kind: 'warn' }); return 0; }
+    const n = r.eps.length;
+    toast(`Powtórka: odc. ${rText(r.done)} (${n > 1 ? nUnit(n, 'episode') : `widziany ${Lib.views(Lib.get(id), r.eps[0])}×`})${r.nodate ? ' · bez daty' : ''}${r.skipped.length ? ` · pominięte, bo nieobejrzane: ${rText(r.skipped)}` : ''}`,
+      { kind: 'ok', action: { label: 'Cofnij', fn: () => Lib.undoRepeat(r) } });
+    return n;
+  }
 
   function section(ctx, host, m) {
     if (!host) return;
-    const st = { data: null, open: false, page: null, filter: 'all', lastClick: null, loading: true };
+    const st = { data: null, open: false, page: null, filter: 'all', lastClick: null, loading: true, edit: null };
     const entry = () => Lib.get(m.id);
     const watched = (n) => { const e = entry(); return !!e && Lib.hasEp(Lib.cur(e), n); };
+    const views = (n) => { const e = entry(); return e ? Lib.views(e, n) : 0; };
     const kind = (x) => (x.filler ? 'f' : x.recap ? 'r' : 'c');
 
     function summary(d) {
@@ -280,19 +294,33 @@ const Episodes = (() => {
       if (d.hasFlags) bits.push(nf ? `${nf} ${plural(nf, 'filler', 'fillery', 'fillerów')} (${Math.round((nf / d.n) * 100)}%)` : 'bez fillerów');
       if (nr) bits.push(`${nr} ${plural(nr, 'recap', 'recapy', 'recapów')}`);
       if (e) bits.push(`obejrzane ${Lib.cur(e).progress}`);
+      const rp = e ? Lib.repeatCount(e) : 0;
+      if (rp) bits.push(`${rp} ${plural(rp, 'powtórka', 'powtórki', 'powtórek')}`);
       return bits.join(' · ');
     }
     function mapHtml(d) {
       if (!d.n) return '';
       return `<div class="eps-map${d.n > 160 ? ' dense' : ''}" style="--n:${d.n}" role="img" aria-label="Mapa odcinków: ${esc(summary(d))}">${d.list.map((x) => `<i class="${kind(x)}${watched(x.n) ? ' w' : ''}" data-epjump="${x.n}" title="Odc. ${x.n}${x.filler ? ' · filler' : x.recap ? ' · recap' : ''}${watched(x.n) ? ' · obejrzany' : ''}"></i>`).join('')}</div>`;
     }
-    const filtered = (d) => d.list.filter((x) => st.filter === 'all' || (st.filter === 'todo' ? !watched(x.n) : st.filter === 'filler' ? (x.filler || x.recap) : !(x.filler || x.recap)));
+    const filtered = (d) => d.list.filter((x) => st.filter === 'all' || (st.filter === 'todo' ? !watched(x.n) : st.filter === 'again' ? views(x.n) > 1 : st.filter === 'filler' ? (x.filler || x.recap) : !(x.filler || x.recap)));
     function defaultPage(d) {
       const e = entry();
       const next = e ? Lib.lastEp(e) + 1 : 1;
       const list = filtered(d);
       const i = Math.max(0, list.findIndex((x) => x.n >= next));
       return Math.floor((i < 0 ? 0 : i) / pageSize());
+    }
+    // ↻ dolicza obejrzenie z dzisiejszą datą, a kliknięty licznik rozwija − / + do poprawek bez daty
+    function repeatHtml(n) {
+      const v = views(n);
+      if (!v || (st.data.n === 1 && v === 1)) return ''; // film: do tego jest rewatch
+      const again = Lib.get(m.id).again;
+      const open = st.edit === n;
+      return `<span class="ep-rep${v > 1 ? ' on' : ''}${open ? ' open' : ''}">${open
+        ? `<button type="button" data-epsub="${n}" ${again && again[n] ? '' : 'disabled'} aria-label="Odc. ${n}: jedno obejrzenie mniej" title="Jedno obejrzenie mniej">${ICON.minus}</button>`
+        : `<button type="button" data-eprep="${n}" aria-label="Odc. ${n}: obejrzany jeszcze raz" title="Obejrzany jeszcze raz${S.settings.backfill ? ' (bez daty)' : ' (dziś)'}">${ICON.repeat}</button>`}
+        <button type="button" class="ep-cnt num" data-epcnt="${n}" aria-expanded="${open}" aria-label="Odc. ${n}: widziany ${nUnit(v, 'time')}, popraw liczbę" title="Widziany ${nUnit(v, 'time')} · kliknij, żeby poprawić">${v}×</button>
+        ${open ? `<button type="button" data-epadd="${n}" aria-label="Odc. ${n}: jedno obejrzenie więcej, bez daty" title="Jedno obejrzenie więcej (bez daty)">${ICON.plus}</button>` : ''}</span>`;
     }
     function row(x) {
       const w = watched(x.n);
@@ -301,7 +329,7 @@ const Episodes = (() => {
         <button class="ep-chk" type="button" data-epchk="${x.n}" aria-pressed="${w}" ${onList ? '' : 'disabled'} title="${onList ? (w ? 'Odznacz odcinek' : 'Oznacz jako obejrzany · Shift+klik zaznacza zakres') : 'Dodaj anime do listy, żeby zaznaczać odcinki'}">${ICON.check}</button>
         <div class="ep-img">${x.img ? `<img src="${esc(x.img)}" alt="" loading="lazy" decoding="async" onerror="this.remove()">` : ''}<span class="num">${x.n}</span></div>
         <div class="ep-t"><b><span class="num">${x.n}.</span> ${esc(x.title || `Odcinek ${x.n}`)}</b>${x.ja ? `<small lang="ja">${esc(x.ja)}</small>` : ''}</div>
-        <div class="ep-meta">${x.date ? `<time class="num">${esc(fmtDateShort(new Date(`${x.date}T12:00:00`).getTime()))}</time>` : ''}${x.score != null ? `<span class="ep-score num">★${NF1.format(x.score)}</span>` : ''}${x.filler ? '<span class="ep-tag f">Filler</span>' : ''}${x.recap ? '<span class="ep-tag r">Recap</span>' : ''}${MyLinks.forEpisode(m, x.n).map((l) => `<a class="ep-link" href="${escUrl(l.url)}" target="_blank" rel="noopener noreferrer" title="${esc(l.name)} · odc. ${x.n}">${esc(l.name)}${ICON.ext}</a>`).join('')}</div>
+        <div class="ep-meta">${x.date ? `<time class="num">${esc(fmtDateShort(new Date(`${x.date}T12:00:00`).getTime()))}</time>` : ''}${x.score != null ? `<span class="ep-score num">★${NF1.format(x.score)}</span>` : ''}${x.filler ? '<span class="ep-tag f">Filler</span>' : ''}${x.recap ? '<span class="ep-tag r">Recap</span>' : ''}${MyLinks.forEpisode(m, x.n).map((l) => `<a class="ep-link" href="${escUrl(l.url)}" target="_blank" rel="noopener noreferrer" title="${esc(l.name)} · odc. ${x.n}">${esc(l.name)}${ICON.ext}</a>`).join('')}${repeatHtml(x.n)}</div>
       </li>`;
     }
     function panelHtml(d) {
@@ -328,10 +356,11 @@ const Episodes = (() => {
           <label><span class="sr">Do odcinka</span><input type="number" id="eps-to" min="1" max="${d.n}" inputmode="numeric" placeholder="do"></label>
           <button class="btn sm" type="button" data-eprange="1">${ICON.check}Obejrzane</button>
           <button class="btn ghost sm" type="button" data-eprange="0">Nieobejrzane</button>
-          <label class="switch sm"><input type="checkbox" id="eps-dated"${datedPref ? ' checked' : ''}><span>z dzisiejszą datą</span></label>
+          <button class="btn ghost sm" type="button" data-eprange="again" title="Dolicza po jednym obejrzeniu, bez zaczynania rewatcha">${ICON.repeat}${S.settings.backfill ? 'Powtórka' : 'Powtórka dziś'}</button>
+          <label class="switch sm"><input type="checkbox" id="eps-dated"${datedPref ? ' checked' : ''}><span>obejrzane z dzisiejszą datą</span></label>
           ${Lib.isRewatch(e) ? `<small class="muted">Zaznaczasz w: rewatch #${Lib.cur(e).n}</small>` : ''}
         </div>` : '<p class="eps-hint">Dodaj anime do listy, żeby zaznaczać obejrzane odcinki.</p>'}
-        ${slice.length ? `<ol class="eps-list">${slice.map(row).join('')}</ol>` : UI.empty('Brak odcinków w tym filtrze')}
+        ${slice.length ? `<ol class="eps-list">${slice.map(row).join('')}</ol>` : st.filter === 'again' ? UI.empty('Nic jeszcze nie powtarzasz', 'Kliknij ↻ przy odcinku, który obejrzałeś jeszcze raz.') : UI.empty('Brak odcinków w tym filtrze')}
         ${pages > 1 ? `<div class="eps-foot">${pager('')}</div>` : ''}
         <p class="src-note">Kadry, tytuły i daty: ani.zip (TheTVDB) i AniList. Fillery, recapy i oceny odcinków (skala 1–5): MyAnimeList${d.src === 'db' ? `, z bazy Disboard odświeżanej automatycznie${d.dbDay ? ` (ta seria sprawdzona ${esc(fmtDateShort(d.dbDay))})` : ''}` : ' przez Jikan'}. Oznaczenia fillerów dodają użytkownicy MAL, więc przy mniej znanych seriach bywają niepełne.${d.errors && d.errors.length ? ` Nie odpowiedziało: ${esc(d.errors.map((x) => x[0]).join(', '))}.` : ''}</p>`;
     }
@@ -360,7 +389,15 @@ const Episodes = (() => {
       const p = host.querySelector('#eps-panel');
       if (!p || !st.open) { render(); return; }
       const y = window.scrollY;
+      // fokus wraca na ten sam przycisk odcinka (obsługa klawiaturą)
+      const a = document.activeElement;
+      const key = a && p.contains(a) && ['epchk', 'eprep', 'epcnt', 'epsub', 'epadd'].find((k) => a.dataset[k]);
+      const n = key && a.dataset[key];
       render();
+      if (key) {
+        const el = host.querySelector(`[data-${key}="${n}"]:not(:disabled)`) || host.querySelector(`[data-epcnt="${n}"]`);
+        if (el) el.focus({ preventScroll: true });
+      }
       window.scrollTo(0, y);
     };
 
@@ -396,10 +433,19 @@ const Episodes = (() => {
         st.lastClick = n;
         return;
       }
+      const rp = ev.target.closest('.ep-rep button');
+      if (rp && !rp.disabled) {
+        const { eprep, epcnt, epsub, epadd } = rp.dataset;
+        if (eprep) repeat(m.id, [[Number(eprep), Number(eprep)]]);
+        else if (epcnt) { st.edit = st.edit === Number(epcnt) ? null : Number(epcnt); rerenderPanel(); }
+        else Lib.adjustRepeat(m.id, Number(epsub || epadd), epsub ? -1 : 1);
+        return;
+      }
       const rg = ev.target.closest('[data-eprange]');
       if (rg) {
         const a = Number(host.querySelector('#eps-from').value), b = Number(host.querySelector('#eps-to').value) || a;
         if (!a) { toast('Wpisz numer pierwszego odcinka.', { kind: 'warn' }); return; }
+        if (rg.dataset.eprange === 'again') { repeat(m.id, [[Math.min(a, b), Math.max(a, b)]]); return; }
         const want = rg.dataset.eprange === '1';
         const k = Lib.setEpisodes(m.id, Math.min(a, b), Math.max(a, b), want, { nodate: !datedPref });
         toast(k ? `${want ? 'Oznaczono jako obejrzane' : 'Odznaczono'}: odc. ${Math.min(a, b)}–${Math.max(a, b)} (${nUnit(k, 'episode')})${want && !datedPref ? ' · bez daty' : ''}` : 'Nic się nie zmieniło.', { kind: k ? 'ok' : 'warn' });
@@ -441,5 +487,5 @@ const Episodes = (() => {
     ctx.on('settings', render);
   }
 
-  return { init, detail, section, skipSet, flagsOf, scan, needScan, toRanges, inR, countR, rText, all, dbInfo: () => dbInfo };
+  return { init, detail, section, repeat, skipSet, flagsOf, scan, needScan, toRanges, inR, countR, rText, all, dbInfo: () => dbInfo };
 })();
