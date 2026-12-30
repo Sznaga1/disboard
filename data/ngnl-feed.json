@@ -1,33 +1,33 @@
 {
- "generatedAt": "2026-12-30T06:48:04.753Z",
+ "generatedAt": "2026-12-30T17:39:58.119Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 78
+   "added": 79
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 23
+   "added": 24
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 49,
-   "added": 33
+   "count": 48,
+   "added": 31
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 26
+   "added": 28
   },
   {
    "id": "ann",
@@ -664,6 +664,18 @@
    "source": "ダ・ヴィンチWeb",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mUEJhQk9KNVVraVNZRGZTdk5GYklOZkVvTUZ6bkp3VnREblpxZ21jMkNaZVJZUmN0OTdmZlJJblRrekhzRFJTblY1elQ0RXVMRnJ1bThlUlgwZlcwY2Rj?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "409a12cda1fef5f9",
+   "title": "【ラノベ名作タイトルをチェック】『ノゲノラ』＝『ノーゲーム・ノーライフ』、『ささピー』＝『佐々木とピーちゃん』、『まおリト』＝『魔王様、リトライ！』など、ライトノベルがKindle+で読み放題！ 5枚目/全5枚 1466682",
+   "date": "2026-12-11T08:00:00.000Z",
+   "summary": "",
+   "source": "ダ・ヴィンチWeb",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BNmJJS3RzZWVnWV9JSUExU1ozSkFzeDR3WW91NXV5MkppMG9aSVFfN3dRMjc0U0lYaGczQXBCMElSRnpjWDJrUkc4Mm5TRF9KNzZIMGhPR1pzQnI4a1NF?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -2613,6 +2625,18 @@
    "kind": "news"
   },
   {
+   "id": "0bf05b15ff1506c0",
+   "title": "「『ノーゲーム・ノーライフ ゼロ』 POP UP SHOP in AMNIBUS STORE -white-」が開催決定！",
+   "date": "2026-10-09T07:00:00.000Z",
+   "summary": "",
+   "source": "PR TIMES",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ibGRkYkJidnJ4ZWV6V0VZaWh0YVJiczZIdlVCNzQ3allBMlhLQXJLQ1ZicG1XcVl2RE9XOUlqOTVqN2owN252YmhzV0VfX0p4OXNvZmZsVUJUR2dNbC13WEFQZlNfZkVZSHVn?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "109443669d3c202f",
    "title": "ノゲノラ チア POP UP SHOP in 渋谷モディ 10月30日より開催!",
    "date": "2026-10-07T07:00:00.000Z",
@@ -3141,18 +3165,6 @@
    "kind": "merch"
   },
   {
-   "id": "fd71d0e655038988",
-   "title": "Prime 1 Studio's New \"PRISMA WING\" Brand Unveils Massive ACG Figure Lineup!",
-   "date": "2026-07-03T07:12:59.000Z",
-   "summary": "",
-   "source": "玩具人 TOY PEOPLE",
-   "via": "Google News: merch (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ydmNaZjdGUHVGZGY3d2s4X0NxVnUzVW4tVW9jVVlMS2tZM1ZvZ3BpSnJBaWZObzdmYlZjMk41RHVzejl4aXNfekxBZGdEY3M?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
    "id": "f9e2a44e2db1bf96",
    "title": "10 Classic 2010s Anime Series That Are Unwatchable Today",
    "date": "2026-07-03T07:00:00.000Z",
@@ -3628,18 +3640,6 @@
    "source": "PR TIMES",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZVWtjMzVZcWFVa2VxeTgzelFOQmZhNVhWeGI2V00wQk5nTUlvQl9EQjBUTUVER2RZZnU4SDBtTkstWl9UYUlMSVdPSXg0WG94OHhLOVJVT0ZyX0FMU25qbDRoSGN0RUxEc1RF?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "5919eb4ea2b93411",
-   "title": "No Game No Life Surges in Official Ranking With 1st New Release in 3 Years",
-   "date": "2026-05-10T07:00:00.000Z",
-   "summary": "",
-   "source": "Comic Book Resources",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRYWxVUlZ6NG1vMVlLMFdzQ2xBT0hfblhuUUlsOUtUa1dqUzk3OTJFZ2Fmblk1eXl5bEc2bHFQa3RQbkl0amVqRTI2S0lPbTNoTnlrSWFnSV9rSFBMYkR2RDJXVWRiQnc?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
