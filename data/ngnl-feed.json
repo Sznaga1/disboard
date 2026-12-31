@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T06:47:37.230Z",
+ "generatedAt": "2026-12-31T16:30:22.994Z",
  "sources": [
   {
    "id": "gnews-en",
@@ -19,8 +19,8 @@
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 48,
-   "added": 32
+   "count": 49,
+   "added": 34
   },
   {
    "id": "gnews-merch-ja",
@@ -44,6 +44,18 @@
   }
  ],
  "items": [
+  {
+   "id": "33e7b80fb0acfa2b",
+   "title": "7 Masterpiece Anime With No Endings",
+   "date": "2026-12-31T16:25:17.000Z",
+   "summary": "",
+   "source": "Comic Book Resources",
+   "via": "Google News (EN)",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15V2w5VzZTeXExOU1VVTVtYWhhNTFvQkRZNllaV21RSkJnNHJpXzNieko3LUxKNzQxRjJjeVpfb0x4WVpSeFNOSGZ0RWZzcjJWQkZoeFQxc3JNYkpjclE?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
   {
    "id": "704abd52a32d0233",
    "title": "No Game No Life: Zero",
@@ -436,6 +448,18 @@
    "source": "PR TIMES",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DVVlQY0MwRjd1YU8wdDBPNGU2ckJTakJtSldhekFNYVNoR1RwOEVMWTFGQmkwcEk2ajFEMng1MWpuNW9MRW0xLUFxdHVxYmdyUlg2aEgxNXdVbm84bzloWkZycVYyZmtiaWhr?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
+   "id": "378f2334cef3ad1d",
+   "title": "『ノーゲーム・ノーライフ ゼロ』のトレーディング場面写グリッター缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+   "date": "2026-12-15T08:00:00.000Z",
+   "summary": "",
+   "source": "アニメ！アニメ！",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BcExiLVpXeHZsRnBpZjR4bmhOS0FOMWllYkprQl9SVGV1bWx2TGxNekVxZjE0ajBPVm9QZ01BcWMtUndXYTlZS19vS1VvV0xsdEV3NFZEZEljYXFpWV9VSHRaaTFDZWFjQ2c?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -2018,7 +2042,7 @@
    "date": "2026-11-06T08:00:00.000Z",
    "summary": "",
    "source": "ニコニコニュース",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9OaDA2M2hWZXBxOVJ0RjI4UDdUX2d4SmRFd2ZNZWZvTVRCa3VxcWc0VTZQSTZwdnBZZDVIdnJEaWxYRy0yalBHM0xaTXp0b2FmTmF4NQ?oc=5",
    "image": null,
    "price": null,
@@ -2126,7 +2150,7 @@
    "date": "2026-11-06T08:00:00.000Z",
    "summary": "",
    "source": "インサイド",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzREFRMW9XZlhRV0dyaWhyV0NNR2dPRkhqZHlUY2hBNFNqd3ZyMzdwbWxqcmNxRE1WaGdMcTZURVVvS2tucDVra2dQTXV1WGtwMDNaRFEwUUNRcDg1X1ZreGRLaTd6UGVhcHM0ZFJBOGdOUQ?oc=5",
    "image": null,
    "price": null,
@@ -3338,7 +3362,7 @@
    "date": "2026-06-23T07:00:00.000Z",
    "summary": "",
    "source": "電撃オンライン",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlWGVsYjNEamU1Rk1BamFudkJDdTd0ODhKVGhPRHVjclhZOWpNRFAybnZkS3NLNjNoSzBDNWNlXzQzeUFldF9TT0pJTjVVdXNQRllTejRQZ2FPTDRTOTRoVXpEVmVHSndqUDRmMQ?oc=5",
    "image": null,
    "price": null,
@@ -3616,30 +3640,6 @@
    "source": "IMDb",
    "via": "Google News (EN)",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LRk1KZUZkRFEwRDBXdlhrd3JkTTVTVHUyNmgzTjVJaXZTbzJPNjBtZG9WWm5pNDVZOF9rQXRjVDY0VzlLa2wxYUtEcGFuVjZmRklCUmNmZ3h3elh5MmVQTg?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "a1821e88894cfa05",
-   "title": "No Game No Life Surges in Official Ranking With 1st New Release in 3 Years",
-   "date": "2026-05-16T07:11:40.000Z",
-   "summary": "",
-   "source": "IMDb",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RNzRXM2p6b01BeWtnRjJSODhZV2daclc0R09KdTc0T2pzZHRDYmdkdE9OWE16Y2F5UndMb1Zpbnl4QzQyRFdUZ3dBTjVuRXR1UGdvVG9lSjJIVUt1c1pTcw?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "c13d514851e235af",
-   "title": "\"No Game No Life: Zero\" Pop-Up Shop Coming to Ueno Marui",
-   "date": "2026-05-15T07:00:00.000Z",
-   "summary": "",
-   "source": "haveagood-holiday.com",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVzd1dUcxOFZqdGZhVXJRRXN6dHhlcnlYZV84Qm8wNUxOR1g4SThDZ1RyQlZpa281ZUdsbnp2c3ZXcU1lVzMtdXRJT3RYRGt2WWtYLUFGUU5uSFBGVUlIQ2JMUU42bkZvelFlTFgyV3NoOWI3MjUwZTBLRXhJWWVPMWNwLVhLS2V6dkJ0SW1tMUdMeGM?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
