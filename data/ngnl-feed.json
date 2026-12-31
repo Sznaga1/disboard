@@ -1,33 +1,33 @@
 {
- "generatedAt": "2026-12-30T22:15:01.814Z",
+ "generatedAt": "2026-12-31T06:47:37.230Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 80
+   "added": 82
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 23
+   "added": 24
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
    "count": 48,
-   "added": 33
+   "added": 32
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 29
+   "added": 28
   },
   {
    "id": "ann",
@@ -208,6 +208,18 @@
    "source": "ライブドアニュース",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5xY2V4NDZEcUItNVVZOWpDSVJablNlNWRtR2NMaFBfM0Y3dUU0ZlczcTNoVl9qRXMxYUZGcm5GRVlaT3FqU2xydzEwTlIySVZCdEx0T0R1QjBObWhQcThORUl1ZzBPNmNoME01LVRZZGpRNmhIYVFv?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "1c4c9370a3ec07a3",
+   "title": "【画像】『ノーゲーム・ノーライフ』から「arma bianca」 × 「アニメイト」の共同ブランド「arti-mate」によるオリジナルアパレル、雑貨のアニメイト限定販売が決定！ 5/11 - ライブドアニュース",
+   "date": "2026-12-24T03:00:00.000Z",
+   "summary": "",
+   "source": "ライブドアニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5NbTJ3OU9Ka0FzLW9PdnFId29GZk1jLXRqWXdQUlF5MERrMEUtcHhvZ3NnNm53WDJhRjBrYlgzNkRrVVlQQzZFd1d4UU9mdXR5R0QtT1lHMnhxU1kxUm5qX0VFNVcwTk9YQWtSbTBEZHJfdFJKRFlR?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -417,6 +429,18 @@
    "kind": "merch"
   },
   {
+   "id": "be7f1e7ded634a1a",
+   "title": "『ノーゲーム・ノーライフ ゼロ』のトレーディング場面写グリッター缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+   "date": "2026-12-15T08:00:00.000Z",
+   "summary": "",
+   "source": "PR TIMES",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DVVlQY0MwRjd1YU8wdDBPNGU2ckJTakJtSldhekFNYVNoR1RwOEVMWTFGQmkwcEk2ajFEMng1MWpuNW9MRW0xLUFxdHVxYmdyUlg2aEgxNXdVbm84bzloWkZycVYyZmtiaWhr?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
    "id": "792e6dfc149340c6",
    "title": "『ノーゲーム・ノーライフ ゼロ』のトレーディング場面写グリッター缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
    "date": "2026-12-15T06:00:30.000Z",
@@ -460,18 +484,6 @@
    "source": "PR TIMES",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wMVBMQkxDSWxHN2hkSWIxWDI4OXd2NnZPbHhKSDNVSVRSY0loU3RyV1NVSWhNTFRuWml1UFpyRXBHRUppT3kwcXV6MDY2a3pQTGxLaTVxVHhYdy1LMWcyN1VGOTdEWW1IelE?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "be7f1e7ded634a1a",
-   "title": "『ノーゲーム・ノーライフ ゼロ』のトレーディング場面写グリッター缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
-   "date": "2026-12-15T01:04:47.000Z",
-   "summary": "",
-   "source": "PR TIMES",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DVVlQY0MwRjd1YU8wdDBPNGU2ckJTakJtSldhekFNYVNoR1RwOEVMWTFGQmkwcEk2ajFEMng1MWpuNW9MRW0xLUFxdHVxYmdyUlg2aEgxNXdVbm84bzloWkZycVYyZmtiaWhr?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
@@ -688,6 +700,18 @@
    "source": "ダ・ヴィンチWeb",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BNmJJS3RzZWVnWV9JSUExU1ozSkFzeDR3WW91NXV5MkppMG9aSVFfN3dRMjc0U0lYaGczQXBCMElSRnpjWDJrUkc4Mm5TRF9KNzZIMGhPR1pzQnI4a1NF?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "5cb9681d808049bd",
+   "title": "【ラノベ名作タイトルをチェック】『ノゲノラ』＝『ノーゲーム・ノーライフ』、『ささピー』＝『佐々木とピーちゃん』、『まおリト』＝『魔王様、リトライ！』など、ライトノベルがKindle+で読み放題！ 1枚目/全5枚 1466682",
+   "date": "2026-12-11T08:00:00.000Z",
+   "summary": "",
+   "source": "ダ・ヴィンチWeb",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yLVFJUTRQOFkxX3NVb3JBc09FREg1RmlqaDhPQjY3ZXo1ME1YMENXVFZsRER3ZFhIeXZHY3FoMUFtY1Jadng2aFVmUzVyUTdGa2szemVPT2hEV2hiaWtr?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -1994,7 +2018,7 @@
    "date": "2026-11-06T08:00:00.000Z",
    "summary": "",
    "source": "ニコニコニュース",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9OaDA2M2hWZXBxOVJ0RjI4UDdUX2d4SmRFd2ZNZWZvTVRCa3VxcWc0VTZQSTZwdnBZZDVIdnJEaWxYRy0yalBHM0xaTXp0b2FmTmF4NQ?oc=5",
    "image": null,
    "price": null,
@@ -2102,7 +2126,7 @@
    "date": "2026-11-06T08:00:00.000Z",
    "summary": "",
    "source": "インサイド",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzREFRMW9XZlhRV0dyaWhyV0NNR2dPRkhqZHlUY2hBNFNqd3ZyMzdwbWxqcmNxRE1WaGdMcTZURVVvS2tucDVra2dQTXV1WGtwMDNaRFEwUUNRcDg1X1ZreGRLaTd6UGVhcHM0ZFJBOGdOUQ?oc=5",
    "image": null,
    "price": null,
@@ -3129,18 +3153,6 @@
    "kind": "merch"
   },
   {
-   "id": "215fc67dbbfce55b",
-   "title": "Good Smile Company Unveils \"NO GAME NO LIFE Shiro -Yu Kamiya Art Works-\" 1/7 Scale Figure, Capturing Vibrant Original Art!",
-   "date": "2026-07-16T08:04:03.000Z",
-   "summary": "",
-   "source": "玩具人 TOY PEOPLE",
-   "via": "Google News: merch (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IZFBsU182bjVtbENZNGdNeGZZNnRpU0QtdVF6VmUtS3dsZmFwMHdYMV9POFFHaVUycnhsTTBNaEpRbkxFaHVQVHUyMERYZk0?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
    "id": "ed0258780aa8fdd3",
    "title": "5 Masterpiece Isekai Anime Better Than No Game, No Life",
    "date": "2026-07-16T07:00:00.000Z",
@@ -3542,7 +3554,7 @@
    "date": "2026-05-29T07:00:00.000Z",
    "summary": "",
    "source": "コラボカフェ",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNc3dvb2w1eFVMWk9pLUJfSGFUaHpFM1FaaHVsSlA0M2VhQTJMT29lVkRpRENaUEkwWHdoTTNyRzlWbmpHcTdDNHhjMmRMSXEwczlQUzQzWHQ4RFlhRkRWRnJJcTJsbUlCS24tT3NXM2lLZGpKdTZFUkpJaS1RU0VHSElKa2lVeGNmY21R?oc=5",
    "image": null,
    "price": null,
@@ -3628,18 +3640,6 @@
    "source": "haveagood-holiday.com",
    "via": "Google News (EN)",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVzd1dUcxOFZqdGZhVXJRRXN6dHhlcnlYZV84Qm8wNUxOR1g4SThDZ1RyQlZpa281ZUdsbnp2c3ZXcU1lVzMtdXRJT3RYRGt2WWtYLUFGUU5uSFBGVUlIQ2JMUU42bkZvelFlTFgyV3NoOWI3MjUwZTBLRXhJWWVPMWNwLVhLS2V6dkJ0SW1tMUdMeGM?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "5ee1c253b2026b34",
-   "title": "「『ノーゲーム・ノーライフ ゼロ』POP UP SHOP in マルイ」の開催が決定！",
-   "date": "2026-05-14T07:00:00.000Z",
-   "summary": "",
-   "source": "PR TIMES",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LYzUyVWNwcUF3WmVyMWJwT0N3SUV1alJMcGFpQzNpS0IyVVRoWHhxeGVFbHJFOEVLcUZhZUtoXzFpcDJJek52eENlS0FqQTgyVDlhYVo3WlpPQ0FzdWFYNG1keHJIbG5vbnc?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
