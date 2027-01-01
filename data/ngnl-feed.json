@@ -1,33 +1,33 @@
 {
- "generatedAt": "2027-01-01T01:27:06.741Z",
+ "generatedAt": "2027-01-01T12:56:14.048Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 82
+   "added": 83
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 24
+   "added": 27
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
    "count": 49,
-   "added": 35
+   "added": 36
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 26
+   "added": 23
   },
   {
    "id": "ann",
@@ -124,6 +124,18 @@
    "source": "ニコニコニュース",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CUkRQQkpyTVZ3Vm56ZWNoWk92aGxJUzhWeXJNVkt1NGpZQXZXYTZKc0FzdmpLX0pIdGVkUGIwNklEN2VrTVNvUTJFaUQ2SzgzQkxFUFNqYUpkUWpSRlN4VzZzLXRfNnZs?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
+   "id": "0dbc7cf0587916f2",
+   "title": "『ノーゲーム・ノーライフ』から「arma bianca」 × 「アニメイト」の共同ブランド「arti-mate」によるオリジナルアパレル、雑貨のアニメイト限定販売が決定！",
+   "date": "2026-12-24T10:15:38.000Z",
+   "summary": "",
+   "source": "ニコニコニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xR2t3ejQ3RF9zaWJWWXJfWWdVX1hjeEVSa0dpOE5SMUFFUk5NTXJNM0NfbmlBcHR2WmRLS2JOZTNseHRJbVMwNkQzNmlpc1F1WXN5VA?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -237,6 +249,18 @@
    "kind": "news"
   },
   {
+   "id": "1cf3b4b27c00fc0f",
+   "title": "『ノーゲーム・ノーライフ』から「arma bianca」 × 「アニメイト」の共同ブランド「arti-mate」によるオリジナルアパレル、雑貨のアニメイト限定販売が決定！",
+   "date": "2026-12-24T03:00:00.000Z",
+   "summary": "",
+   "source": "産経ニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yWWhNelB2U0tOWnVZRnZzT0EyVjdyRnhXeXlmVUpodzZKbWg1NVd4YVZKT2pPOTR5d0VUbjBoNnVla0lfLW5GdVFlOWQ5dFh1QUVGWGNMUmlQNGhhSDN6UFZmYS1oWF9Bci0wQVR5NnJHVlFaSHVldnk3NA?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "59660160d735acdc",
    "title": "No Game No Life Season 2: Release Date and News (2026)",
    "date": "2026-12-22T11:24:54.000Z",
@@ -299,7 +323,7 @@
   {
    "id": "63be8edc5e2c6ccd",
    "title": "【インタビュー】ミラン・ケストレルが語るアニメ愛――『フルメタル・パニック！』の日常と、『ノーゲーム・ノーライフ』の泥",
-   "date": "2026-12-18T03:09:23.000Z",
+   "date": "2026-12-18T08:00:00.000Z",
    "summary": "",
    "source": "ニコニコニュース",
    "via": "Google News (JP)",
@@ -465,6 +489,18 @@
    "kind": "merch"
   },
   {
+   "id": "7ef39663a178f899",
+   "title": "『ノーゲーム・ノーライフ』のトレーディング 『 』 場面写メタリック缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+   "date": "2026-12-15T08:00:00.000Z",
+   "summary": "",
+   "source": "イザ！",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42WE91OGdsd1NFV3hJaTJ4UlpidjJlX094N1Mzc0Y1bU1HQVhraDhOV3lCYXY5Ykt3UVNJZW1pZ3NFZTQ1dklpeEt0b0IzSTlMQTVUaWxkU2ppTEViYUt3d0xpeUxxSktNbHc4OWt4T1U1T2lQV0ZqTUJB?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
    "id": "792e6dfc149340c6",
    "title": "『ノーゲーム・ノーライフ ゼロ』のトレーディング場面写グリッター缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
    "date": "2026-12-15T06:00:30.000Z",
@@ -554,7 +590,7 @@
    "date": "2026-12-12T08:00:00.000Z",
    "summary": "",
    "source": "Dtimes",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB6cWZSdkwxWEVfYjgwSUJzcFNIOU9LYVp5N2xhZnhGdXFlTTFpMi1UVXVxelZKWnA4R1ZsUTZ3V20zMlNHV3c?oc=5",
    "image": null,
    "price": null,
@@ -3604,42 +3640,6 @@
    "source": "IMDb",
    "via": "Google News (EN)",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wN0FrTVF5VEF1aWZaZm9DdTIxSUJUTTIxSy1GaTdMWHp5dVNsczFSODI5YUJXNG1oMEpaUGFoZU9MakdhWGR0SjJRMHU5TFJLVE45eUZxQW1OaEhmZEdSRHNlSU81VkpNSTRoMV9kNA?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "8a2c84076a869b45",
-   "title": "Weekly Figure Roundup: 10 May, 2026 to 16 May, 2026",
-   "date": "2026-05-17T07:00:00.000Z",
-   "summary": "",
-   "source": "Tokyo Otaku Mode",
-   "via": "Google News: merch (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWEFRbWtQenVEazlDc2JYSFU4emh2Q3pZQ25EV0FmM0NFZXRGWjhHeUVDTlhUNDRKejFVYU1SMGRoaE13UmJ1aVB2NFhGa3EtWF9ZRUxsX2o2YnpIdUNadXg3MVFhT2gwdlpIcmNCZDNaUmVJWVdUcW1penBWd011Y19acENEWVp1dm1ucm1TamEwOEwzRWlTc2tIQXBQVlE4NHc?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "43cd1eee21cac16f",
-   "title": "No Game No Life Surges in Official Ranking With 1st New Release in 3 Years",
-   "date": "2026-05-16T14:04:14.000Z",
-   "summary": "",
-   "source": "IMDb",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LRk1KZUZkRFEwRDBXdlhrd3JkTTVTVHUyNmgzTjVJaXZTbzJPNjBtZG9WWm5pNDVZOF9rQXRjVDY0VzlLa2wxYUtEcGFuVjZmRklCUmNmZ3h3elh5MmVQTg?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "a1821e88894cfa05",
-   "title": "No Game No Life Surges in Official Ranking With 1st New Release in 3 Years",
-   "date": "2026-05-16T07:11:40.000Z",
-   "summary": "",
-   "source": "IMDb",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RNzRXM2p6b01BeWtnRjJSODhZV2daclc0R09KdTc0T2pzZHRDYmdkdE9OWE16Y2F5UndMb1Zpbnl4QzQyRFdUZ3dBTjVuRXR1UGdvVG9lSjJIVUt1c1pTcw?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
