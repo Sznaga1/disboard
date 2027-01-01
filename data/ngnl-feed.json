@@ -1,33 +1,33 @@
 {
- "generatedAt": "2027-01-01T12:56:14.048Z",
+ "generatedAt": "2027-01-01T22:19:46.297Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 83
+   "added": 84
   },
   {
    "id": "gnews-ja",
    "name": "Google News (JP)",
    "ok": true,
    "count": 100,
-   "added": 27
+   "added": 25
   },
   {
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 49,
-   "added": 36
+   "count": 50,
+   "added": 38
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 23
+   "added": 22
   },
   {
    "id": "ann",
@@ -117,6 +117,18 @@
    "kind": "news"
   },
   {
+   "id": "7d88aefccfc6cb26",
+   "title": "『ノーゲーム・ノーライフ』から「arma bianca」 × 「アニメイト」の共同ブランド「arti-mate」によるオリジナルアパレル、雑貨のアニメイト限定販売が決定！",
+   "date": "2026-12-24T15:10:00.000Z",
+   "summary": "",
+   "source": "時事ドットコム",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqMzBSYVd5b2lvQ1BSUVN2c2Z0Zm5CS012d1E4S0R6alRGeG1panBzX3V4ZllsQ2JzU0xxVFFSekJOUjlNZDJFY1FNanhkVVFGWmJHbDVuY3hlUWRTM24yTkxjQ2dQQVE1cDk0?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "f653c890ab100db9",
    "title": "『ノーゲーム・ノーライフ』から「arma bianca」 × 「アニメイト」の共同ブランド「arti-mate」によるオリジナルアパレル、雑貨のアニメイト限定販売が決定！",
    "date": "2026-12-24T10:15:38.000Z",
@@ -153,6 +165,18 @@
    "kind": "news"
   },
   {
+   "id": "f66ce613c909e9d7",
+   "title": "『ノーゲーム・ノーライフ』から「arma bianca」 × 「アニメイト」の共同ブランド「arti-mate」によるオリジナルアパレル、雑貨のアニメイト限定販売が決定！",
+   "date": "2026-12-24T08:00:00.000Z",
+   "summary": "",
+   "source": "PR TIMES",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55dmVUYlFhYkN5dE1td0czcFpuTzVOWkFRTGhEY3FCYWtMUi1mX1lzdkE3OXVqNjhmanJlUF9tT19CTHRnajAtaEZtOUhBYlBfZklvaXY3eFg3WmJVNlFrZGV5bk85alBqLVFj?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "3899471e2fe83457",
    "title": "『ノーゲーム・ノーライフ』「arti-mate」｜「白」の私服デートコーデを服や雑貨に",
    "date": "2026-12-24T03:23:45.000Z",
@@ -184,18 +208,6 @@
    "source": "Dellows News",
    "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE55TEFqMW9LVnVYOXF1UVNsbEd2TWpYWV83Mi1TUWJZQmtJUFR6ZFR6ZGNjTWQtV0JMQ0wzZWlGdF9JVlgwNVZN?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
-  },
-  {
-   "id": "f66ce613c909e9d7",
-   "title": "『ノーゲーム・ノーライフ』から「arma bianca」 × 「アニメイト」の共同ブランド「arti-mate」によるオリジナルアパレル、雑貨のアニメイト限定販売が決定！",
-   "date": "2026-12-24T03:00:02.000Z",
-   "summary": "",
-   "source": "PR TIMES",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55dmVUYlFhYkN5dE1td0czcFpuTzVOWkFRTGhEY3FCYWtMUi1mX1lzdkE3OXVqNjhmanJlUF9tT19CTHRnajAtaEZtOUhBYlBfZklvaXY3eFg3WmJVNlFrZGV5bk85alBqLVFj?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
@@ -263,7 +275,7 @@
   {
    "id": "59660160d735acdc",
    "title": "No Game No Life Season 2: Release Date and News (2026)",
-   "date": "2026-12-22T11:24:54.000Z",
+   "date": "2026-12-22T08:00:00.000Z",
    "summary": "",
    "source": "FuransuJapon",
    "via": "Google News (EN)",
@@ -395,7 +407,7 @@
   {
    "id": "d5395beb3d15de23",
    "title": "『ノーゲーム・ノーライフ』のオンラインくじが登場 踊り子姿の描き下ろしイラストを使用したオリジナルグッズがラインナップ",
-   "date": "2026-12-16T00:32:52.000Z",
+   "date": "2026-12-16T00:32:21.000Z",
    "summary": "",
    "source": "ラノベニュースオンライン",
    "via": "Google News: グッズ (JP)",
@@ -501,6 +513,18 @@
    "kind": "merch"
   },
   {
+   "id": "e722bc49e7fc32c1",
+   "title": "『ノーゲーム・ノーライフ』のトレーディング 『 』",
+   "date": "2026-12-15T08:00:00.000Z",
+   "summary": "",
+   "source": "ニコニコニュース",
+   "via": "Google News: グッズ (JP)",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsLS1VVTVhWWRFakxZVHBYTHljQ2xCYUdia1dzdGs3RFJzelBFeHdkek9WbjVZYThVdWVxUi1ZY0c4VGtHZl9BWDdXc1N3VHpaVlZIdQ?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "792e6dfc149340c6",
    "title": "『ノーゲーム・ノーライフ ゼロ』のトレーディング場面写グリッター缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
    "date": "2026-12-15T06:00:30.000Z",
@@ -511,18 +535,6 @@
    "image": null,
    "price": null,
    "kind": "merch"
-  },
-  {
-   "id": "e722bc49e7fc32c1",
-   "title": "『ノーゲーム・ノーライフ』のトレーディング 『 』",
-   "date": "2026-12-15T05:51:19.000Z",
-   "summary": "",
-   "source": "ニコニコニュース",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsLS1VVTVhWWRFakxZVHBYTHljQ2xCYUdia1dzdGs3RFJzelBFeHdkek9WbjVZYThVdWVxUi1ZY0c4VGtHZl9BWDdXc1N3VHpaVlZIdQ?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
   },
   {
    "id": "a33075ec7c53c29f",
@@ -2150,7 +2162,7 @@
    "date": "2026-11-06T08:00:00.000Z",
    "summary": "",
    "source": "玩具人 TOY PEOPLE",
-   "via": "Google News: merch (EN)",
+   "via": "Google News (EN)",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9veE5CU2dXQ002ZWRzU21ralNEOE9ocXRwcnBzWTgtNzh4OGtDZkEwUFhEZVpfVWZQb0FBekhuLXVnZUlkeV9Qb0FFVElwV2xC?oc=5",
    "image": null,
    "price": null,
@@ -2534,7 +2546,7 @@
    "date": "2026-10-25T07:00:00.000Z",
    "summary": "",
    "source": "ラノベニュースオンライン",
-   "via": "Google News (JP)",
+   "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hbTM0dzh4VnBOUkJ2ZFdiYl9HUzVNTGRDREo5TTN6X203ZVJFekdHdWsyaDdmQkRUNklsZld1LXo3TEZNVk9NaDllSQ?oc=5",
    "image": null,
    "price": null,
@@ -3631,18 +3643,6 @@
    "image": null,
    "price": null,
    "kind": "merch"
-  },
-  {
-   "id": "dfe04ab5e33ed8de",
-   "title": "No Game No Life Specials (2014)",
-   "date": "2026-05-19T08:39:44.000Z",
-   "summary": "",
-   "source": "IMDb",
-   "via": "Google News (EN)",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wN0FrTVF5VEF1aWZaZm9DdTIxSUJUTTIxSy1GaTdMWHp5dVNsczFSODI5YUJXNG1oMEpaUGFoZU9MakdhWGR0SjJRMHU5TFJLVE45eUZxQW1OaEhmZEdSRHNlSU81VkpNSTRoMV9kNA?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "news"
   }
  ]
 }
