@@ -1,12 +1,12 @@
 {
- "generatedAt": "2027-01-01T22:19:46.297Z",
+ "generatedAt": "2027-01-02T06:44:06.687Z",
  "sources": [
   {
    "id": "gnews-en",
    "name": "Google News (EN)",
    "ok": true,
    "count": 100,
-   "added": 84
+   "added": 85
   },
   {
    "id": "gnews-ja",
@@ -19,15 +19,15 @@
    "id": "gnews-merch-en",
    "name": "Google News: merch (EN)",
    "ok": true,
-   "count": 50,
-   "added": 38
+   "count": 48,
+   "added": 34
   },
   {
    "id": "gnews-merch-ja",
    "name": "Google News: グッズ (JP)",
    "ok": true,
    "count": 100,
-   "added": 22
+   "added": 32
   },
   {
    "id": "ann",
@@ -177,6 +177,18 @@
    "kind": "news"
   },
   {
+   "id": "1cf3b4b27c00fc0f",
+   "title": "『ノーゲーム・ノーライフ』から「arma bianca」 × 「アニメイト」の共同ブランド「arti-mate」によるオリジナルアパレル、雑貨のアニメイト限定販売が決定！",
+   "date": "2026-12-24T08:00:00.000Z",
+   "summary": "",
+   "source": "産経ニュース",
+   "via": "Google News (JP)",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yWWhNelB2U0tOWnVZRnZzT0EyVjdyRnhXeXlmVUpodzZKbWg1NVd4YVZKT2pPOTR5d0VUbjBoNnVla0lfLW5GdVFlOWQ5dFh1QUVGWGNMUmlQNGhhSDN6UFZmYS1oWF9Bci0wQVR5NnJHVlFaSHVldnk3NA?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "3899471e2fe83457",
    "title": "『ノーゲーム・ノーライフ』「arti-mate」｜「白」の私服デートコーデを服や雑貨に",
    "date": "2026-12-24T03:23:45.000Z",
@@ -261,20 +273,20 @@
    "kind": "news"
   },
   {
-   "id": "1cf3b4b27c00fc0f",
-   "title": "『ノーゲーム・ノーライフ』から「arma bianca」 × 「アニメイト」の共同ブランド「arti-mate」によるオリジナルアパレル、雑貨のアニメイト限定販売が決定！",
-   "date": "2026-12-24T03:00:00.000Z",
+   "id": "59660160d735acdc",
+   "title": "No Game No Life Season 2: Release Date and News (2026)",
+   "date": "2026-12-22T08:00:00.000Z",
    "summary": "",
-   "source": "産経ニュース",
-   "via": "Google News (JP)",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yWWhNelB2U0tOWnVZRnZzT0EyVjdyRnhXeXlmVUpodzZKbWg1NVd4YVZKT2pPOTR5d0VUbjBoNnVla0lfLW5GdVFlOWQ5dFh1QUVGWGNMUmlQNGhhSDN6UFZmYS1oWF9Bci0wQVR5NnJHVlFaSHVldnk3NA?oc=5",
+   "source": "FuransuJapon",
+   "via": "Google News (EN)",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52Y21va1BhRWx6TmlPN3pxbE96SDh6RVZLYV93WHlMMzRpQjEyTUxvTWtyc2lGb25hNzg2b2p6MDN3NDJJRDU1LW9rLW1EUWlRM0dRQ3Y0N0VIUUJCMjN2VHNsOA?oc=5",
    "image": null,
    "price": null,
    "kind": "news"
   },
   {
-   "id": "59660160d735acdc",
-   "title": "No Game No Life Season 2: Release Date and News (2026)",
+   "id": "8da8fa94b5a48bcc",
+   "title": "No Game No Life Season 2: Release Date and News (2027)",
    "date": "2026-12-22T08:00:00.000Z",
    "summary": "",
    "source": "FuransuJapon",
@@ -494,7 +506,7 @@
    "date": "2026-12-15T08:00:00.000Z",
    "summary": "",
    "source": "アニメ！アニメ！",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BcExiLVpXeHZsRnBpZjR4bmhOS0FOMWllYkprQl9SVGV1bWx2TGxNekVxZjE0ajBPVm9QZ01BcWMtUndXYTlZS19vS1VvV0xsdEV3NFZEZEljYXFpWV9VSHRaaTFDZWFjQ2c?oc=5",
    "image": null,
    "price": null,
@@ -518,7 +530,7 @@
    "date": "2026-12-15T08:00:00.000Z",
    "summary": "",
    "source": "ニコニコニュース",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsLS1VVTVhWWRFakxZVHBYTHljQ2xCYUdia1dzdGs3RFJzelBFeHdkek9WbjVZYThVdWVxUi1ZY0c4VGtHZl9BWDdXc1N3VHpaVlZIdQ?oc=5",
    "image": null,
    "price": null,
@@ -710,7 +722,7 @@
    "date": "2026-12-11T08:00:00.000Z",
    "summary": "",
    "source": "PR TIMES",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sMk5IeWJVRHB4MGtXSFlVMUR1UFQzWEx5YU5od2NxWnk4dFFjZng3Q25wVHB4b2t4U0ltMFdFd2ZhVWY5NkhRNmxzUGZBUmxiSjZHbXQxLXdDTWRhYVNVaU1hY0M0TlNieXZV?oc=5",
    "image": null,
    "price": null,
@@ -1550,7 +1562,7 @@
    "date": "2026-11-24T08:00:00.000Z",
    "summary": "",
    "source": "インサイド",
-   "via": "Google News: グッズ (JP)",
+   "via": "Google News (JP)",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OM2ZhcS1VYzBHd09pMWtaanBwaHoxNndEZk9JWHlSem9uaUk0OUxCbmVRVGN5TUZLczdhWWQwd21yaUdPYTE1T29yd0ExQXEyOGE3V1ZXcTB6bG14c29BcHhWSWtPWE1yd0s5M05nb1FwZw?oc=5",
    "image": null,
    "price": null,
@@ -2162,7 +2174,7 @@
    "date": "2026-11-06T08:00:00.000Z",
    "summary": "",
    "source": "玩具人 TOY PEOPLE",
-   "via": "Google News (EN)",
+   "via": "Google News: merch (EN)",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9veE5CU2dXQ002ZWRzU21ralNEOE9ocXRwcnBzWTgtNzh4OGtDZkEwUFhEZVpfVWZQb0FBekhuLXVnZUlkeV9Qb0FFVElwV2xC?oc=5",
    "image": null,
    "price": null,
@@ -3225,6 +3237,18 @@
    "kind": "merch"
   },
   {
+   "id": "215fc67dbbfce55b",
+   "title": "Good Smile Company Unveils \"NO GAME NO LIFE Shiro -Yu Kamiya Art Works-\" 1/7 Scale Figure, Capturing Vibrant Original Art!",
+   "date": "2026-07-16T08:04:03.000Z",
+   "summary": "",
+   "source": "玩具人 TOY PEOPLE",
+   "via": "Google News: merch (EN)",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IZFBsU182bjVtbENZNGdNeGZZNnRpU0QtdVF6VmUtS3dsZmFwMHdYMV9POFFHaVUycnhsTTBNaEpRbkxFaHVQVHUyMERYZk0?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "merch"
+  },
+  {
    "id": "ed0258780aa8fdd3",
    "title": "5 Masterpiece Isekai Anime Better Than No Game, No Life",
    "date": "2026-07-16T07:00:00.000Z",
@@ -3525,6 +3549,18 @@
    "kind": "merch"
   },
   {
+   "id": "ce5c2799deba02fb",
+   "title": "Artist Yuu Kamiya of \"No Game No Life\" Fame Declares: \"I'd Rather Quit Than Draw Pubic Hair!\" After Viral Suggestion to Avoid Bans",
+   "date": "2026-06-09T02:50:47.000Z",
+   "summary": "",
+   "source": "玩具人 TOY PEOPLE",
+   "via": "Google News (EN)",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zRTRNaWgzdG1jcEZSMzU5cmRRMzBpa190QU1fc3hpSzNYLXpEczNzTW9zRFF2bFJQR0pJLWFJc0FWdnJPMFJ3aWZBQ2VRcktB?oc=5",
+   "image": null,
+   "price": null,
+   "kind": "news"
+  },
+  {
    "id": "f9f2c4d135ded0b2",
    "title": "【スマイルフェス2026】スケールフィギュア編①：『初音ミク』『勝利の女神：NIKKE』『ブルーアーカイブ』など新作アイテムが多数公開！",
    "date": "2026-06-08T07:00:00.000Z",
@@ -3604,42 +3640,6 @@
    "source": "hobby Watch",
    "via": "Google News: グッズ (JP)",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9na3hnc0RxcnZ3dVlueWJGcnJWcDREaHhnRE1qcGhfOWdTMjR6dExOS2FUQTJrOE90Rno3dHVhaTNWVVVJdS1sdWE3ckdCbElUNDZpOWptaU4zMGdjREZERWhyVGpIQVU?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "53a7facbbea9c774",
-   "title": "ノーゲーム・ノーライフ ゼロ ギャル制服 ストア in 上野 5月29日より開催!",
-   "date": "2026-05-29T07:00:00.000Z",
-   "summary": "",
-   "source": "コラボカフェ",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNc3dvb2w1eFVMWk9pLUJfSGFUaHpFM1FaaHVsSlA0M2VhQTJMT29lVkRpRENaUEkwWHdoTTNyRzlWbmpHcTdDNHhjMmRMSXEwczlQUzQzWHQ4RFlhRkRWRnJJcTJsbUlCS24tT3NXM2lLZGpKdTZFUkpJaS1RU0VHSElKa2lVeGNmY21R?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "77064a36b27d7782",
-   "title": "『ノーゲーム・ノーライフ』白 -榎宮祐 Art Works- 1/7スケールフィギュアが登場！原画の躍動美と鮮やかな色彩を再現！",
-   "date": "2026-05-28T18:10:29.000Z",
-   "summary": "",
-   "source": "玩具人 TOY PEOPLE",
-   "via": "Google News: グッズ (JP)",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjYlFDZ0lpeVJnekcydzEtcHZpcVRsRWRMZ1hPcW9IdkxkbF9MelF1OWgxdVp2UmNHOGtXSFlVdnJxUHlCSlZJYWpDTnpXRms?oc=5",
-   "image": null,
-   "price": null,
-   "kind": "merch"
-  },
-  {
-   "id": "23a750be1dfbd624",
-   "title": "Weekly Figure Roundup: 17 May, 2026 to 23 May, 2026",
-   "date": "2026-05-23T07:00:00.000Z",
-   "summary": "",
-   "source": "Tokyo Otaku Mode",
-   "via": "Google News: merch (EN)",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUHRqbzJOZnFDMnR6YTBvUURRa1ItT1g1QmtTWGtFU0oxZzIyVnZFendXdlRFMUU1MG9YTm42dmE1UVA4emFxd09CQXNvcFA5dEVCTWdHUmZkQ2Z4cHQzOGRTb0hpUldCNGs3UEhTTk9KREs2VkoyTmdtNC1CNmw1X1FhWmpmT05xR3JIeWp1NFR2RW5BRmhUV1B3eUhES3BOT1E?oc=5",
    "image": null,
    "price": null,
    "kind": "merch"
